@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T19:23:50.922Z",
+ "updatedAt": "2026-11-28T20:23:46.113Z",
  "teams": {
   "ATL": [
    {
@@ -372,11 +372,32 @@
   ],
   "MIL": [
    {
-    "name": "Kasparas Jakucionis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "name": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-11-28"
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Kasparas Jakucionis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Tyler Herro",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-11-30"
    }
   ],
   "MIN": [
@@ -767,6 +788,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Anthony Davis",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-11-28"
    }
   ]
  }

@@ -538,7 +538,18 @@
    "home": true,
    "opponent": "LAL",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "KSBI OKC",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Thunder+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601222",
@@ -547,7 +558,18 @@
    "home": false,
    "opponent": "PHX",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "KSBI OKC",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Thunder+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600350",

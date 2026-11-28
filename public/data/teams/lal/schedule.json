@@ -548,7 +548,18 @@
    "home": false,
    "opponent": "OKC",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "Spectrum SportsNet",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Spectrum SportsNet+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601224",
@@ -557,7 +568,18 @@
    "home": true,
    "opponent": "UTA",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "Spectrum SportsNet",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Spectrum SportsNet+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600365",

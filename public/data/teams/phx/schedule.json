@@ -509,7 +509,18 @@
    "home": false,
    "opponent": "HOU",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "3TV / AZFS",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Suns+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601222",
@@ -518,7 +529,18 @@
    "home": true,
    "opponent": "OKC",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "3TV / AZFS",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Suns+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600346",
