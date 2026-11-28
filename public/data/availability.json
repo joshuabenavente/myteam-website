@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T20:23:46.113Z",
+ "updatedAt": "2026-11-28T21:23:43.886Z",
  "teams": {
   "ATL": [
    {
@@ -536,6 +536,13 @@
   ],
   "ORL": [
    {
+    "name": "Anthony Black",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-11-29"
+   },
+   {
     "name": "Izaiyah Nelson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -569,13 +576,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-11-29"
-   },
-   {
-    "name": "Anthony Black",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-11-28"
    }
   ],
   "PHI": [
@@ -762,6 +762,13 @@
   ],
   "WAS": [
    {
+    "name": "Anthony Davis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-11-30"
+   },
+   {
     "name": "Jamir Watkins",
     "status": "Out",
     "gameTimeDecision": false,
@@ -788,13 +795,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Anthony Davis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-28"
    }
   ]
  }
