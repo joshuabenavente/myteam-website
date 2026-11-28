@@ -339,7 +339,11 @@
    "startUtc": "2026-11-28T22:00:00Z",
    "home": false,
    "opponent": "WAS",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MagicTV 27/DAZN-ORL",

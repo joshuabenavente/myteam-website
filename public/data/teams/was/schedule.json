@@ -382,7 +382,11 @@
    "startUtc": "2026-11-28T22:00:00Z",
    "home": true,
    "opponent": "ORL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MNMT2/Monumental+",
