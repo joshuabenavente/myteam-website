@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T22:23:43.244Z",
+ "updatedAt": "2026-11-28T23:23:44.250Z",
  "teams": {
   "ATL": [
    {
@@ -83,6 +83,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
+    "returnDate": "2026-11-28"
+   },
+   {
+    "name": "Moussa Diabate",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-11-28"
    }
   ],
@@ -275,6 +282,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Johnny Furphy",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (surgery)",
+    "returnDate": "2026-12-13"
+   },
+   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -360,6 +374,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hip (soreness)",
+    "returnDate": "2026-11-29"
+   },
+   {
+    "name": "Zach Edey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
     "returnDate": "2026-11-29"
    }
   ],
@@ -452,7 +473,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Concussion",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Jordan Clarkson",
@@ -473,6 +494,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Calf (soreness)",
+    "returnDate": "2026-11-29"
+   },
+   {
+    "name": "Josh Hart",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf",
     "returnDate": "2026-11-29"
    }
   ],
@@ -705,6 +733,13 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-03"
+   },
+   {
+    "name": "Keldon Johnson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-11-29"
    }
   ],
   "TOR": [
