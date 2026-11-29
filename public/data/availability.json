@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:23:44.562Z",
+ "updatedAt": "2026-11-29T18:23:38.028Z",
  "teams": {
   "ATL": [
    {
@@ -77,13 +77,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Michael Ajayi",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg",
-    "returnDate": "2026-11-28"
    },
    {
     "name": "Moussa Diabate",
@@ -187,9 +180,9 @@
    {
     "name": "Duncan Robinson",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Quadriceps (strain)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-11-30"
    },
    {
     "name": "Ebuka Okorie",
@@ -448,9 +441,9 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-11-30"
    },
    {
     "name": "Dejounte Murray",
@@ -561,14 +554,21 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (surgery)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Jonathan Isaac",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Noah Penda",
@@ -582,20 +582,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Anthony Black",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back",
-    "returnDate": "2026-11-29"
-   },
-   {
-    "name": "Kevin Porter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
     "returnDate": "2026-11-29"
    }
   ],
