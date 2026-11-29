@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T23:23:44.250Z",
+ "updatedAt": "2026-11-29T00:23:37.632Z",
  "teams": {
   "ATL": [
    {
@@ -102,32 +102,18 @@
     "returnDate": "2026-12-13"
    },
    {
+    "name": "Josh Giddey",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-01"
+   },
+   {
     "name": "Norman Powell",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Jalen Smith",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-28"
-   },
-   {
-    "name": "Josh Giddey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-11-28"
-   },
-   {
-    "name": "Noa Essengue",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thumb",
-    "returnDate": "2026-11-28"
    }
   ],
   "CLE": [
@@ -294,13 +280,6 @@
     "gameTimeDecision": false,
     "reason": "Personal",
     "returnDate": "2026-12-01"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-11-28"
    },
    {
     "name": "Tyrese Haliburton",
@@ -785,6 +764,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
+    "returnDate": "2026-11-29"
+   },
+   {
+    "name": "Svi Mykhailiuk",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (strain)",
     "returnDate": "2026-11-29"
    }
   ],
