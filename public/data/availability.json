@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T05:23:43.368Z",
+ "updatedAt": "2026-11-29T16:23:46.672Z",
  "teams": {
   "ATL": [
    {
@@ -49,18 +49,18 @@
   ],
   "BKN": [
    {
-    "name": "Moritz Wagner",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-11-30"
-   },
-   {
     "name": "Nolan Traore",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
+   },
+   {
+    "name": "Moritz Wagner",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-11-30"
    }
   ],
   "CHA": [
@@ -122,7 +122,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Toe (sprain)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Nae'Qwan Tomlin",
@@ -138,13 +138,6 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
     "returnDate": "2026-11-30"
    },
    {
@@ -173,6 +166,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Kyrie Irving",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
     "returnDate": "2026-11-30"
    }
   ],
@@ -349,17 +349,17 @@
     "returnDate": "2026-12-12"
    },
    {
+    "name": "Zach Edey",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-01"
+   },
+   {
     "name": "Isaiah Stewart",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hip (soreness)",
-    "returnDate": "2026-11-29"
-   },
-   {
-    "name": "Zach Edey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
     "returnDate": "2026-11-29"
    }
   ],
@@ -450,7 +450,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-07"
    },
    {
     "name": "Julian Reese",
