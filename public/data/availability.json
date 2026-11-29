@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:23:42.025Z",
+ "updatedAt": "2026-11-29T22:23:41.272Z",
  "teams": {
   "ATL": [
    {
@@ -49,18 +49,18 @@
   ],
   "BKN": [
    {
+    "name": "Moritz Wagner",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Nolan Traore",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
-   },
-   {
-    "name": "Moritz Wagner",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-11-30"
    }
   ],
   "CHA": [
@@ -77,13 +77,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Moussa Diabate",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-30"
    }
   ],
   "CHI": [
@@ -446,18 +439,18 @@
     "returnDate": "2026-12-07"
    },
    {
+    "name": "Zion Williamson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thigh",
+    "returnDate": "2026-11-30"
+   },
+   {
     "name": "Julian Reese",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Zion Williamson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh",
-    "returnDate": "2026-11-29"
    }
   ],
   "NYK": [
@@ -469,13 +462,8 @@
     "returnDate": "2026-12-01"
    },
    {
-    "name": "Miles McBride",
-    "status": "Out",
-    "gameTimeDecision": false
-   },
-   {
     "name": "Josh Hart",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf",
     "returnDate": "2026-12-01"
@@ -485,9 +473,9 @@
    {
     "name": "Aday Mara",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Lower Leg (bruise)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Cason Wallace",
@@ -515,7 +503,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Nikola Topic",
@@ -567,13 +555,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Anthony Black",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-11-29"
    }
   ],
   "PHI": [
@@ -645,11 +626,11 @@
     "returnDate": "2026-12-01"
    },
    {
-    "name": "Ja Morant",
+    "name": "Robert Williams III",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-11-29"
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Shaedon Sharpe",
@@ -726,27 +707,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Collin Murray-Boyles",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (bruise)",
-    "returnDate": "2026-11-29"
-   },
-   {
-    "name": "Immanuel Quickley",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-11-29"
-   },
-   {
-    "name": "Ja'Kobe Walter",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Quadriceps (bruise)",
-    "returnDate": "2026-11-29"
    }
   ],
   "UTA": [
