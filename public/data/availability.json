@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T04:23:34.963Z",
+ "updatedAt": "2026-11-29T05:23:43.368Z",
  "teams": {
   "ATL": [
    {
@@ -102,17 +102,17 @@
     "returnDate": "2026-12-13"
    },
    {
-    "name": "Josh Giddey",
+    "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (soreness)",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-01"
    },
    {
-    "name": "Norman Powell",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
+    "name": "Josh Giddey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
     "returnDate": "2026-12-01"
    }
   ],
@@ -253,8 +253,8 @@
   "HOU": [
    {
     "name": "Steven Adams",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-11-30"
    }
@@ -275,18 +275,18 @@
     "returnDate": "2026-12-13"
    },
    {
-    "name": "Quenton Jackson",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Personal",
-    "returnDate": "2026-12-01"
-   },
-   {
     "name": "Tyrese Haliburton",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Quenton Jackson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Personal",
+    "returnDate": "2026-12-01"
    }
   ],
   "LAC": [
@@ -366,29 +366,22 @@
   "MIL": [
    {
     "name": "Jaime Jaquez Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-11-30"
    },
    {
     "name": "Kasparas Jakucionis",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-11-30"
    },
    {
     "name": "Kyle Kuzma",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Tyler Herro",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot (soreness)",
     "returnDate": "2026-11-30"
    },
@@ -397,6 +390,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Leg",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Tyler Herro",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot (soreness)",
     "returnDate": "2026-11-30"
    }
   ],
@@ -501,7 +501,7 @@
    {
     "name": "Aday Mara",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Lower Leg (bruise)",
     "returnDate": "2026-11-30"
    },
@@ -602,36 +602,36 @@
    },
    {
     "name": "Dean Wade",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-01"
    },
    {
     "name": "Dominick Barlow",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-01"
    },
    {
     "name": "Jaylen Brown",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-01"
    },
    {
     "name": "Joel Embiid",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot (plantar fasciitis)",
     "returnDate": "2026-12-01"
    },
    {
     "name": "LeBron James",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-01"
    }
