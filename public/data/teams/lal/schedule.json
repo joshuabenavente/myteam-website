@@ -487,7 +487,11 @@
    "startUtc": "2026-11-29T21:00:00Z",
    "home": false,
    "opponent": "MEM",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "Spectrum SportsNet",

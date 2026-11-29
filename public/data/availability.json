@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T20:23:46.259Z",
+ "updatedAt": "2026-11-29T21:23:42.025Z",
  "teams": {
   "ATL": [
    {
@@ -299,10 +299,10 @@
    },
    {
     "name": "Yanic Konan Niederhauser",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Toe",
-    "returnDate": "2026-11-29"
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Toe (soreness)",
+    "returnDate": "2026-12-01"
    }
   ],
   "MEM": [
@@ -451,6 +451,13 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Zion Williamson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thigh",
+    "returnDate": "2026-11-29"
    }
   ],
   "NYK": [
@@ -462,32 +469,16 @@
     "returnDate": "2026-12-01"
    },
    {
-    "name": "Jordan Clarkson",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-11-29"
-   },
-   {
     "name": "Miles McBride",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-11-29"
-   },
-   {
-    "name": "OG Anunoby",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Calf (strain)",
-    "returnDate": "2026-11-29"
+    "gameTimeDecision": false
    },
    {
     "name": "Josh Hart",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-01"
    }
   ],
   "OKC": [
@@ -774,18 +765,11 @@
     "returnDate": "2027-01-04"
    },
    {
-    "name": "Mo Bamba",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-29"
-   },
-   {
     "name": "Svi Mykhailiuk",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-01"
    }
   ],
   "WAS": [
