@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T22:23:41.272Z",
+ "updatedAt": "2026-11-29T23:23:42.823Z",
  "teams": {
   "ATL": [
    {
@@ -124,7 +124,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Sergio de Larrea",
@@ -145,7 +145,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Caleb Martin",
@@ -155,10 +155,10 @@
     "returnDate": "2026-11-30"
    },
    {
-    "name": "Kyrie Irving",
+    "name": "Daniel Gafford",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Knee",
+    "reason": "Shoulder (stinger)",
     "returnDate": "2026-11-30"
    }
   ],
@@ -239,10 +239,10 @@
   "HOU": [
    {
     "name": "Steven Adams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-01"
    }
   ],
   "IND": [
@@ -344,39 +344,11 @@
   ],
   "MIL": [
    {
-    "name": "Jaime Jaquez Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Kasparas Jakucionis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-11-30"
-   },
-   {
     "name": "Myles Turner",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Leg",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Tyler Herro",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-11-30"
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (sprain)",
+    "returnDate": "2026-12-02"
    }
   ],
   "MIN": [
@@ -762,11 +734,11 @@
     "returnDate": "2026-11-30"
    },
    {
-    "name": "Anthony Davis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-30"
+    "name": "Felix Okpara",
+    "status": "Suspension",
+    "gameTimeDecision": false,
+    "reason": "Suspension",
+    "returnDate": "2026-12-15"
    }
   ]
  }
