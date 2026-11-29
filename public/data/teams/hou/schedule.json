@@ -382,7 +382,11 @@
    "startUtc": "2026-11-29T01:30:00Z",
    "home": true,
    "opponent": "PHI",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBA TV",

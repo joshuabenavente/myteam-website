@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T01:23:52.332Z",
+ "updatedAt": "2026-11-29T02:23:45.532Z",
  "teams": {
   "ATL": [
    {
@@ -26,9 +26,9 @@
    {
     "name": "Jock Landale",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hip (inflammation)",
-    "returnDate": "2026-11-29"
+    "gameTimeDecision": false,
+    "reason": "Toe (sprain)",
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Mouhamed Gueye",
@@ -127,9 +127,9 @@
    {
     "name": "Nae'Qwan Tomlin",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-15"
    }
   ],
   "DAL": [
@@ -287,6 +287,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Jalen Slawson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Abdomen (soreness)",
+    "returnDate": "2026-11-28"
    }
   ],
   "LAC": [
@@ -417,17 +424,24 @@
    },
    {
     "name": "LaMelo Ball",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Rudy Gobert",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-11-29"
    }
   ],
   "NOP": [
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (plantar fasciitis)",
     "returnDate": "2026-11-29"
    },

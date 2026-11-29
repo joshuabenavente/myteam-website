@@ -97,24 +97,24 @@
    "abbr": "BKN",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 4,
+   "wins": 5,
    "losses": 14,
    "divisionRank": 5,
-   "conferenceRank": 14,
-   "divisionGamesBehind": 11,
+   "conferenceRank": 13,
+   "divisionGamesBehind": 10.5,
    "home": {
     "wins": 1,
     "losses": 6
    },
    "road": {
-    "wins": 3,
+    "wins": 4,
     "losses": 8
    },
    "lastTen": {
-    "wins": 2,
-    "losses": 8
+    "wins": 3,
+    "losses": 7
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "DET": {
    "abbr": "DET",
@@ -328,13 +328,13 @@
    "conference": "East",
    "division": "Southeast",
    "wins": 4,
-   "losses": 13,
+   "losses": 14,
    "divisionRank": 5,
-   "conferenceRank": 13,
-   "divisionGamesBehind": 7.5,
+   "conferenceRank": 14,
+   "divisionGamesBehind": 8,
    "home": {
     "wins": 3,
-    "losses": 6
+    "losses": 7
    },
    "road": {
     "wins": 1,
@@ -344,7 +344,7 @@
     "wins": 1,
     "losses": 9
    },
-   "streak": "L6"
+   "streak": "L7"
   },
   "MIN": {
    "abbr": "MIN",

@@ -477,7 +477,11 @@
    "startUtc": "2026-11-29T01:00:00Z",
    "home": false,
    "opponent": "MIL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KSBI/KWTV OKC",
