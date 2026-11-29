@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T19:23:55.725Z",
+ "updatedAt": "2026-11-29T20:23:46.259Z",
  "teams": {
   "ATL": [
    {
@@ -42,9 +42,9 @@
    {
     "name": "Mitchell Robinson",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Illness",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-11-30"
    }
   ],
   "BKN": [
@@ -288,7 +288,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Jordan Miller",
@@ -347,13 +347,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Isaiah Stewart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (soreness)",
-    "returnDate": "2026-11-29"
    }
   ],
   "MIL": [
@@ -651,7 +644,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Heel (bruise)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-12-05"
    },
    {
     "name": "Damian Lillard",
@@ -706,10 +699,10 @@
    },
    {
     "name": "Zach LaVine",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-11-29"
+    "returnDate": "2026-11-30"
    }
   ],
   "SAS": [
@@ -726,13 +719,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-03"
-   },
-   {
-    "name": "Keldon Johnson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-11-29"
    }
   ],
   "TOR": [
