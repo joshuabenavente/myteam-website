@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:23:39.123Z",
+ "updatedAt": "2026-11-30T23:23:52.995Z",
  "teams": {
   "ATL": [
    {
@@ -60,7 +60,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-07"
    },
    {
     "name": "Nolan Traore",
@@ -134,6 +134,13 @@
   ],
   "DAL": [
    {
+    "name": "Caleb Martin",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
@@ -160,57 +167,43 @@
     "gameTimeDecision": false,
     "reason": "Groin (strain)",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Caleb Martin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Daniel Gafford",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (stinger)",
-    "returnDate": "2026-11-30"
    }
   ],
   "DEN": [
+   {
+    "name": "Aaron Gordon",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Christian Braun",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "DeMar DeRozan",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Jamal Murray",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-02"
+   },
    {
     "name": "Spencer Jones",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Aaron Gordon",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Christian Braun",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "DeMar DeRozan",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-11-30"
-   },
-   {
-    "name": "Jamal Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-11-30"
    }
   ],
   "DET": [
@@ -292,6 +285,27 @@
     "gameTimeDecision": false,
     "reason": "Abdomen",
     "returnDate": "2026-12-07"
+   },
+   {
+    "name": "Brandin Podziemski",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (bruise)",
+    "returnDate": "2026-12-01"
+   },
+   {
+    "name": "De'Anthony Melton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Gui Santos",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-01"
    }
   ],
   "HOU": [
@@ -323,6 +337,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-01"
+   },
+   {
+    "name": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
     "returnDate": "2026-12-01"
    }
   ],
@@ -386,17 +407,17 @@
     "returnDate": "2026-12-12"
    },
    {
+    "name": "Zach Edey",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Isaiah Stewart",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hip",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Zach Edey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
     "returnDate": "2026-12-01"
    }
   ],
@@ -463,17 +484,10 @@
    },
    {
     "name": "LaMelo Ball",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Rocco Zikarsky",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-04"
+    "returnDate": "2026-12-02"
    }
   ],
   "NOP": [
@@ -633,18 +647,18 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Jaylen Brown",
+    "name": "Dean Wade",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-02"
    },
    {
-    "name": "Dean Wade",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "name": "Jaylen Brown",
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Dominick Barlow",
