@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T19:23:53.632Z",
+ "updatedAt": "2026-11-30T20:23:48.563Z",
  "teams": {
   "ATL": [
    {
@@ -45,6 +45,13 @@
     "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Paul George",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-02"
    }
   ],
   "BKN": [
@@ -381,11 +388,25 @@
   ],
   "MIL": [
    {
+    "name": "Kasparas Jakucionis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Jaime Jaquez Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-11-30"
    }
   ],
   "MIN": [
@@ -441,18 +462,18 @@
     "returnDate": "2026-12-07"
    },
    {
+    "name": "Trey Murphy III",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Julian Reese",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Zion Williamson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh",
-    "returnDate": "2026-11-30"
    }
   ],
   "NYK": [
@@ -681,6 +702,13 @@
   ],
   "SAS": [
    {
+    "name": "Dylan Harper",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hip",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": false,
@@ -693,6 +721,20 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-04"
+   },
+   {
+    "name": "Victor Wembanyama",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Keldon Johnson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-11-30"
    }
   ],
   "TOR": [
