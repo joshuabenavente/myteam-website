@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:23:39.816Z",
+ "updatedAt": "2026-11-30T13:23:50.844Z",
  "teams": {
   "ATL": [
    {
@@ -26,7 +26,7 @@
    {
     "name": "Jock Landale",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-01"
    },
@@ -175,14 +175,14 @@
    {
     "name": "Cade Cunningham",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-11-30"
    },
    {
     "name": "Duncan Robinson",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Quadriceps (strain)",
     "returnDate": "2026-11-30"
    },
@@ -196,7 +196,7 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-11-30"
    },
@@ -327,7 +327,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-01"
+    "returnDate": "2027-01-18"
    },
    {
     "name": "Scotty Pippen Jr.",
@@ -339,7 +339,7 @@
    {
     "name": "Zach Edey",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-01"
    }
@@ -503,13 +503,6 @@
     "returnDate": "2026-12-06"
    },
    {
-    "name": "Kevin Porter Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Noah Penda",
     "status": "Out",
     "gameTimeDecision": false,
@@ -522,6 +515,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-02"
    }
   ],
   "PHI": [
@@ -616,7 +616,7 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-01"
    },
@@ -646,7 +646,7 @@
    {
     "name": "Zach LaVine",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-11-30"
    }
@@ -657,7 +657,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-04"
    },
    {
     "name": "Tobias Harris",
@@ -700,8 +700,8 @@
    },
    {
     "name": "Svi Mykhailiuk",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-01"
    }

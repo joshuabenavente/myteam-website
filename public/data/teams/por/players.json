@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-11-30T07:19:57.291Z",
+ "updatedAt": "2026-11-30T13:19:58.517Z",
  "teamGamesPlayed": {
   "regular": 20,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
    "current": {
     "regular": {
-     "games": 19,
-     "started": 19,
-     "minutes": 570.9,
-     "points": 228,
-     "rebounds": 76,
-     "assists": 29,
+     "games": 20,
+     "started": 20,
+     "minutes": 603.7,
+     "points": 234,
+     "rebounds": 81,
+     "assists": 30,
      "steals": 17,
-     "blocks": 10,
-     "turnovers": 23,
-     "fgMade": 79,
-     "fgAttempted": 181,
+     "blocks": 12,
+     "turnovers": 24,
+     "fgMade": 81,
+     "fgAttempted": 190,
      "threeMade": 47,
-     "threeAttempted": 126,
-     "ftMade": 23,
-     "ftAttempted": 28
+     "threeAttempted": 133,
+     "ftMade": 25,
+     "ftAttempted": 30
     }
    },
    "lastFull": {
@@ -113,21 +113,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
    "current": {
     "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 560.5,
-     "points": 424,
-     "rebounds": 112,
+     "games": 18,
+     "started": 18,
+     "minutes": 575.6,
+     "points": 431,
+     "rebounds": 119,
      "assists": 105,
      "steals": 19,
      "blocks": 7,
-     "turnovers": 57,
-     "fgMade": 143,
-     "fgAttempted": 279,
+     "turnovers": 58,
+     "fgMade": 145,
+     "fgAttempted": 286,
      "threeMade": 39,
-     "threeAttempted": 96,
-     "ftMade": 99,
-     "ftAttempted": 140
+     "threeAttempted": 99,
+     "ftMade": 102,
+     "ftAttempted": 144
     }
    },
    "lastFull": {
@@ -187,43 +187,6 @@
    }
   },
   {
-   "id": "lillada01",
-   "name": "Damian Lillard",
-   "number": "0",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 2\"",
-    "weight": 200,
-    "birthDate": "1990-07-15",
-    "experience": 13,
-    "college": "Weber State",
-    "birthPlace": "Oakland, CA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6606.png",
-   "current": {
-    "regular": {
-     "games": 18,
-     "started": 18,
-     "minutes": 538,
-     "points": 376,
-     "rebounds": 57,
-     "assists": 76,
-     "steals": 13,
-     "blocks": 3,
-     "turnovers": 38,
-     "fgMade": 106,
-     "fgAttempted": 271,
-     "threeMade": 56,
-     "threeAttempted": 164,
-     "ftMade": 108,
-     "ftAttempted": 119
-    }
-   },
-   "lastFull": {},
-   "lastToDate": {}
-  },
-  {
    "id": "holidjr01",
    "name": "Jrue Holiday",
    "number": "5",
@@ -240,21 +203,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png",
    "current": {
     "regular": {
-     "games": 19,
+     "games": 20,
      "started": 1,
-     "minutes": 526.8,
-     "points": 262,
-     "rebounds": 73,
+     "minutes": 560.7,
+     "points": 282,
+     "rebounds": 76,
      "assists": 89,
-     "steals": 23,
-     "blocks": 4,
-     "turnovers": 37,
-     "fgMade": 90,
-     "fgAttempted": 195,
-     "threeMade": 47,
-     "threeAttempted": 109,
-     "ftMade": 35,
-     "ftAttempted": 41
+     "steals": 27,
+     "blocks": 5,
+     "turnovers": 41,
+     "fgMade": 96,
+     "fgAttempted": 210,
+     "threeMade": 49,
+     "threeAttempted": 118,
+     "ftMade": 41,
+     "ftAttempted": 47
     }
    },
    "lastFull": {
@@ -314,6 +277,43 @@
    }
   },
   {
+   "id": "lillada01",
+   "name": "Damian Lillard",
+   "number": "0",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 2\"",
+    "weight": 200,
+    "birthDate": "1990-07-15",
+    "experience": 13,
+    "college": "Weber State",
+    "birthPlace": "Oakland, CA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6606.png",
+   "current": {
+    "regular": {
+     "games": 18,
+     "started": 18,
+     "minutes": 538,
+     "points": 376,
+     "rebounds": 57,
+     "assists": 76,
+     "steals": 13,
+     "blocks": 3,
+     "turnovers": 38,
+     "fgMade": 106,
+     "fgAttempted": 271,
+     "threeMade": 56,
+     "threeAttempted": 164,
+     "ftMade": 108,
+     "ftAttempted": 119
+    }
+   },
+   "lastFull": {},
+   "lastToDate": {}
+  },
+  {
    "id": "clingdo01",
    "name": "Donovan Clingan",
    "number": "23",
@@ -330,21 +330,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
    "current": {
     "regular": {
-     "games": 19,
-     "started": 19,
-     "minutes": 497.9,
-     "points": 213,
-     "rebounds": 212,
-     "assists": 40,
-     "steals": 10,
-     "blocks": 40,
-     "turnovers": 25,
-     "fgMade": 87,
-     "fgAttempted": 152,
-     "threeMade": 18,
-     "threeAttempted": 46,
-     "ftMade": 21,
-     "ftAttempted": 35
+     "games": 20,
+     "started": 20,
+     "minutes": 533.7,
+     "points": 224,
+     "rebounds": 225,
+     "assists": 42,
+     "steals": 11,
+     "blocks": 45,
+     "turnovers": 28,
+     "fgMade": 90,
+     "fgAttempted": 160,
+     "threeMade": 20,
+     "threeAttempted": 49,
+     "ftMade": 24,
+     "ftAttempted": 41
     }
    },
    "lastFull": {
@@ -419,21 +419,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png",
    "current": {
     "regular": {
-     "games": 19,
-     "started": 10,
-     "minutes": 478.3,
-     "points": 154,
-     "rebounds": 70,
+     "games": 20,
+     "started": 11,
+     "minutes": 514.2,
+     "points": 172,
+     "rebounds": 76,
      "assists": 35,
-     "steals": 14,
-     "blocks": 6,
+     "steals": 15,
+     "blocks": 9,
      "turnovers": 14,
-     "fgMade": 50,
-     "fgAttempted": 113,
-     "threeMade": 28,
-     "threeAttempted": 78,
-     "ftMade": 26,
-     "ftAttempted": 37
+     "fgMade": 55,
+     "fgAttempted": 121,
+     "threeMade": 30,
+     "threeAttempted": 83,
+     "ftMade": 32,
+     "ftAttempted": 43
     }
    },
    "lastFull": {
@@ -508,21 +508,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png",
    "current": {
     "regular": {
-     "games": 19,
+     "games": 20,
      "started": 5,
-     "minutes": 447.8,
-     "points": 197,
-     "rebounds": 47,
-     "assists": 34,
+     "minutes": 481.4,
+     "points": 217,
+     "rebounds": 52,
+     "assists": 38,
      "steals": 10,
-     "blocks": 4,
+     "blocks": 5,
      "turnovers": 36,
-     "fgMade": 63,
-     "fgAttempted": 179,
-     "threeMade": 23,
-     "threeAttempted": 90,
-     "ftMade": 48,
-     "ftAttempted": 60
+     "fgMade": 70,
+     "fgAttempted": 196,
+     "threeMade": 25,
+     "threeAttempted": 98,
+     "ftMade": 52,
+     "ftAttempted": 66
     }
    },
    "lastFull": {
@@ -654,6 +654,79 @@
    }
   },
   {
+   "id": "moranja01",
+   "name": "Ja Morant",
+   "number": "1",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 2\"",
+    "weight": 174,
+    "birthDate": "1999-08-10",
+    "experience": 7,
+    "college": "Murray State",
+    "birthPlace": "Dalzell, SC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+   "current": {
+    "regular": {
+     "games": 5,
+     "started": 5,
+     "minutes": 131.4,
+     "points": 87,
+     "rebounds": 13,
+     "assists": 32,
+     "steals": 5,
+     "blocks": 1,
+     "turnovers": 14,
+     "fgMade": 35,
+     "fgAttempted": 65,
+     "threeMade": 8,
+     "threeAttempted": 20,
+     "ftMade": 9,
+     "ftAttempted": 10
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 20,
+     "started": 20,
+     "minutes": 568.6,
+     "points": 389,
+     "rebounds": 65,
+     "assists": 161,
+     "steals": 20,
+     "blocks": 6,
+     "turnovers": 71,
+     "fgMade": 132,
+     "fgAttempted": 322,
+     "threeMade": 20,
+     "threeAttempted": 85,
+     "ftMade": 105,
+     "ftAttempted": 117
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 12,
+     "started": 12,
+     "minutes": 345.4,
+     "points": 215,
+     "rebounds": 42,
+     "assists": 91,
+     "steals": 12,
+     "blocks": 1,
+     "turnovers": 45,
+     "fgMade": 70,
+     "fgAttempted": 195,
+     "threeMade": 10,
+     "threeAttempted": 60,
+     "ftMade": 65,
+     "ftAttempted": 69
+    }
+   }
+  },
+  {
    "id": "kentja01",
    "name": "Jayson Kent",
    "number": "29",
@@ -725,19 +798,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png",
    "current": {
     "regular": {
-     "games": 13,
+     "games": 14,
      "started": 0,
-     "minutes": 111.8,
+     "minutes": 119.7,
      "points": 28,
-     "rebounds": 28,
-     "assists": 3,
+     "rebounds": 30,
+     "assists": 4,
      "steals": 0,
      "blocks": 6,
-     "turnovers": 7,
+     "turnovers": 8,
      "fgMade": 11,
-     "fgAttempted": 25,
+     "fgAttempted": 27,
      "threeMade": 2,
-     "threeAttempted": 13,
+     "threeAttempted": 14,
      "ftMade": 4,
      "ftAttempted": 6
     }
@@ -778,79 +851,6 @@
      "threeAttempted": 20,
      "ftMade": 3,
      "ftAttempted": 5
-    }
-   }
-  },
-  {
-   "id": "moranja01",
-   "name": "Ja Morant",
-   "number": "1",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 2\"",
-    "weight": 174,
-    "birthDate": "1999-08-10",
-    "experience": 7,
-    "college": "Murray State",
-    "birthPlace": "Dalzell, SC"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
-   "current": {
-    "regular": {
-     "games": 4,
-     "started": 4,
-     "minutes": 103.4,
-     "points": 63,
-     "rebounds": 10,
-     "assists": 22,
-     "steals": 4,
-     "blocks": 0,
-     "turnovers": 5,
-     "fgMade": 26,
-     "fgAttempted": 48,
-     "threeMade": 6,
-     "threeAttempted": 14,
-     "ftMade": 5,
-     "ftAttempted": 6
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 20,
-     "started": 20,
-     "minutes": 568.6,
-     "points": 389,
-     "rebounds": 65,
-     "assists": 161,
-     "steals": 20,
-     "blocks": 6,
-     "turnovers": 71,
-     "fgMade": 132,
-     "fgAttempted": 322,
-     "threeMade": 20,
-     "threeAttempted": 85,
-     "ftMade": 105,
-     "ftAttempted": 117
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 12,
-     "started": 12,
-     "minutes": 345.4,
-     "points": 215,
-     "rebounds": 42,
-     "assists": 91,
-     "steals": 12,
-     "blocks": 1,
-     "turnovers": 45,
-     "fgMade": 70,
-     "fgAttempted": 195,
-     "threeMade": 10,
-     "threeAttempted": 60,
-     "ftMade": 65,
-     "ftAttempted": 69
     }
    }
   },
@@ -941,6 +941,61 @@
      "ftAttempted": 8
     }
    }
+  },
+  {
+   "id": "pottemi01",
+   "name": "Micah Potter",
+   "number": "9",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 9\"",
+    "weight": 248,
+    "birthDate": "1998-04-06",
+    "experience": 5,
+    "college": "Wisconsin",
+    "birthPlace": "Mentor, OH"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png",
+   "current": {
+    "regular": {
+     "games": 11,
+     "started": 0,
+     "minutes": 86.6,
+     "points": 37,
+     "rebounds": 26,
+     "assists": 4,
+     "steals": 2,
+     "blocks": 2,
+     "turnovers": 4,
+     "fgMade": 12,
+     "fgAttempted": 24,
+     "threeMade": 6,
+     "threeAttempted": 15,
+     "ftMade": 7,
+     "ftAttempted": 8
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 47,
+     "started": 7,
+     "minutes": 908.5,
+     "points": 458,
+     "rebounds": 233,
+     "assists": 69,
+     "steals": 22,
+     "blocks": 15,
+     "turnovers": 47,
+     "fgMade": 151,
+     "fgAttempted": 293,
+     "threeMade": 71,
+     "threeAttempted": 168,
+     "ftMade": 85,
+     "ftAttempted": 101
+    }
+   },
+   "lastToDate": {}
   },
   {
    "id": "youngch01",
@@ -1103,61 +1158,6 @@
      "ftAttempted": 14
     }
    }
-  },
-  {
-   "id": "pottemi01",
-   "name": "Micah Potter",
-   "number": "9",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 9\"",
-    "weight": 248,
-    "birthDate": "1998-04-06",
-    "experience": 5,
-    "college": "Wisconsin",
-    "birthPlace": "Mentor, OH"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png",
-   "current": {
-    "regular": {
-     "games": 10,
-     "started": 0,
-     "minutes": 69.5,
-     "points": 31,
-     "rebounds": 21,
-     "assists": 2,
-     "steals": 2,
-     "blocks": 2,
-     "turnovers": 4,
-     "fgMade": 10,
-     "fgAttempted": 21,
-     "threeMade": 4,
-     "threeAttempted": 12,
-     "ftMade": 7,
-     "ftAttempted": 8
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 47,
-     "started": 7,
-     "minutes": 908.5,
-     "points": 458,
-     "rebounds": 233,
-     "assists": 69,
-     "steals": 22,
-     "blocks": 15,
-     "turnovers": 47,
-     "fgMade": 151,
-     "fgAttempted": 293,
-     "threeMade": 71,
-     "threeAttempted": 168,
-     "ftMade": 85,
-     "ftAttempted": 101
-    }
-   },
-   "lastToDate": {}
   },
   {
    "id": "tonjejo01",
