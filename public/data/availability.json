@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T18:23:39.856Z",
+ "updatedAt": "2026-11-30T19:23:53.632Z",
  "teams": {
   "ATL": [
    {
@@ -165,9 +165,37 @@
   "DEN": [
    {
     "name": "Spencer Jones",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Aaron Gordon",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Thumb (sprain)",
+    "reason": "Rest",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Christian Braun",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "DeMar DeRozan",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Jamal Murray",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
     "returnDate": "2026-11-30"
    }
   ],
@@ -196,9 +224,9 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Taurean Prince",
@@ -206,6 +234,20 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Kevin Huerter",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (bruise)",
+    "returnDate": "2026-11-30"
+   },
+   {
+    "name": "Paul Reed",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (sprain)",
+    "returnDate": "2026-11-30"
    }
   ],
   "GSW": [
@@ -240,7 +282,7 @@
   ],
   "HOU": [
    {
-    "name": "Steven Adams",
+    "name": "Isaiah Crawford",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
@@ -260,13 +302,6 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-13"
    },
    {
@@ -350,7 +385,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2027-01-12"
    }
   ],
   "MIN": [
@@ -635,13 +670,6 @@
     "gameTimeDecision": false,
     "reason": "Achilles (surgery)",
     "returnDate": "2027-10-01"
-   },
-   {
-    "name": "Maxime Raynaud",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (dislocated)",
-    "returnDate": "2026-12-02"
    },
    {
     "name": "Zach LaVine",
