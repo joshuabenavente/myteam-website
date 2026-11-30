@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:23:50.844Z",
+ "updatedAt": "2026-11-30T14:24:00.977Z",
  "teams": {
   "ATL": [
    {
@@ -42,7 +42,7 @@
    {
     "name": "Mitchell Robinson",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-11-30"
    }
@@ -106,7 +106,7 @@
    {
     "name": "Evan Mobley",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-01"
    },
@@ -228,7 +228,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Stephen Curry",
@@ -294,8 +294,8 @@
    },
    {
     "name": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-01"
    }
@@ -338,7 +338,7 @@
    },
    {
     "name": "Zach Edey",
-    "status": "Out",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-01"
@@ -377,8 +377,8 @@
    },
    {
     "name": "LaMelo Ball",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-01"
    },
@@ -394,7 +394,7 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (plantar fasciitis)",
     "returnDate": "2026-11-30"
    },
@@ -406,32 +406,32 @@
     "returnDate": "2026-12-07"
    },
    {
-    "name": "Zion Williamson",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Thigh",
-    "returnDate": "2026-11-30"
-   },
-   {
     "name": "Julian Reese",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Zion Williamson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thigh",
+    "returnDate": "2026-11-30"
    }
   ],
   "NYK": [
    {
     "name": "Andre Drummond",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Concussion",
     "returnDate": "2026-12-01"
    },
    {
     "name": "Josh Hart",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf",
     "returnDate": "2026-12-01"
    }
@@ -586,20 +586,6 @@
     "returnDate": "2026-12-05"
    },
    {
-    "name": "Damian Lillard",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Calf (soreness)",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Robert Williams III",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2026-12-01"
-   },
-   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -614,10 +600,10 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Yang Hansen",
-    "status": "Out",
+    "name": "Damian Lillard",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
+    "reason": "Calf (soreness)",
     "returnDate": "2026-12-01"
    },
    {
@@ -625,6 +611,20 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Leg",
+    "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Robert Williams III",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Yang Hansen",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-01"
    }
   ],
@@ -645,7 +645,7 @@
    },
    {
     "name": "Zach LaVine",
-    "status": "Out",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-11-30"
@@ -664,7 +664,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-04"
    }
   ],
   "TOR": [
@@ -673,7 +673,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-07"
    },
    {
     "name": "RJ Barrett",
@@ -733,7 +733,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
-    "returnDate": "2026-11-30"
+    "returnDate": "2026-12-03"
    },
    {
     "name": "Felix Okpara",
