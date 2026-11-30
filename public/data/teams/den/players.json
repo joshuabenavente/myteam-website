@@ -1,102 +1,12 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-11-30T06:22:28.599Z",
+ "updatedAt": "2026-11-30T12:22:33.155Z",
  "teamGamesPlayed": {
   "regular": 18,
   "playoffs": 0
  },
  "players": [
-  {
-   "id": "murraja01",
-   "name": "Jamal Murray",
-   "number": "27",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 4\"",
-    "weight": 215,
-    "birthDate": "1997-02-23",
-    "experience": 9,
-    "college": "Kentucky",
-    "birthPlace": "Kitchener, ON"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
-   "current": {
-    "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 626.9,
-     "points": 449,
-     "rebounds": 82,
-     "assists": 92,
-     "steals": 21,
-     "blocks": 17,
-     "turnovers": 41,
-     "fgMade": 147,
-     "fgAttempted": 290,
-     "threeMade": 55,
-     "threeAttempted": 120,
-     "ftMade": 100,
-     "ftAttempted": 113
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 75,
-     "started": 75,
-     "minutes": 2652.8,
-     "points": 1905,
-     "rebounds": 330,
-     "assists": 535,
-     "steals": 66,
-     "blocks": 29,
-     "turnovers": 171,
-     "fgMade": 657,
-     "fgAttempted": 1360,
-     "threeMade": 245,
-     "threeAttempted": 563,
-     "ftMade": 346,
-     "ftAttempted": 390
-    },
-    "playoffs": {
-     "games": 6,
-     "started": 6,
-     "minutes": 238.2,
-     "points": 142,
-     "rebounds": 30,
-     "assists": 34,
-     "steals": 5,
-     "blocks": 2,
-     "turnovers": 13,
-     "fgMade": 46,
-     "fgAttempted": 129,
-     "threeMade": 11,
-     "threeAttempted": 42,
-     "ftMade": 39,
-     "ftAttempted": 40
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 598.5,
-     "points": 408,
-     "rebounds": 78,
-     "assists": 115,
-     "steals": 18,
-     "blocks": 6,
-     "turnovers": 39,
-     "fgMade": 148,
-     "fgAttempted": 303,
-     "threeMade": 49,
-     "threeAttempted": 122,
-     "ftMade": 63,
-     "ftAttempted": 71
-    }
-   }
-  },
   {
    "id": "jokicni01",
    "name": "Nikola Jokić",
@@ -113,21 +23,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
    "current": {
     "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 625.9,
-     "points": 411,
-     "rebounds": 184,
-     "assists": 158,
-     "steals": 26,
+     "games": 18,
+     "started": 18,
+     "minutes": 664.5,
+     "points": 435,
+     "rebounds": 192,
+     "assists": 162,
+     "steals": 28,
      "blocks": 15,
-     "turnovers": 57,
-     "fgMade": 159,
-     "fgAttempted": 306,
-     "threeMade": 22,
-     "threeAttempted": 70,
-     "ftMade": 71,
-     "ftAttempted": 80
+     "turnovers": 60,
+     "fgMade": 168,
+     "fgAttempted": 320,
+     "threeMade": 23,
+     "threeAttempted": 73,
+     "ftMade": 76,
+     "ftAttempted": 85
     }
    },
    "lastFull": {
@@ -187,6 +97,96 @@
    }
   },
   {
+   "id": "murraja01",
+   "name": "Jamal Murray",
+   "number": "27",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 4\"",
+    "weight": 215,
+    "birthDate": "1997-02-23",
+    "experience": 9,
+    "college": "Kentucky",
+    "birthPlace": "Kitchener, ON"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+   "current": {
+    "regular": {
+     "games": 18,
+     "started": 18,
+     "minutes": 660.8,
+     "points": 467,
+     "rebounds": 85,
+     "assists": 96,
+     "steals": 23,
+     "blocks": 17,
+     "turnovers": 43,
+     "fgMade": 154,
+     "fgAttempted": 309,
+     "threeMade": 55,
+     "threeAttempted": 125,
+     "ftMade": 104,
+     "ftAttempted": 117
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 75,
+     "started": 75,
+     "minutes": 2652.8,
+     "points": 1905,
+     "rebounds": 330,
+     "assists": 535,
+     "steals": 66,
+     "blocks": 29,
+     "turnovers": 171,
+     "fgMade": 657,
+     "fgAttempted": 1360,
+     "threeMade": 245,
+     "threeAttempted": 563,
+     "ftMade": 346,
+     "ftAttempted": 390
+    },
+    "playoffs": {
+     "games": 6,
+     "started": 6,
+     "minutes": 238.2,
+     "points": 142,
+     "rebounds": 30,
+     "assists": 34,
+     "steals": 5,
+     "blocks": 2,
+     "turnovers": 13,
+     "fgMade": 46,
+     "fgAttempted": 129,
+     "threeMade": 11,
+     "threeAttempted": 42,
+     "ftMade": 39,
+     "ftAttempted": 40
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 17,
+     "started": 17,
+     "minutes": 598.5,
+     "points": 408,
+     "rebounds": 78,
+     "assists": 115,
+     "steals": 18,
+     "blocks": 6,
+     "turnovers": 39,
+     "fgMade": 148,
+     "fgAttempted": 303,
+     "threeMade": 49,
+     "threeAttempted": 122,
+     "ftMade": 63,
+     "ftAttempted": 71
+    }
+   }
+  },
+  {
    "id": "braunch01",
    "name": "Christian Braun",
    "number": "0",
@@ -203,21 +203,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
    "current": {
     "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 570.4,
-     "points": 241,
-     "rebounds": 79,
-     "assists": 44,
+     "games": 18,
+     "started": 18,
+     "minutes": 601.8,
+     "points": 252,
+     "rebounds": 84,
+     "assists": 48,
      "steals": 35,
-     "blocks": 6,
+     "blocks": 7,
      "turnovers": 19,
-     "fgMade": 92,
-     "fgAttempted": 181,
-     "threeMade": 31,
-     "threeAttempted": 84,
-     "ftMade": 26,
-     "ftAttempted": 31
+     "fgMade": 96,
+     "fgAttempted": 188,
+     "threeMade": 32,
+     "threeAttempted": 86,
+     "ftMade": 28,
+     "ftAttempted": 33
     }
    },
    "lastFull": {
@@ -293,19 +293,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
    "current": {
     "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 494.9,
-     "points": 190,
-     "rebounds": 84,
+     "games": 18,
+     "started": 18,
+     "minutes": 526.2,
+     "points": 203,
+     "rebounds": 89,
      "assists": 39,
-     "steals": 14,
+     "steals": 15,
      "blocks": 8,
-     "turnovers": 19,
-     "fgMade": 64,
-     "fgAttempted": 150,
-     "threeMade": 16,
-     "threeAttempted": 62,
+     "turnovers": 20,
+     "fgMade": 70,
+     "fgAttempted": 163,
+     "threeMade": 17,
+     "threeAttempted": 67,
      "ftMade": 46,
      "ftAttempted": 61
     }
@@ -383,19 +383,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
    "current": {
     "regular": {
-     "games": 14,
-     "started": 14,
-     "minutes": 407.5,
-     "points": 180,
-     "rebounds": 49,
-     "assists": 34,
-     "steals": 17,
+     "games": 15,
+     "started": 15,
+     "minutes": 434.8,
+     "points": 190,
+     "rebounds": 52,
+     "assists": 37,
+     "steals": 18,
      "blocks": 0,
      "turnovers": 20,
-     "fgMade": 65,
-     "fgAttempted": 143,
-     "threeMade": 29,
-     "threeAttempted": 79,
+     "fgMade": 69,
+     "fgAttempted": 153,
+     "threeMade": 31,
+     "threeAttempted": 86,
      "ftMade": 21,
      "ftAttempted": 27
     }
@@ -473,21 +473,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png",
    "current": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 0,
-     "minutes": 354,
-     "points": 157,
-     "rebounds": 33,
-     "assists": 36,
-     "steals": 9,
+     "minutes": 374.7,
+     "points": 163,
+     "rebounds": 35,
+     "assists": 38,
+     "steals": 11,
      "blocks": 2,
-     "turnovers": 17,
-     "fgMade": 52,
-     "fgAttempted": 130,
+     "turnovers": 18,
+     "fgMade": 54,
+     "fgAttempted": 137,
      "threeMade": 3,
      "threeAttempted": 19,
-     "ftMade": 50,
-     "ftAttempted": 60
+     "ftMade": 52,
+     "ftAttempted": 62
     }
    },
    "lastFull": {
@@ -546,17 +546,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4698719.png",
    "current": {
     "regular": {
-     "games": 17,
+     "games": 18,
      "started": 1,
-     "minutes": 287.7,
-     "points": 97,
-     "rebounds": 76,
+     "minutes": 295.9,
+     "points": 99,
+     "rebounds": 80,
      "assists": 5,
      "steals": 6,
      "blocks": 9,
      "turnovers": 11,
-     "fgMade": 39,
-     "fgAttempted": 68,
+     "fgMade": 40,
+     "fgAttempted": 70,
      "threeMade": 11,
      "threeAttempted": 30,
      "ftMade": 8,
@@ -583,19 +583,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277848.png",
    "current": {
     "regular": {
-     "games": 17,
+     "games": 18,
      "started": 0,
-     "minutes": 201.1,
-     "points": 100,
-     "rebounds": 61,
-     "assists": 7,
+     "minutes": 210.5,
+     "points": 107,
+     "rebounds": 64,
+     "assists": 8,
      "steals": 4,
      "blocks": 9,
-     "turnovers": 6,
-     "fgMade": 38,
-     "fgAttempted": 75,
-     "threeMade": 3,
-     "threeAttempted": 10,
+     "turnovers": 7,
+     "fgMade": 41,
+     "fgAttempted": 80,
+     "threeMade": 4,
+     "threeAttempted": 11,
      "ftMade": 21,
      "ftAttempted": 30
     }
@@ -656,19 +656,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592427.png",
    "current": {
     "regular": {
-     "games": 10,
+     "games": 11,
      "started": 0,
-     "minutes": 183.4,
+     "minutes": 194.7,
      "points": 38,
-     "rebounds": 24,
+     "rebounds": 25,
      "assists": 7,
      "steals": 2,
      "blocks": 6,
      "turnovers": 7,
      "fgMade": 14,
-     "fgAttempted": 30,
+     "fgAttempted": 31,
      "threeMade": 7,
-     "threeAttempted": 19,
+     "threeAttempted": 20,
      "ftMade": 3,
      "ftAttempted": 4
     }
@@ -910,19 +910,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png",
    "current": {
     "regular": {
-     "games": 4,
+     "games": 5,
      "started": 0,
-     "minutes": 20,
-     "points": 11,
-     "rebounds": 1,
-     "assists": 5,
+     "minutes": 31.3,
+     "points": 13,
+     "rebounds": 2,
+     "assists": 7,
      "steals": 0,
      "blocks": 1,
-     "turnovers": 2,
-     "fgMade": 4,
-     "fgAttempted": 7,
+     "turnovers": 3,
+     "fgMade": 5,
+     "fgAttempted": 10,
      "threeMade": 1,
-     "threeAttempted": 1,
+     "threeAttempted": 3,
      "ftMade": 2,
      "ftAttempted": 2
     }
@@ -963,6 +963,96 @@
      "threeAttempted": 4,
      "ftMade": 2,
      "ftAttempted": 3
+    }
+   }
+  },
+  {
+   "id": "strawju01",
+   "name": "Julian Strawther",
+   "number": "1",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 6\"",
+    "weight": 205,
+    "birthDate": "2002-04-18",
+    "experience": 3,
+    "college": "Gonzaga",
+    "birthPlace": "Las Vegas, NV"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png",
+   "current": {
+    "regular": {
+     "games": 2,
+     "started": 0,
+     "minutes": 31.1,
+     "points": 17,
+     "rebounds": 4,
+     "assists": 4,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 1,
+     "fgMade": 4,
+     "fgAttempted": 13,
+     "threeMade": 2,
+     "threeAttempted": 7,
+     "ftMade": 7,
+     "ftAttempted": 7
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 57,
+     "started": 14,
+     "minutes": 861.3,
+     "points": 413,
+     "rebounds": 114,
+     "assists": 61,
+     "steals": 25,
+     "blocks": 6,
+     "turnovers": 36,
+     "fgMade": 149,
+     "fgAttempted": 319,
+     "threeMade": 58,
+     "threeAttempted": 150,
+     "ftMade": 57,
+     "ftAttempted": 70
+    },
+    "playoffs": {
+     "games": 2,
+     "started": 0,
+     "minutes": 18.2,
+     "points": 6,
+     "rebounds": 3,
+     "assists": 0,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 2,
+     "fgMade": 2,
+     "fgAttempted": 7,
+     "threeMade": 1,
+     "threeAttempted": 3,
+     "ftMade": 1,
+     "ftAttempted": 2
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 9,
+     "started": 0,
+     "minutes": 71.2,
+     "points": 33,
+     "rebounds": 14,
+     "assists": 4,
+     "steals": 0,
+     "blocks": 1,
+     "turnovers": 3,
+     "fgMade": 11,
+     "fgAttempted": 30,
+     "threeMade": 2,
+     "threeAttempted": 16,
+     "ftMade": 9,
+     "ftAttempted": 13
     }
    }
   },
@@ -1036,96 +1126,6 @@
      "threeAttempted": 45,
      "ftMade": 23,
      "ftAttempted": 29
-    }
-   }
-  },
-  {
-   "id": "strawju01",
-   "name": "Julian Strawther",
-   "number": "1",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 205,
-    "birthDate": "2002-04-18",
-    "experience": 3,
-    "college": "Gonzaga",
-    "birthPlace": "Las Vegas, NV"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png",
-   "current": {
-    "regular": {
-     "games": 1,
-     "started": 0,
-     "minutes": 14.5,
-     "points": 5,
-     "rebounds": 3,
-     "assists": 2,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 2,
-     "fgAttempted": 5,
-     "threeMade": 1,
-     "threeAttempted": 3,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 57,
-     "started": 14,
-     "minutes": 861.3,
-     "points": 413,
-     "rebounds": 114,
-     "assists": 61,
-     "steals": 25,
-     "blocks": 6,
-     "turnovers": 36,
-     "fgMade": 149,
-     "fgAttempted": 319,
-     "threeMade": 58,
-     "threeAttempted": 150,
-     "ftMade": 57,
-     "ftAttempted": 70
-    },
-    "playoffs": {
-     "games": 2,
-     "started": 0,
-     "minutes": 18.2,
-     "points": 6,
-     "rebounds": 3,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 2,
-     "fgMade": 2,
-     "fgAttempted": 7,
-     "threeMade": 1,
-     "threeAttempted": 3,
-     "ftMade": 1,
-     "ftAttempted": 2
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 9,
-     "started": 0,
-     "minutes": 71.2,
-     "points": 33,
-     "rebounds": 14,
-     "assists": 4,
-     "steals": 0,
-     "blocks": 1,
-     "turnovers": 3,
-     "fgMade": 11,
-     "fgAttempted": 30,
-     "threeMade": 2,
-     "threeAttempted": 16,
-     "ftMade": 9,
-     "ftAttempted": 13
     }
    }
   },
