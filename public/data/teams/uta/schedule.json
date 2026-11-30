@@ -561,7 +561,18 @@
    "home": true,
    "opponent": "MIL",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "KJZZ",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Jazz+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601224",
@@ -570,7 +581,18 @@
    "home": false,
    "opponent": "LAL",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "KJZZ",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Jazz+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600347",

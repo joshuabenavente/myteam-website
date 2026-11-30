@@ -433,6 +433,11 @@
      "name": "NBC Sports Network",
      "scope": "national",
      "kind": "tv"
+    },
+    {
+     "name": "WPLG Local 10/Local10+ Platinum",
+     "scope": "local",
+     "kind": "tv"
     }
    ]
   },
@@ -443,7 +448,13 @@
    "home": true,
    "opponent": "CLE",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "WPLG Local 10/Local10+ Platinum",
+     "scope": "local",
+     "kind": "tv"
+    }
+   ]
   },
   {
    "id": "0022600345",
