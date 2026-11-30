@@ -472,7 +472,11 @@
    "startUtc": "2026-11-29T23:00:00Z",
    "home": true,
    "opponent": "NOP",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KATU ABC 2/KUNP",
