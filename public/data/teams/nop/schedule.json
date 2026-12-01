@@ -565,7 +565,18 @@
    "home": true,
    "opponent": "GSW",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "GCSEN",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Pelicans+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601219",
@@ -574,7 +585,18 @@
    "home": false,
    "opponent": "BKN",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "GCSEN",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Pelicans+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600354",
