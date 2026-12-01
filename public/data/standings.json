@@ -558,13 +558,13 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 2,
-   "losses": 17,
+   "losses": 18,
    "divisionRank": 5,
    "conferenceRank": 15,
-   "divisionGamesBehind": 13,
+   "divisionGamesBehind": 13.5,
    "home": {
     "wins": 1,
-    "losses": 11
+    "losses": 12
    },
    "road": {
     "wins": 1,
@@ -574,7 +574,7 @@
     "wins": 1,
     "losses": 9
    },
-   "streak": "L3"
+   "streak": "L4"
   },
   "SAS": {
    "abbr": "SAS",
@@ -672,24 +672,24 @@
    "abbr": "NOP",
    "conference": "West",
    "division": "Southwest",
-   "wins": 6,
+   "wins": 7,
    "losses": 15,
    "divisionRank": 5,
    "conferenceRank": 12,
-   "divisionGamesBehind": 10.5,
+   "divisionGamesBehind": 10,
    "home": {
     "wins": 4,
     "losses": 8
    },
    "road": {
-    "wins": 2,
+    "wins": 3,
     "losses": 7
    },
    "lastTen": {
-    "wins": 2,
-    "losses": 8
+    "wins": 3,
+    "losses": 7
    },
-   "streak": "L1"
+   "streak": "W1"
   }
  }
 }
