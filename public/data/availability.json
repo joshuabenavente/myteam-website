@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T19:23:53.621Z",
+ "updatedAt": "2026-12-01T21:24:02.915Z",
  "teams": {
   "ATL": [
    {
@@ -693,6 +693,13 @@
     "returnDate": "2026-12-03"
    },
    {
+    "name": "Robert Williams III",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-03"
+   },
+   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -718,13 +725,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Quadriceps (bruise)",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Robert Williams III",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
     "returnDate": "2026-12-01"
    }
   ],
