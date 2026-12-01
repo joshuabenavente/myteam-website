@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T18:23:41.972Z",
+ "updatedAt": "2026-12-01T19:23:53.621Z",
  "teams": {
   "ATL": [
    {
@@ -123,6 +123,13 @@
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2026-12-15"
+   },
+   {
+    "name": "Norchad Omier",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot (surgery)",
+    "returnDate": "2027-01-13"
    }
   ],
   "DAL": [
@@ -297,17 +304,17 @@
   "HOU": [
    {
     "name": "Fred VanVleet",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Isaiah Crawford",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-06"
    }
   ],
   "IND": [
@@ -357,10 +364,10 @@
    },
    {
     "name": "Yanic Konan Niederhauser",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Toe (soreness)",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-02"
    }
   ],
   "MEM": [
@@ -530,17 +537,17 @@
    },
    {
     "name": "Jordan Clarkson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Josh Hart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-02"
    }
   ],
   "OKC": [
