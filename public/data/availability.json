@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T02:23:46.940Z",
+ "updatedAt": "2026-12-01T04:23:44.416Z",
  "teams": {
   "ATL": [
    {
@@ -164,38 +164,38 @@
   ],
   "DEN": [
    {
-    "name": "Aaron Gordon",
+    "name": "Spencer Jones",
     "status": "Out",
     "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Aaron Gordon",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Christian Braun",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-02"
    },
    {
     "name": "DeMar DeRozan",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Jamal Murray",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Spencer Jones",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Thumb (sprain)",
     "returnDate": "2026-12-02"
    }
   ],
@@ -203,7 +203,7 @@
    {
     "name": "Cade Cunningham",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-02"
    },
@@ -224,7 +224,7 @@
    {
     "name": "Kevin Huerter",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (bruise)",
     "returnDate": "2026-12-02"
    },
