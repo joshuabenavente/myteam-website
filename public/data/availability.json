@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:23:42.891Z",
+ "updatedAt": "2026-12-01T15:23:46.882Z",
  "teams": {
   "ATL": [
    {
@@ -164,13 +164,6 @@
   ],
   "DEN": [
    {
-    "name": "Spencer Jones",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Aaron Gordon",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -197,6 +190,13 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Spencer Jones",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-02"
    }
   ],
   "DET": [
@@ -217,7 +217,7 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-02"
    },
@@ -295,6 +295,13 @@
    }
   ],
   "HOU": [
+   {
+    "name": "Fred VanVleet",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-01"
+   },
    {
     "name": "Isaiah Crawford",
     "status": "Day-To-Day",
@@ -831,7 +838,7 @@
    {
     "name": "Tristan Vukcevic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-03"
    },
