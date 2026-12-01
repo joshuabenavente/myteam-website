@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-01T06:18:46.561Z",
+ "updatedAt": "2026-12-01T12:18:45.079Z",
  "teamGamesPlayed": {
   "regular": 19,
   "playoffs": 0
@@ -1195,6 +1195,61 @@
     }
    },
    "lastToDate": {}
+  },
+  {
+   "id": "porteke02",
+   "name": "Kevin Porter Jr.",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 203,
+    "birthDate": "2000-05-04",
+    "experience": 6,
+    "college": "USC",
+    "birthPlace": "Seattle, WA"
+   },
+   "number": "7",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+   "current": {},
+   "lastFull": {
+    "regular": {
+     "games": 38,
+     "started": 36,
+     "minutes": 1261.3,
+     "points": 661,
+     "rebounds": 198,
+     "assists": 280,
+     "steals": 83,
+     "blocks": 19,
+     "turnovers": 110,
+     "fgMade": 239,
+     "fgAttempted": 514,
+     "threeMade": 46,
+     "threeAttempted": 143,
+     "ftMade": 137,
+     "ftAttempted": 156
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 1,
+     "started": 1,
+     "minutes": 9.4,
+     "points": 10,
+     "rebounds": 0,
+     "assists": 2,
+     "steals": 1,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 3,
+     "fgAttempted": 5,
+     "threeMade": 2,
+     "threeAttempted": 3,
+     "ftMade": 2,
+     "ftAttempted": 2
+    }
+   }
   },
   {
    "id": "pendano01",
