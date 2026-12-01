@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:23:47.902Z",
+ "updatedAt": "2026-12-01T01:23:51.916Z",
  "teams": {
   "ATL": [
    {
@@ -188,7 +188,7 @@
     "name": "Jamal Murray",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Rest",
+    "reason": "Knee",
     "returnDate": "2026-12-02"
    },
    {
@@ -667,9 +667,9 @@
    {
     "name": "Chris Youngblood",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Heel (bruise)",
-    "returnDate": "2026-12-05"
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Damian Lillard",
@@ -693,10 +693,17 @@
     "returnDate": "2027-01-12"
    },
    {
+    "name": "Yang Hansen",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-03"
+   },
+   {
     "name": "Deni Avdija",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Leg",
+    "reason": "Quadriceps (bruise)",
     "returnDate": "2026-12-01"
    },
    {
@@ -704,13 +711,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Yang Hansen",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-01"
    }
   ],
@@ -807,10 +807,10 @@
    },
    {
     "name": "Svi Mykhailiuk",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-01"
+    "returnDate": "2026-12-03"
    }
   ],
   "WAS": [

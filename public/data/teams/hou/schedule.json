@@ -406,7 +406,11 @@
    "startUtc": "2026-12-01T00:30:00Z",
    "home": true,
    "opponent": "LAL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "Peacock",
