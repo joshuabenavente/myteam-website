@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T01:23:51.916Z",
+ "updatedAt": "2026-12-01T02:23:46.940Z",
  "teams": {
   "ATL": [
    {
@@ -478,13 +478,6 @@
   ],
   "NOP": [
    {
-    "name": "Bennedict Mathurin",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-11-30"
-   },
-   {
     "name": "Dejounte Murray",
     "status": "Out",
     "gameTimeDecision": false,
@@ -527,6 +520,13 @@
     "gameTimeDecision": false,
     "reason": "Concussion",
     "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Jordan Clarkson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-01"
    },
    {
     "name": "Josh Hart",
