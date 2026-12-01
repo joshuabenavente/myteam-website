@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T21:24:02.915Z",
+ "updatedAt": "2026-12-01T22:23:38.423Z",
  "teams": {
   "ATL": [
    {
@@ -130,6 +130,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
+   },
+   {
+    "name": "James Harden",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-01"
    }
   ],
   "DAL": [
@@ -171,11 +178,16 @@
   ],
   "DEN": [
    {
+    "name": "Spencer Jones",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Aaron Gordon",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-02"
+    "gameTimeDecision": false
    },
    {
     "name": "Christian Braun",
@@ -187,23 +199,7 @@
    {
     "name": "DeMar DeRozan",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Jamal Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Spencer Jones",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-02"
+    "gameTimeDecision": false
    }
   ],
   "DET": [
@@ -629,13 +625,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Kevin Porter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-02"
    }
   ],
   "PHI": [
