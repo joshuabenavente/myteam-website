@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T04:23:44.416Z",
+ "updatedAt": "2026-12-01T05:23:40.847Z",
  "teams": {
   "ATL": [
    {
@@ -41,8 +41,8 @@
   "BOS": [
    {
     "name": "Paul George",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2026-12-02"
    }
@@ -127,16 +127,9 @@
   ],
   "DAL": [
    {
-    "name": "Caleb Martin",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (surgery)",
     "returnDate": "2026-12-02"
    },
@@ -157,8 +150,15 @@
    {
     "name": "Tobi Lawal",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Groin (strain)",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Caleb Martin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-02"
    }
   ],
@@ -222,25 +222,25 @@
     "returnDate": "2026-12-02"
    },
    {
-    "name": "Kevin Huerter",
+    "name": "Taurean Prince",
     "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (surgery)",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Kevin Huerter",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Calf (bruise)",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Paul Reed",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Wrist (sprain)",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Taurean Prince",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (surgery)",
-    "returnDate": "2026-12-26"
    }
   ],
   "GSW": [
@@ -425,16 +425,9 @@
   ],
   "MIL": [
    {
-    "name": "Jaime Jaquez Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Kasparas Jakucionis",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-02"
    },
@@ -444,6 +437,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Jaime Jaquez Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-02"
    }
   ],
   "MIN": [
@@ -486,23 +486,9 @@
    },
    {
     "name": "Herbert Jones",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee (tendinitis)",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Trey Murphy III",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Yves Missi",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (soreness)",
     "returnDate": "2026-12-02"
    },
    {
@@ -511,6 +497,20 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-01"
+   },
+   {
+    "name": "Trey Murphy III",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-02"
+   },
+   {
+    "name": "Yves Missi",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-02"
    }
   ],
   "NYK": [
@@ -540,7 +540,7 @@
    {
     "name": "Aday Mara",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Lower Leg (bruise)",
     "returnDate": "2026-12-02"
    },
@@ -568,7 +568,7 @@
    {
     "name": "Jaylin Williams",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-02"
    },
@@ -739,13 +739,6 @@
   ],
   "SAS": [
    {
-    "name": "Dylan Harper",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hip",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": false,
@@ -760,9 +753,16 @@
     "returnDate": "2026-12-04"
    },
    {
+    "name": "Dylan Harper",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip",
+    "returnDate": "2026-12-02"
+   },
+   {
     "name": "Victor Wembanyama",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-02"
    }
