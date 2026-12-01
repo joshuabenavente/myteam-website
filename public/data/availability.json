@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:23:38.423Z",
+ "updatedAt": "2026-12-01T23:23:40.076Z",
  "teams": {
   "ATL": [
    {
@@ -36,22 +36,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Nickeil Alexander-Walker",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-01"
-   }
-  ],
-  "BOS": [
-   {
-    "name": "Paul George",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-02"
    }
   ],
   "BKN": [
@@ -95,18 +79,18 @@
     "returnDate": "2026-12-13"
    },
    {
+    "name": "Leonard Miller",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (soreness)",
+    "returnDate": "2026-12-03"
+   },
+   {
     "name": "Norman Powell",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-03"
-   },
-   {
-    "name": "Leonard Miller",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (soreness)",
-    "returnDate": "2026-12-01"
    }
   ],
   "CLE": [
@@ -116,6 +100,13 @@
     "gameTimeDecision": false,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-10"
+   },
+   {
+    "name": "James Harden",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-03"
    },
    {
     "name": "Nae'Qwan Tomlin",
@@ -130,13 +121,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
-   },
-   {
-    "name": "James Harden",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-01"
    }
   ],
   "DAL": [
@@ -185,21 +169,11 @@
     "returnDate": "2026-12-06"
    },
    {
-    "name": "Aaron Gordon",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
-   },
-   {
     "name": "Christian Braun",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "DeMar DeRozan",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
    }
   ],
   "DET": [
@@ -220,9 +194,9 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-05"
    },
    {
     "name": "Taurean Prince",
@@ -327,20 +301,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-01"
    }
   ],
   "LAC": [
@@ -417,30 +377,7 @@
     "returnDate": "2026-12-01"
    }
   ],
-  "MIA": [
-   {
-    "name": "Giannis Antetokounmpo",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg",
-    "returnDate": "2026-12-01"
-   },
-   {
-    "name": "Pelle Larsson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (inflammation)",
-    "returnDate": "2026-12-01"
-   }
-  ],
   "MIL": [
-   {
-    "name": "Kasparas Jakucionis",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-02"
-   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -493,6 +430,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2026-12-07"
+   },
+   {
+    "name": "Bennedict Mathurin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Herbert Jones",
@@ -648,13 +592,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Dominick Barlow",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-01"
    }
   ],
   "PHX": [
@@ -760,13 +697,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hip",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
     "returnDate": "2026-12-02"
    }
   ],
