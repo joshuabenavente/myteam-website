@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T06:23:44.668Z",
+ "updatedAt": "2026-12-02T15:24:04.290Z",
  "teams": {
   "ATL": [
    {
@@ -26,7 +26,7 @@
    {
     "name": "Jock Landale",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-04"
    },
@@ -79,17 +79,17 @@
     "returnDate": "2026-12-13"
    },
    {
-    "name": "Leonard Miller",
+    "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (soreness)",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-03"
    },
    {
-    "name": "Norman Powell",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
+    "name": "Leonard Miller",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-03"
    }
   ],
@@ -100,13 +100,6 @@
     "gameTimeDecision": false,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-10"
-   },
-   {
-    "name": "James Harden",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2026-12-03"
    },
    {
     "name": "Nae'Qwan Tomlin",
@@ -121,6 +114,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
+   },
+   {
+    "name": "James Harden",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-03"
    }
   ],
   "DAL": [
@@ -252,7 +252,7 @@
    {
     "name": "Stephen Curry",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Abdomen",
     "returnDate": "2026-12-07"
    }
@@ -260,15 +260,15 @@
   "HOU": [
    {
     "name": "Fred VanVleet",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2026-12-06"
    },
    {
     "name": "Isaiah Crawford",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-06"
    }
@@ -313,8 +313,8 @@
    },
    {
     "name": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-02"
    }
@@ -366,20 +366,13 @@
    },
    {
     "name": "Zach Edey",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-02"
    }
   ],
   "MIL": [
-   {
-    "name": "Kasparas Jakucionis",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle",
-    "returnDate": "2026-12-06"
-   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -420,7 +413,7 @@
    {
     "name": "LaMelo Ball",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-02"
    }
@@ -473,21 +466,21 @@
    {
     "name": "Andre Drummond",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Concussion",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Jordan Clarkson",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Josh Hart",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf",
     "returnDate": "2026-12-02"
    }
@@ -570,14 +563,14 @@
    {
     "name": "Dean Wade",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-02"
    },
    {
     "name": "Jaylen Brown",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-02"
    }
@@ -595,22 +588,15 @@
    {
     "name": "Chris Youngblood",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Heel (bruise)",
     "returnDate": "2026-12-03"
    },
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (soreness)",
-    "returnDate": "2026-12-03"
-   },
-   {
-    "name": "Robert Williams III",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
     "returnDate": "2026-12-03"
    },
    {
@@ -628,9 +614,16 @@
     "returnDate": "2027-01-12"
    },
    {
+    "name": "Robert Williams III",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-03"
+   },
+   {
     "name": "Yang Hansen",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-03"
    }
@@ -706,13 +699,6 @@
     "returnDate": "2026-12-14"
    },
    {
-    "name": "Josh Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-03"
-   },
-   {
     "name": "Lauri Markkanen",
     "status": "Out",
     "gameTimeDecision": false,
@@ -720,9 +706,16 @@
     "returnDate": "2027-01-04"
    },
    {
+    "name": "Josh Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-03"
+   },
+   {
     "name": "Svi Mykhailiuk",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-03"
    }
