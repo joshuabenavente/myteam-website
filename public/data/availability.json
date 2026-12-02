@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T03:23:52.789Z",
+ "updatedAt": "2026-12-02T04:23:39.848Z",
  "teams": {
   "ATL": [
    {
@@ -287,6 +287,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "status": "Out",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-02"
    }
   ],
   "LAC": [
@@ -688,6 +695,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Scottie Barnes",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-01"
    }
   ],
   "UTA": [
@@ -697,6 +711,13 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Josh Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-03"
    },
    {
     "name": "Lauri Markkanen",
