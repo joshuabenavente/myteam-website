@@ -570,7 +570,18 @@
    "home": false,
    "opponent": "UTA",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "MY24",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Bucks+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022601221",
@@ -579,7 +590,18 @@
    "home": true,
    "opponent": "TOR",
    "status": "scheduled",
-   "broadcasts": []
+   "broadcasts": [
+    {
+     "name": "MY24",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "Bucks+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600341",
