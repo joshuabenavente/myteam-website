@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:23:52.159Z",
+ "updatedAt": "2026-12-02T22:23:34.553Z",
  "teams": {
   "ATL": [
    {
@@ -312,6 +312,13 @@
     "returnDate": "2026-12-06"
    },
    {
+    "name": "Brandon Ingram",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Achilles",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
@@ -320,9 +327,16 @@
    },
    {
     "name": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Toe (soreness)",
+    "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Rui Hachimura",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Toe (soreness)",
+    "reason": "Hamstring",
     "returnDate": "2026-12-02"
    }
   ],
@@ -609,10 +623,10 @@
    },
    {
     "name": "LeBron James",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-04"
    }
   ],
   "PHX": [
