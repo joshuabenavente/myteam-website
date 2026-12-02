@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:23:35.632Z",
+ "updatedAt": "2026-12-02T18:23:46.253Z",
  "teams": {
   "ATL": [
    {
@@ -28,7 +28,7 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
-    "returnDate": "2026-12-04"
+    "returnDate": "2026-12-02"
    },
    {
     "name": "Mouhamed Gueye",
@@ -187,9 +187,9 @@
    {
     "name": "Cade Cunningham",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-05"
    },
    {
     "name": "Ebuka Okorie",
@@ -577,15 +577,36 @@
    {
     "name": "Dean Wade",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-04"
+   },
+   {
+    "name": "Dominick Barlow",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-04"
    },
    {
     "name": "Jaylen Brown",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
+    "returnDate": "2026-12-04"
+   },
+   {
+    "name": "Joel Embiid",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot",
+    "returnDate": "2026-12-04"
+   },
+   {
+    "name": "LeBron James",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
     "returnDate": "2026-12-02"
    }
   ],
