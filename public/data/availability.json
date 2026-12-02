@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:23:50.284Z",
+ "updatedAt": "2026-12-02T21:23:52.159Z",
  "teams": {
   "ATL": [
    {
@@ -81,9 +81,9 @@
    {
     "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Leonard Miller",
@@ -421,6 +421,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Rudy Gobert",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-02"
    }
   ],
   "NOP": [
@@ -615,6 +622,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Jalen Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-02"
    }
   ],
   "POR": [
@@ -792,9 +806,9 @@
    {
     "name": "Tristan Vukcevic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Felix Okpara",
