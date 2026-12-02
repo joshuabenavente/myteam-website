@@ -392,7 +392,11 @@
    "startUtc": "2026-12-02T00:30:00Z",
    "home": true,
    "opponent": "ATL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WPLG Local 10/Local10+ Platinum",
