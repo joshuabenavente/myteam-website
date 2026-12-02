@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T22:23:34.553Z",
+ "updatedAt": "2026-12-02T23:23:42.215Z",
  "teams": {
   "ATL": [
    {
@@ -22,13 +22,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-07-01"
-   },
-   {
-    "name": "Jock Landale",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Toe (sprain)",
-    "returnDate": "2026-12-02"
    },
    {
     "name": "Mouhamed Gueye",
@@ -125,6 +118,13 @@
   ],
   "DAL": [
    {
+    "name": "Caleb Martin",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-04"
+   },
+   {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
@@ -158,13 +158,6 @@
     "gameTimeDecision": false,
     "reason": "Groin (strain)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Caleb Martin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-02"
    }
   ],
   "DEN": [
@@ -173,14 +166,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Christian Braun",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-17"
    }
   ],
   "DET": [
@@ -211,20 +197,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Kevin Huerter",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf (bruise)",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Paul Reed",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (sprain)",
-    "returnDate": "2026-12-02"
    }
   ],
   "GSW": [
@@ -702,7 +674,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-06"
+    "returnDate": "2026-12-16"
    }
   ],
   "SAS": [
