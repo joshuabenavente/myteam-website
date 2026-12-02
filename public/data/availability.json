@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T23:23:40.076Z",
+ "updatedAt": "2026-12-02T00:23:41.837Z",
  "teams": {
   "ATL": [
    {
@@ -127,9 +127,16 @@
    {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Marcus Sasser",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Leg",
+    "returnDate": "2026-12-04"
    },
    {
     "name": "Sergio de Larrea",
@@ -143,14 +150,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-04"
+    "returnDate": "2026-12-19"
    },
    {
     "name": "Tobi Lawal",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Caleb Martin",
@@ -196,7 +203,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-05"
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Taurean Prince",
@@ -326,6 +333,15 @@
     "returnDate": "2026-12-02"
    }
   ],
+  "LAL": [
+   {
+    "name": "Matisse Thybulle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-02"
+   }
+  ],
   "MEM": [
    {
     "name": "Cameron Boozer",
@@ -368,16 +384,16 @@
     "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Isaiah Stewart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip",
-    "returnDate": "2026-12-01"
    }
   ],
   "MIL": [
+   {
+    "name": "Kasparas Jakucionis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-06"
+   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -492,13 +508,6 @@
   ],
   "OKC": [
    {
-    "name": "Aday Mara",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg (bruise)",
-    "returnDate": "2026-12-02"
-   },
-   {
     "name": "Cason Wallace",
     "status": "Out",
     "gameTimeDecision": false,
@@ -522,16 +531,9 @@
    {
     "name": "Jaylin Williams",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Nikola Topic",
-    "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Hip (strain)",
-    "returnDate": "2026-12-13"
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-09"
    },
    {
     "name": "Thomas Sorber",
@@ -686,6 +688,13 @@
     "returnDate": "2026-12-04"
    },
    {
+    "name": "Stephon Castle",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hip",
+    "returnDate": "2026-12-04"
+   },
+   {
     "name": "Tobias Harris",
     "status": "Out",
     "gameTimeDecision": false,
@@ -693,10 +702,10 @@
     "returnDate": "2026-12-04"
    },
    {
-    "name": "Dylan Harper",
+    "name": "Julian Champagnie",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Hip",
+    "reason": "Hamstring",
     "returnDate": "2026-12-02"
    }
   ],

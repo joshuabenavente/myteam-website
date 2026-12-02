@@ -410,7 +410,11 @@
    "startUtc": "2026-12-02T00:00:00Z",
    "home": false,
    "opponent": "PHI",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "DAZN-MEM",
