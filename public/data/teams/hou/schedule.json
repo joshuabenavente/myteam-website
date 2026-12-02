@@ -430,7 +430,11 @@
    "startUtc": "2026-12-02T01:30:00Z",
    "home": true,
    "opponent": "TOR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "SCHN/SCHN+",
