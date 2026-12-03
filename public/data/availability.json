@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T23:23:42.215Z",
+ "updatedAt": "2026-12-03T00:23:42.337Z",
  "teams": {
   "ATL": [
    {
@@ -370,13 +370,6 @@
     "gameTimeDecision": true,
     "reason": "Ankle (soreness)",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Jaime Jaquez Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-02"
    }
   ],
   "MIN": [
@@ -451,20 +444,6 @@
     "gameTimeDecision": true,
     "reason": "Hip",
     "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Trey Murphy III",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-02"
-   },
-   {
-    "name": "Yves Missi",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-02"
    }
   ],
   "NYK": [
@@ -483,11 +462,11 @@
     "returnDate": "2026-12-06"
    },
    {
-    "name": "Josh Hart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf",
-    "returnDate": "2026-12-02"
+    "name": "Karl-Anthony Towns",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Achilles (soreness)",
+    "returnDate": "2026-12-06"
    }
   ],
   "OKC": [
@@ -698,13 +677,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-04"
-   },
-   {
-    "name": "Julian Champagnie",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-02"
    }
   ],
   "TOR": [
@@ -738,10 +710,10 @@
    },
    {
     "name": "Scottie Barnes",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-07"
    }
   ],
   "UTA": [

@@ -426,7 +426,11 @@
    "startUtc": "2026-12-03T00:00:00Z",
    "home": true,
    "opponent": "MEM",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV20 Detroit/DAZN-DET",
