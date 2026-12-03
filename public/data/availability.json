@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T06:23:42.276Z",
+ "updatedAt": "2026-12-03T15:23:47.648Z",
  "teams": {
   "ATL": [
    {
@@ -35,7 +35,7 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-07"
    },
@@ -263,7 +263,7 @@
    {
     "name": "Tyrese Haliburton",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-07"
    },
@@ -272,7 +272,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Foot (soreness)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-07"
    },
    {
     "name": "T.J. McConnell",
@@ -286,7 +286,7 @@
    {
     "name": "Bradley Beal",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (inflammation)",
     "returnDate": "2026-12-06"
    },
@@ -316,7 +316,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Groin (soreness)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Rui Hachimura",
@@ -376,7 +376,7 @@
    {
     "name": "Kasparas Jakucionis",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Coach's Decision",
     "returnDate": "2026-12-06"
    },
@@ -392,7 +392,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-05"
    }
   ],
   "MIN": [
@@ -517,9 +517,9 @@
    {
     "name": "Jaylin Williams",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-09"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Thomas Sorber",
@@ -540,28 +540,28 @@
    {
     "name": "Izaiyah Nelson",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (surgery)",
     "returnDate": "2026-12-06"
    },
    {
     "name": "Jonathan Isaac",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-06"
    },
    {
     "name": "Noah Penda",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-06"
    },
    {
     "name": "Paolo Banchero",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
    }
@@ -614,7 +614,7 @@
    {
     "name": "Dejounte Murray",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-06"
    },
@@ -690,14 +690,14 @@
    {
     "name": "Jayden Quaintance",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-04"
    },
    {
     "name": "Tobias Harris",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-04"
    },
@@ -713,7 +713,7 @@
    {
     "name": "Kawhi Leonard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (inflammation)",
     "returnDate": "2026-12-07"
    },
