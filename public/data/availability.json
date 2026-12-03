@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T00:23:42.337Z",
+ "updatedAt": "2026-12-03T01:23:48.822Z",
  "teams": {
   "ATL": [
    {
@@ -582,18 +582,18 @@
   ],
   "PHX": [
    {
+    "name": "Jalen Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Mark Williams",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Jalen Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-02"
    }
   ],
   "POR": [
@@ -607,9 +607,9 @@
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (soreness)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-05"
    },
    {
     "name": "Shaedon Sharpe",
@@ -626,17 +626,17 @@
     "returnDate": "2027-01-12"
    },
    {
+    "name": "Yang Hansen",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-05"
+   },
+   {
     "name": "Robert Williams III",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
-    "returnDate": "2026-12-03"
-   },
-   {
-    "name": "Yang Hansen",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-03"
    }
   ],
@@ -725,6 +725,13 @@
     "returnDate": "2026-12-14"
    },
    {
+    "name": "Josh Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Lauri Markkanen",
     "status": "Out",
     "gameTimeDecision": false,
@@ -732,18 +739,11 @@
     "returnDate": "2027-01-04"
    },
    {
-    "name": "Josh Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-03"
-   },
-   {
     "name": "Svi Mykhailiuk",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-03"
+    "returnDate": "2026-12-06"
    }
   ],
   "WAS": [

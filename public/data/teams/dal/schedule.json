@@ -511,7 +511,11 @@
    "startUtc": "2026-12-03T01:00:00Z",
    "home": true,
    "opponent": "ORL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KFAA/WFAA",
