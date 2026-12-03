@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-03T04:21:06.740Z",
+ "updatedAt": "2026-12-03T10:21:09.437Z",
  "teamGamesPlayed": {
   "regular": 21,
   "playoffs": 0
@@ -1148,6 +1148,43 @@
    "lastToDate": {}
   },
   {
+   "id": "bittlna01",
+   "name": "Nate Bittle",
+   "number": "12",
+   "position": "C",
+   "twoWay": true,
+   "bio": {
+    "height": "7' 0\"",
+    "weight": 250,
+    "birthDate": "2003-06-03",
+    "experience": 0,
+    "college": "Oregon",
+    "birthPlace": "Central Point, OR"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
+   "current": {
+    "regular": {
+     "games": 1,
+     "started": 0,
+     "minutes": 9.5,
+     "points": 0,
+     "rebounds": 0,
+     "assists": 0,
+     "steals": 0,
+     "blocks": 1,
+     "turnovers": 2,
+     "fgMade": 0,
+     "fgAttempted": 0,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   },
+   "lastFull": {},
+   "lastToDate": {}
+  },
+  {
    "id": "mcculke01",
    "name": "Kevin McCullar Jr.",
    "position": "SF",
@@ -1182,25 +1219,6 @@
      "ftAttempted": 5
     }
    },
-   "lastToDate": {}
-  },
-  {
-   "id": "bittlna01",
-   "name": "Nate Bittle",
-   "position": "C",
-   "twoWay": true,
-   "bio": {
-    "height": "7' 0\"",
-    "weight": 250,
-    "birthDate": "2003-06-03",
-    "experience": 0,
-    "college": "Oregon",
-    "birthPlace": "Central Point, OR"
-   },
-   "number": "12",
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
-   "current": {},
-   "lastFull": {},
    "lastToDate": {}
   }
  ]
