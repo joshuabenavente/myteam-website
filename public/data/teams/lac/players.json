@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-03T07:23:49.277Z",
+ "updatedAt": "2026-12-03T13:23:50.950Z",
  "teamGamesPlayed": {
   "regular": 21,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png",
    "current": {
     "regular": {
-     "games": 20,
-     "started": 20,
-     "minutes": 658.5,
-     "points": 409,
-     "rebounds": 42,
-     "assists": 133,
+     "games": 21,
+     "started": 21,
+     "minutes": 678.7,
+     "points": 417,
+     "rebounds": 45,
+     "assists": 141,
      "steals": 13,
      "blocks": 5,
      "turnovers": 78,
-     "fgMade": 144,
-     "fgAttempted": 308,
-     "threeMade": 52,
-     "threeAttempted": 138,
-     "ftMade": 69,
-     "ftAttempted": 80
+     "fgMade": 146,
+     "fgAttempted": 317,
+     "threeMade": 53,
+     "threeAttempted": 141,
+     "ftMade": 72,
+     "ftAttempted": 83
     }
    },
    "lastFull": {
@@ -77,6 +77,79 @@
      "threeAttempted": 39,
      "ftMade": 22,
      "ftAttempted": 24
+    }
+   }
+  },
+  {
+   "id": "jonesde02",
+   "name": "Derrick Jones Jr.",
+   "number": "5",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 6\"",
+    "weight": 210,
+    "birthDate": "1997-02-15",
+    "experience": 10,
+    "college": "UNLV",
+    "birthPlace": "Chester, PA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
+   "current": {
+    "regular": {
+     "games": 20,
+     "started": 20,
+     "minutes": 559.7,
+     "points": 221,
+     "rebounds": 89,
+     "assists": 23,
+     "steals": 20,
+     "blocks": 18,
+     "turnovers": 22,
+     "fgMade": 80,
+     "fgAttempted": 151,
+     "threeMade": 32,
+     "threeAttempted": 74,
+     "ftMade": 29,
+     "ftAttempted": 45
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 50,
+     "started": 45,
+     "minutes": 1349.9,
+     "points": 504,
+     "rebounds": 173,
+     "assists": 69,
+     "steals": 45,
+     "blocks": 50,
+     "turnovers": 40,
+     "fgMade": 189,
+     "fgAttempted": 379,
+     "threeMade": 55,
+     "threeAttempted": 153,
+     "ftMade": 71,
+     "ftAttempted": 93
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 13,
+     "started": 13,
+     "minutes": 324.3,
+     "points": 136,
+     "rebounds": 31,
+     "assists": 14,
+     "steals": 11,
+     "blocks": 15,
+     "turnovers": 10,
+     "fgMade": 49,
+     "fgAttempted": 92,
+     "threeMade": 16,
+     "threeAttempted": 46,
+     "ftMade": 22,
+     "ftAttempted": 28
     }
    }
   },
@@ -171,79 +244,6 @@
    }
   },
   {
-   "id": "jonesde02",
-   "name": "Derrick Jones Jr.",
-   "number": "5",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 210,
-    "birthDate": "1997-02-15",
-    "experience": 10,
-    "college": "UNLV",
-    "birthPlace": "Chester, PA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
-   "current": {
-    "regular": {
-     "games": 19,
-     "started": 19,
-     "minutes": 527.1,
-     "points": 194,
-     "rebounds": 82,
-     "assists": 23,
-     "steals": 19,
-     "blocks": 17,
-     "turnovers": 21,
-     "fgMade": 71,
-     "fgAttempted": 139,
-     "threeMade": 28,
-     "threeAttempted": 68,
-     "ftMade": 24,
-     "ftAttempted": 40
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 50,
-     "started": 45,
-     "minutes": 1349.9,
-     "points": 504,
-     "rebounds": 173,
-     "assists": 69,
-     "steals": 45,
-     "blocks": 50,
-     "turnovers": 40,
-     "fgMade": 189,
-     "fgAttempted": 379,
-     "threeMade": 55,
-     "threeAttempted": 153,
-     "ftMade": 71,
-     "ftAttempted": 93
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 13,
-     "started": 13,
-     "minutes": 324.3,
-     "points": 136,
-     "rebounds": 31,
-     "assists": 14,
-     "steals": 11,
-     "blocks": 15,
-     "turnovers": 10,
-     "fgMade": 49,
-     "fgAttempted": 92,
-     "threeMade": 16,
-     "threeAttempted": 46,
-     "ftMade": 22,
-     "ftAttempted": 28
-    }
-   }
-  },
-  {
    "id": "dunnkr01",
    "name": "Kris Dunn",
    "number": "8",
@@ -260,21 +260,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png",
    "current": {
     "regular": {
-     "games": 20,
+     "games": 21,
      "started": 13,
-     "minutes": 499.9,
-     "points": 139,
-     "rebounds": 83,
-     "assists": 78,
-     "steals": 36,
+     "minutes": 527.9,
+     "points": 144,
+     "rebounds": 85,
+     "assists": 82,
+     "steals": 38,
      "blocks": 10,
-     "turnovers": 29,
-     "fgMade": 53,
-     "fgAttempted": 112,
+     "turnovers": 32,
+     "fgMade": 55,
+     "fgAttempted": 116,
      "threeMade": 13,
-     "threeAttempted": 43,
-     "ftMade": 20,
-     "ftAttempted": 23
+     "threeAttempted": 44,
+     "ftMade": 21,
+     "ftAttempted": 25
     }
    },
    "lastFull": {
@@ -333,21 +333,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png",
    "current": {
     "regular": {
-     "games": 20,
-     "started": 14,
-     "minutes": 479.2,
-     "points": 282,
-     "rebounds": 102,
-     "assists": 36,
-     "steals": 9,
-     "blocks": 16,
-     "turnovers": 25,
-     "fgMade": 106,
-     "fgAttempted": 200,
-     "threeMade": 34,
-     "threeAttempted": 81,
-     "ftMade": 36,
-     "ftAttempted": 49
+     "games": 21,
+     "started": 15,
+     "minutes": 508.6,
+     "points": 308,
+     "rebounds": 113,
+     "assists": 38,
+     "steals": 11,
+     "blocks": 17,
+     "turnovers": 27,
+     "fgMade": 114,
+     "fgAttempted": 216,
+     "threeMade": 38,
+     "threeAttempted": 88,
+     "ftMade": 42,
+     "ftAttempted": 55
     }
    },
    "lastFull": {
@@ -406,21 +406,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
    "current": {
     "regular": {
-     "games": 20,
+     "games": 21,
      "started": 0,
-     "minutes": 418.3,
-     "points": 209,
-     "rebounds": 66,
-     "assists": 52,
+     "minutes": 446.9,
+     "points": 238,
+     "rebounds": 69,
+     "assists": 56,
      "steals": 13,
      "blocks": 2,
-     "turnovers": 34,
-     "fgMade": 51,
-     "fgAttempted": 156,
-     "threeMade": 25,
-     "threeAttempted": 82,
-     "ftMade": 82,
-     "ftAttempted": 93
+     "turnovers": 36,
+     "fgMade": 59,
+     "fgAttempted": 173,
+     "threeMade": 29,
+     "threeAttempted": 89,
+     "ftMade": 91,
+     "ftAttempted": 102
     }
    },
    "lastFull": {},
@@ -443,21 +443,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
    "current": {
     "regular": {
-     "games": 19,
-     "started": 2,
-     "minutes": 353.8,
-     "points": 125,
-     "rebounds": 42,
-     "assists": 37,
-     "steals": 13,
-     "blocks": 2,
+     "games": 20,
+     "started": 3,
+     "minutes": 384,
+     "points": 132,
+     "rebounds": 47,
+     "assists": 39,
+     "steals": 15,
+     "blocks": 3,
      "turnovers": 20,
-     "fgMade": 42,
-     "fgAttempted": 109,
-     "threeMade": 23,
-     "threeAttempted": 66,
-     "ftMade": 18,
-     "ftAttempted": 18
+     "fgMade": 44,
+     "fgAttempted": 117,
+     "threeMade": 24,
+     "threeAttempted": 71,
+     "ftMade": 20,
+     "ftAttempted": 20
     }
    },
    "lastFull": {
@@ -516,19 +516,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
    "current": {
     "regular": {
-     "games": 14,
-     "started": 2,
-     "minutes": 341.6,
-     "points": 114,
-     "rebounds": 54,
-     "assists": 44,
-     "steals": 12,
+     "games": 15,
+     "started": 3,
+     "minutes": 369.2,
+     "points": 117,
+     "rebounds": 59,
+     "assists": 47,
+     "steals": 13,
      "blocks": 0,
-     "turnovers": 13,
-     "fgMade": 37,
-     "fgAttempted": 105,
-     "threeMade": 29,
-     "threeAttempted": 79,
+     "turnovers": 16,
+     "fgMade": 38,
+     "fgAttempted": 113,
+     "threeMade": 30,
+     "threeAttempted": 82,
      "ftMade": 11,
      "ftAttempted": 12
     }
@@ -588,21 +588,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png",
    "current": {
     "regular": {
-     "games": 19,
+     "games": 20,
      "started": 6,
-     "minutes": 317.6,
-     "points": 145,
-     "rebounds": 89,
-     "assists": 30,
+     "minutes": 331.3,
+     "points": 156,
+     "rebounds": 94,
+     "assists": 32,
      "steals": 20,
-     "blocks": 16,
+     "blocks": 18,
      "turnovers": 24,
-     "fgMade": 63,
-     "fgAttempted": 103,
+     "fgMade": 68,
+     "fgAttempted": 110,
      "threeMade": 3,
      "threeAttempted": 7,
-     "ftMade": 16,
-     "ftAttempted": 26
+     "ftMade": 17,
+     "ftAttempted": 27
     }
    },
    "lastFull": {
@@ -661,17 +661,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png",
    "current": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 1,
-     "minutes": 241,
-     "points": 108,
-     "rebounds": 44,
-     "assists": 11,
-     "steals": 8,
+     "minutes": 252.3,
+     "points": 110,
+     "rebounds": 46,
+     "assists": 12,
+     "steals": 9,
      "blocks": 2,
-     "turnovers": 11,
-     "fgMade": 42,
-     "fgAttempted": 82,
+     "turnovers": 12,
+     "fgMade": 43,
+     "fgAttempted": 85,
      "threeMade": 12,
      "threeAttempted": 25,
      "ftMade": 12,
@@ -841,21 +841,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5075626.png",
    "current": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 0,
-     "minutes": 124.8,
-     "points": 56,
-     "rebounds": 27,
-     "assists": 12,
-     "steals": 5,
-     "blocks": 9,
-     "turnovers": 11,
-     "fgMade": 16,
-     "fgAttempted": 31,
-     "threeMade": 3,
-     "threeAttempted": 8,
-     "ftMade": 21,
-     "ftAttempted": 26
+     "minutes": 143.3,
+     "points": 60,
+     "rebounds": 33,
+     "assists": 14,
+     "steals": 6,
+     "blocks": 10,
+     "turnovers": 14,
+     "fgMade": 17,
+     "fgAttempted": 33,
+     "threeMade": 4,
+     "threeAttempted": 9,
+     "ftMade": 22,
+     "ftAttempted": 28
     }
    },
    "lastFull": {},
