@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:23:48.822Z",
+ "updatedAt": "2026-12-03T02:23:48.811Z",
  "teams": {
   "ATL": [
    {
@@ -298,18 +298,18 @@
     "returnDate": "2027-03-02"
    },
    {
+    "name": "Rui Hachimura",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Yanic Konan Niederhauser",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-02"
    }
   ],
   "MEM": [
@@ -403,10 +403,10 @@
    },
    {
     "name": "Rudy Gobert",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-02"
+    "returnDate": "2026-12-06"
    }
   ],
   "NOP": [
@@ -713,6 +713,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (soreness)",
+    "returnDate": "2026-12-07"
+   },
+   {
+    "name": "Trayce Jackson-Davis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-07"
    }
   ],
