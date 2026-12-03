@@ -350,7 +350,7 @@
    "abbr": "MIN",
    "conference": "West",
    "division": "Northwest",
-   "wins": 16,
+   "wins": 17,
    "losses": 6,
    "divisionRank": 1,
    "conferenceRank": 4,
@@ -360,14 +360,14 @@
     "losses": 4
    },
    "road": {
-    "wins": 7,
+    "wins": 8,
     "losses": 2
    },
    "lastTen": {
-    "wins": 7,
-    "losses": 3
+    "wins": 8,
+    "losses": 2
    },
-   "streak": "W2"
+   "streak": "W3"
   },
   "POR": {
    "abbr": "POR",
@@ -377,7 +377,7 @@
    "losses": 7,
    "divisionRank": 2,
    "conferenceRank": 5,
-   "divisionGamesBehind": 1.5,
+   "divisionGamesBehind": 2,
    "home": {
     "wins": 6,
     "losses": 3
@@ -400,7 +400,7 @@
    "losses": 9,
    "divisionRank": 3,
    "conferenceRank": 8,
-   "divisionGamesBehind": 4,
+   "divisionGamesBehind": 4.5,
    "home": {
     "wins": 4,
     "losses": 4
@@ -423,7 +423,7 @@
    "losses": 11,
    "divisionRank": 4,
    "conferenceRank": 10,
-   "divisionGamesBehind": 5,
+   "divisionGamesBehind": 5.5,
    "home": {
     "wins": 6,
     "losses": 3
@@ -446,7 +446,7 @@
    "losses": 17,
    "divisionRank": 5,
    "conferenceRank": 14,
-   "divisionGamesBehind": 11,
+   "divisionGamesBehind": 11.5,
    "home": {
     "wins": 2,
     "losses": 10
@@ -535,23 +535,23 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 5,
-   "losses": 15,
+   "losses": 16,
    "divisionRank": 4,
    "conferenceRank": 13,
-   "divisionGamesBehind": 11,
+   "divisionGamesBehind": 11.5,
    "home": {
     "wins": 4,
-    "losses": 5
+    "losses": 6
    },
    "road": {
     "wins": 1,
     "losses": 10
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 2,
+    "losses": 8
    },
-   "streak": "W1"
+   "streak": "L1"
   },
   "SAC": {
    "abbr": "SAC",
