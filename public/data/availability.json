@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T02:23:48.811Z",
+ "updatedAt": "2026-12-03T03:23:50.446Z",
  "teams": {
   "ATL": [
    {
@@ -273,6 +273,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-07"
+   },
+   {
+    "name": "Quenton Jackson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-12-02"
    }
   ],
   "LAC": [
@@ -309,6 +316,15 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Toe (soreness)",
+    "returnDate": "2026-12-06"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "Matisse Thybulle",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ribs",
     "returnDate": "2026-12-06"
    }
   ],
