@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T03:23:46.412Z",
+ "updatedAt": "2026-12-04T06:23:44.546Z",
  "teams": {
   "ATL": [
    {
@@ -597,14 +597,14 @@
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (soreness)",
     "returnDate": "2026-12-05"
    },
    {
     "name": "Robert Williams III",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-05"
    },
@@ -625,7 +625,7 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-05"
    }
@@ -715,13 +715,6 @@
     "returnDate": "2026-12-14"
    },
    {
-    "name": "Josh Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-06"
-   },
-   {
     "name": "Lauri Markkanen",
     "status": "Out",
     "gameTimeDecision": false,
@@ -731,8 +724,15 @@
    {
     "name": "Svi Mykhailiuk",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
+    "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Josh Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
    }
   ],

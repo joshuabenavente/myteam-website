@@ -373,13 +373,13 @@
    "abbr": "POR",
    "conference": "West",
    "division": "Northwest",
-   "wins": 14,
+   "wins": 15,
    "losses": 7,
    "divisionRank": 2,
    "conferenceRank": 5,
-   "divisionGamesBehind": 2,
+   "divisionGamesBehind": 1.5,
    "home": {
-    "wins": 6,
+    "wins": 7,
     "losses": 3
    },
    "road": {
@@ -390,7 +390,7 @@
     "wins": 6,
     "losses": 4
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "DEN": {
    "abbr": "DEN",
@@ -443,23 +443,23 @@
    "conference": "West",
    "division": "Northwest",
    "wins": 5,
-   "losses": 17,
+   "losses": 18,
    "divisionRank": 5,
    "conferenceRank": 14,
-   "divisionGamesBehind": 11.5,
+   "divisionGamesBehind": 12,
    "home": {
     "wins": 2,
     "losses": 10
    },
    "road": {
     "wins": 3,
-    "losses": 7
+    "losses": 8
    },
    "lastTen": {
     "wins": 4,
     "losses": 6
    },
-   "streak": "W2"
+   "streak": "L1"
   },
   "LAL": {
    "abbr": "LAL",
