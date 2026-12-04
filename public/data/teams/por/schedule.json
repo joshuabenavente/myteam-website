@@ -530,7 +530,11 @@
    "startUtc": "2026-12-04T03:00:00Z",
    "home": true,
    "opponent": "UTA",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KUNP",
