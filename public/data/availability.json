@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T21:23:48.255Z",
+ "updatedAt": "2026-12-05T22:23:38.700Z",
  "teams": {
   "ATL": [
    {
@@ -107,6 +107,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
+   },
+   {
+    "name": "Jarrett Allen",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-06"
    }
   ],
   "DAL": [
@@ -385,16 +392,14 @@
    {
     "name": "LaMelo Ball",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-06"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Rudy Gobert",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-06"
+    "gameTimeDecision": false
    }
   ],
   "NOP": [
@@ -429,11 +434,11 @@
   ],
   "NYK": [
    {
-    "name": "Andre Drummond",
+    "name": "Jordan Clarkson",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Concussion",
-    "returnDate": "2026-12-06"
+    "gameTimeDecision": false,
+    "reason": "Foot (plantar fasciitis)",
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Jaden Akins",
@@ -443,17 +448,10 @@
     "returnDate": "2026-12-06"
    },
    {
-    "name": "Jordan Clarkson",
+    "name": "OG Anunoby",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Karl-Anthony Towns",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles (soreness)",
+    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-06"
    }
   ],
@@ -671,6 +669,13 @@
     "returnDate": "2026-12-14"
    },
    {
+    "name": "Josh Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Lauri Markkanen",
     "status": "Out",
     "gameTimeDecision": false,
@@ -682,13 +687,6 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Josh Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-06"
    }
   ],
@@ -713,6 +711,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Deandre Ayton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-06"
    },
    {
     "name": "Felix Okpara",
