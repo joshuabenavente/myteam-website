@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:23:54.874Z",
+ "updatedAt": "2026-12-05T16:23:32.100Z",
  "teams": {
   "ATL": [
    {
@@ -450,6 +450,13 @@
     "returnDate": "2026-12-06"
    },
    {
+    "name": "Jaden Akins",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-06"
+   },
+   {
     "name": "Jordan Clarkson",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -648,7 +655,7 @@
    {
     "name": "Tobias Harris",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-08"
    }
