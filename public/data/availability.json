@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:23:43.488Z",
+ "updatedAt": "2026-12-05T07:23:51.256Z",
  "teams": {
   "ATL": [
    {
@@ -24,17 +24,17 @@
     "returnDate": "2027-07-01"
    },
    {
-    "name": "Luguentz Dort",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Shoulder (bruise)",
-    "returnDate": "2026-12-12"
-   },
-   {
     "name": "Mouhamed Gueye",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Luguentz Dort",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (bruise)",
     "returnDate": "2026-12-12"
    }
   ],
