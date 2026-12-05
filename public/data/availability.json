@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T01:23:48.362Z",
+ "updatedAt": "2026-12-05T02:23:43.488Z",
  "teams": {
   "ATL": [
    {
@@ -24,18 +24,18 @@
     "returnDate": "2027-07-01"
    },
    {
+    "name": "Luguentz Dort",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Shoulder (bruise)",
+    "returnDate": "2026-12-12"
+   },
+   {
     "name": "Mouhamed Gueye",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Luguentz Dort",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (bruise)",
-    "returnDate": "2026-12-04"
    }
   ],
   "BKN": [
@@ -111,10 +111,24 @@
   ],
   "DAL": [
    {
+    "name": "Caleb Martin",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
+   },
+   {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Marcus Sasser",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Leg",
     "returnDate": "2026-12-14"
    },
    {
@@ -130,27 +144,6 @@
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Tobi Lawal",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-04"
-   },
-   {
-    "name": "Caleb Martin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-04"
-   },
-   {
-    "name": "Marcus Sasser",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Leg",
-    "returnDate": "2026-12-04"
    }
   ],
   "DEN": [
