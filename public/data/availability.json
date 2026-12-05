@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:23:42.617Z",
+ "updatedAt": "2026-12-05T01:23:48.362Z",
  "teams": {
   "ATL": [
    {
@@ -29,6 +29,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Luguentz Dort",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (bruise)",
+    "returnDate": "2026-12-04"
    }
   ],
   "BKN": [
@@ -581,9 +588,9 @@
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (soreness)",
-    "returnDate": "2026-12-05"
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Robert Williams III",
@@ -609,8 +616,15 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Jrue Holiday",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (soreness)",
     "returnDate": "2026-12-05"
    }
   ],

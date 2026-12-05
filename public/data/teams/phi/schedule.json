@@ -503,7 +503,11 @@
    "startUtc": "2026-12-05T00:00:00Z",
    "home": false,
    "opponent": "ATL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "Prime Video",
