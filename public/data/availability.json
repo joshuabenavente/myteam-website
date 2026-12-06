@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:23:44.021Z",
+ "updatedAt": "2026-12-06T22:23:40.008Z",
  "teams": {
   "ATL": [
    {
@@ -63,13 +63,6 @@
   ],
   "CHA": [
    {
-    "name": "Dennis Schroder",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-12"
-   },
-   {
     "name": "Kon Knueppel",
     "status": "Out",
     "gameTimeDecision": false,
@@ -102,6 +95,13 @@
     "returnDate": "2026-12-10"
    },
    {
+    "name": "Meleek Thomas",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Nae'Qwan Tomlin",
     "status": "Out",
     "gameTimeDecision": false,
@@ -114,20 +114,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
-   },
-   {
-    "name": "Jarrett Allen",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Oblique (strain)",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Meleek Thomas",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-06"
    }
   ],
   "DAL": [
@@ -252,25 +238,18 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Johnny Furphy",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-02-26"
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-07"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-07"
    }
   ],
   "LAC": [
@@ -404,25 +383,18 @@
     "returnDate": "2026-12-07"
    },
    {
-    "name": "Herbert Jones",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (tendinitis)",
-    "returnDate": "2026-12-07"
-   },
-   {
-    "name": "Jalen Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-07"
-   },
-   {
     "name": "Julian Reese",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Karlo Matkovic",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Achilles (soreness)",
+    "returnDate": "2026-12-07"
    }
   ],
   "NYK": [
@@ -434,17 +406,17 @@
     "returnDate": "2026-12-10"
    },
    {
+    "name": "OG Anunoby",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (soreness)",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Jaden Akins",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "OG Anunoby",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-06"
    }
   ],

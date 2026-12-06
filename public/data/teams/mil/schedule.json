@@ -573,7 +573,11 @@
    "startUtc": "2026-12-06T22:00:00Z",
    "home": false,
    "opponent": "UTA",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MY24",
