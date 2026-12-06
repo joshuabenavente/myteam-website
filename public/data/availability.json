@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T18:23:47.072Z",
+ "updatedAt": "2026-12-06T19:23:41.596Z",
  "teams": {
   "ATL": [
    {
@@ -81,9 +81,9 @@
    {
     "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-07"
    }
   ],
   "CLE": [
@@ -127,22 +127,15 @@
    {
     "name": "Caleb Martin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Marcus Sasser",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Leg",
     "returnDate": "2026-12-14"
    },
    {
@@ -158,6 +151,13 @@
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Marcus Sasser",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Leg",
+    "returnDate": "2026-12-10"
    }
   ],
   "DEN": [
@@ -535,25 +535,25 @@
    {
     "name": "Dean Wade",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
-    "returnDate": "2026-12-12"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Jaylen Brown",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
-    "returnDate": "2026-12-12"
+    "returnDate": "2026-12-10"
    }
   ],
   "PHX": [
    {
     "name": "Dejounte Murray",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Not Injury Related",
-    "returnDate": "2026-12-06"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Mark Williams",
