@@ -489,6 +489,23 @@
    "label": "Emirates NBA Cup · East Quarterfinal"
   },
   {
+   "id": "0022601229",
+   "type": "regular",
+   "startUtc": "2026-12-08T05:00:00Z",
+   "home": false,
+   "opponent": "ATL",
+   "status": "scheduled",
+   "broadcasts": [
+    {
+     "name": "Prime Video",
+     "scope": "national",
+     "kind": "tv"
+    }
+   ],
+   "label": "Emirates NBA Cup · East Semifinal",
+   "timeTbd": true
+  },
+  {
    "id": "0022600349",
    "type": "regular",
    "startUtc": "2026-12-13T20:00:00Z",
