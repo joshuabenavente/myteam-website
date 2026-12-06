@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:23:49.735Z",
+ "updatedAt": "2026-12-06T18:23:47.072Z",
  "teams": {
   "ATL": [
    {
@@ -113,6 +113,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Oblique (strain)",
+    "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Meleek Thomas",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-06"
    }
   ],
@@ -388,6 +395,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-10"
+   },
+   {
+    "name": "Jaden McDaniels",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-06"
    }
   ],
   "NOP": [
@@ -673,6 +687,13 @@
   ],
   "WAS": [
    {
+    "name": "Deandre Ayton",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Jamir Watkins",
     "status": "Out",
     "gameTimeDecision": false,
@@ -692,13 +713,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Deandre Ayton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
    },
    {
     "name": "Felix Okpara",
