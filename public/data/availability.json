@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:23:42.847Z",
+ "updatedAt": "2026-12-06T02:23:43.833Z",
  "teams": {
   "ATL": [
    {
@@ -178,6 +178,13 @@
     "returnDate": "2026-12-13"
    },
    {
+    "name": "Javonte Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin",
+    "returnDate": "2026-12-13"
+   },
+   {
     "name": "Taurean Prince",
     "status": "Out",
     "gameTimeDecision": false,
@@ -265,9 +272,9 @@
    {
     "name": "Bradley Beal",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-06"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Jordan Miller",
@@ -282,27 +289,6 @@
     "gameTimeDecision": false,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Brandon Ingram",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Darius Garland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-06"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-06"
    }
   ],
   "MEM": [
