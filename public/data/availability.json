@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:23:47.153Z",
+ "updatedAt": "2026-12-06T15:23:41.490Z",
  "teams": {
   "ATL": [
    {
@@ -166,23 +166,16 @@
    {
     "name": "Cade Cunningham",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Javonte Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Groin",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Taurean Prince",
@@ -190,6 +183,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Javonte Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin",
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Paul Reed",
@@ -558,13 +558,6 @@
     "returnDate": "2026-12-12"
    },
    {
-    "name": "Jrue Holiday",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Shoulder (soreness)",
-    "returnDate": "2026-12-08"
-   },
-   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -584,6 +577,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Jrue Holiday",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (soreness)",
+    "returnDate": "2026-12-10"
    }
   ],
   "SAC": [
