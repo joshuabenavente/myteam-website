@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T20:24:05.666Z",
+ "updatedAt": "2026-12-06T21:23:44.021Z",
  "teams": {
   "ATL": [
    {
@@ -42,9 +42,9 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-07"
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Nolan Traore",
@@ -52,6 +52,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
+   },
+   {
+    "name": "Egor Demin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-07"
    }
   ],
   "CHA": [
@@ -328,6 +335,13 @@
   ],
   "MIA": [
    {
+    "name": "Giannis Antetokounmpo",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Toe (soreness)",
+    "returnDate": "2026-12-07"
+   },
+   {
     "name": "Pelle Larsson",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -336,13 +350,6 @@
    }
   ],
   "MIL": [
-   {
-    "name": "Kasparas Jakucionis",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Coach's Decision",
-    "returnDate": "2026-12-06"
-   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -627,16 +634,16 @@
    {
     "name": "RJ Barrett",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-07"
    },
    {
     "name": "Trayce Jackson-Davis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-07"
+    "returnDate": "2026-12-10"
    }
   ],
   "UTA": [
