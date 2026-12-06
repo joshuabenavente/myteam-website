@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T23:23:41.182Z",
+ "updatedAt": "2026-12-06T00:23:42.847Z",
  "teams": {
   "ATL": [
    {
@@ -215,6 +215,22 @@
     "returnDate": "2026-12-07"
    }
   ],
+  "HOU": [
+   {
+    "name": "Isaiah Crawford",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-06"
+   },
+   {
+    "name": "Tari Eason",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-06"
+   }
+  ],
   "IND": [
    {
     "name": "Ben Sheppard",
@@ -349,13 +365,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Cormac Ryan",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-05"
    }
   ],
   "MIN": [
@@ -536,7 +545,7 @@
     "name": "Dejounte Murray",
     "status": "Out",
     "gameTimeDecision": true,
-    "reason": "Ankle",
+    "reason": "Not Injury Related",
     "returnDate": "2026-12-06"
    },
    {
@@ -664,9 +673,9 @@
    {
     "name": "Svi Mykhailiuk",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-06"
+    "returnDate": "2026-12-10"
    }
   ],
   "WAS": [
