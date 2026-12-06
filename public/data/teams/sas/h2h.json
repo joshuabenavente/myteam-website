@@ -376,6 +376,28 @@
     }
    }
   },
+  "MEM": {
+   "current": {
+    "regular": {
+     "wins": 0,
+     "losses": 0
+    },
+    "playoffs": {
+     "wins": 0,
+     "losses": 0
+    }
+   },
+   "last": {
+    "regular": {
+     "wins": 3,
+     "losses": 1
+    },
+    "playoffs": {
+     "wins": 0,
+     "losses": 0
+    }
+   }
+  },
   "CLE": {
    "current": {
     "regular": {
@@ -457,28 +479,6 @@
     "regular": {
      "wins": 2,
      "losses": 0
-    },
-    "playoffs": {
-     "wins": 0,
-     "losses": 0
-    }
-   }
-  },
-  "MEM": {
-   "current": {
-    "regular": {
-     "wins": 0,
-     "losses": 0
-    },
-    "playoffs": {
-     "wins": 0,
-     "losses": 0
-    }
-   },
-   "last": {
-    "regular": {
-     "wins": 3,
-     "losses": 1
     },
     "playoffs": {
      "wins": 0,

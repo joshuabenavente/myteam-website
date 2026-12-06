@@ -71,7 +71,7 @@
   "POR": {
    "current": {
     "regular": {
-     "wins": 1,
+     "wins": 2,
      "losses": 0
     },
     "playoffs": {
@@ -398,6 +398,28 @@
     }
    }
   },
+  "SAS": {
+   "current": {
+    "regular": {
+     "wins": 0,
+     "losses": 0
+    },
+    "playoffs": {
+     "wins": 0,
+     "losses": 0
+    }
+   },
+   "last": {
+    "regular": {
+     "wins": 1,
+     "losses": 3
+    },
+    "playoffs": {
+     "wins": 0,
+     "losses": 0
+    }
+   }
+  },
   "MIL": {
    "current": {
     "regular": {
@@ -479,28 +501,6 @@
     "regular": {
      "wins": 1,
      "losses": 2
-    },
-    "playoffs": {
-     "wins": 0,
-     "losses": 0
-    }
-   }
-  },
-  "SAS": {
-   "current": {
-    "regular": {
-     "wins": 0,
-     "losses": 0
-    },
-    "playoffs": {
-     "wins": 0,
-     "losses": 0
-    }
-   },
-   "last": {
-    "regular": {
-     "wins": 1,
-     "losses": 3
     },
     "playoffs": {
      "wins": 0,

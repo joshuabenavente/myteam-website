@@ -554,10 +554,10 @@
    "startUtc": "2026-12-06T03:00:00Z",
    "home": true,
    "opponent": "MEM",
-   "status": "live",
+   "status": "final",
    "score": {
-    "team": 0,
-    "opponent": 0
+    "team": 88,
+    "opponent": 102
    },
    "broadcasts": [
     {
@@ -567,6 +567,26 @@
     }
    ],
    "label": "Emirates NBA Cup · West Quarterfinal"
+  },
+  {
+   "id": "0022601228",
+   "type": "regular",
+   "startUtc": "2026-12-11T01:00:00Z",
+   "home": false,
+   "opponent": "DAL",
+   "status": "scheduled",
+   "broadcasts": [
+    {
+     "name": "KUNP",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "BlazerVision",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
   },
   {
    "id": "0022600348",

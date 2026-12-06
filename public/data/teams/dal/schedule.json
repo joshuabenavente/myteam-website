@@ -550,6 +550,26 @@
    "label": "Emirates NBA Cup · West Quarterfinal"
   },
   {
+   "id": "0022601228",
+   "type": "regular",
+   "startUtc": "2026-12-11T01:00:00Z",
+   "home": true,
+   "opponent": "POR",
+   "status": "scheduled",
+   "broadcasts": [
+    {
+     "name": "KFAA",
+     "scope": "local",
+     "kind": "tv"
+    },
+    {
+     "name": "MavsTV+",
+     "scope": "local",
+     "kind": "stream"
+    }
+   ]
+  },
+  {
    "id": "0022600360",
    "type": "regular",
    "startUtc": "2026-12-15T01:00:00Z",
