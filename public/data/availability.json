@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:23:40.008Z",
+ "updatedAt": "2026-12-06T23:23:37.585Z",
  "teams": {
   "ATL": [
    {
@@ -68,6 +68,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Coby White",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-07"
    }
   ],
   "CHI": [
@@ -353,6 +360,13 @@
     "returnDate": "2027-01-03"
    },
    {
+    "name": "Jaden McDaniels",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Jaylen Clark",
     "status": "Out",
     "gameTimeDecision": false,
@@ -365,13 +379,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Jaden McDaniels",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-06"
    }
   ],
   "NOP": [
@@ -514,7 +521,7 @@
    {
     "name": "Dejounte Murray",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Not Injury Related",
     "returnDate": "2026-12-10"
    },
