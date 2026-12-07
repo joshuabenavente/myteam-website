@@ -1,12 +1,102 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-07T07:18:42.149Z",
+ "updatedAt": "2026-12-07T13:18:47.929Z",
  "teamGamesPlayed": {
   "regular": 24,
   "playoffs": 0
  },
  "players": [
+  {
+   "id": "dosunay01",
+   "name": "Ayo Dosunmu",
+   "number": "13",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 4\"",
+    "weight": 200,
+    "birthDate": "2000-01-17",
+    "experience": 5,
+    "college": "Illinois",
+    "birthPlace": "Chicago, IL"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png",
+   "current": {
+    "regular": {
+     "games": 24,
+     "started": 20,
+     "minutes": 778.4,
+     "points": 430,
+     "rebounds": 99,
+     "assists": 86,
+     "steals": 32,
+     "blocks": 7,
+     "turnovers": 55,
+     "fgMade": 167,
+     "fgAttempted": 330,
+     "threeMade": 53,
+     "threeAttempted": 121,
+     "ftMade": 43,
+     "ftAttempted": 50
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 69,
+     "started": 19,
+     "minutes": 1881.6,
+     "points": 1022,
+     "rebounds": 237,
+     "assists": 249,
+     "steals": 58,
+     "blocks": 18,
+     "turnovers": 96,
+     "fgMade": 386,
+     "fgAttempted": 747,
+     "threeMade": 123,
+     "threeAttempted": 280,
+     "ftMade": 127,
+     "ftAttempted": 145
+    },
+    "playoffs": {
+     "games": 10,
+     "started": 4,
+     "minutes": 292,
+     "points": 156,
+     "rebounds": 36,
+     "assists": 41,
+     "steals": 9,
+     "blocks": 4,
+     "turnovers": 15,
+     "fgMade": 57,
+     "fgAttempted": 114,
+     "threeMade": 17,
+     "threeAttempted": 40,
+     "ftMade": 25,
+     "ftAttempted": 27
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 20,
+     "started": 7,
+     "minutes": 556.3,
+     "points": 304,
+     "rebounds": 54,
+     "assists": 63,
+     "steals": 11,
+     "blocks": 5,
+     "turnovers": 28,
+     "fgMade": 109,
+     "fgAttempted": 210,
+     "threeMade": 38,
+     "threeAttempted": 80,
+     "ftMade": 48,
+     "ftAttempted": 56
+    }
+   }
+  },
   {
    "id": "mcdanja02",
    "name": "Jaden McDaniels",
@@ -98,96 +188,6 @@
    }
   },
   {
-   "id": "dosunay01",
-   "name": "Ayo Dosunmu",
-   "number": "13",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 4\"",
-    "weight": 200,
-    "birthDate": "2000-01-17",
-    "experience": 5,
-    "college": "Illinois",
-    "birthPlace": "Chicago, IL"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png",
-   "current": {
-    "regular": {
-     "games": 23,
-     "started": 19,
-     "minutes": 744.5,
-     "points": 420,
-     "rebounds": 97,
-     "assists": 83,
-     "steals": 32,
-     "blocks": 7,
-     "turnovers": 51,
-     "fgMade": 164,
-     "fgAttempted": 321,
-     "threeMade": 51,
-     "threeAttempted": 117,
-     "ftMade": 41,
-     "ftAttempted": 48
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 69,
-     "started": 19,
-     "minutes": 1881.6,
-     "points": 1022,
-     "rebounds": 237,
-     "assists": 249,
-     "steals": 58,
-     "blocks": 18,
-     "turnovers": 96,
-     "fgMade": 386,
-     "fgAttempted": 747,
-     "threeMade": 123,
-     "threeAttempted": 280,
-     "ftMade": 127,
-     "ftAttempted": 145
-    },
-    "playoffs": {
-     "games": 10,
-     "started": 4,
-     "minutes": 292,
-     "points": 156,
-     "rebounds": 36,
-     "assists": 41,
-     "steals": 9,
-     "blocks": 4,
-     "turnovers": 15,
-     "fgMade": 57,
-     "fgAttempted": 114,
-     "threeMade": 17,
-     "threeAttempted": 40,
-     "ftMade": 25,
-     "ftAttempted": 27
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 20,
-     "started": 7,
-     "minutes": 556.3,
-     "points": 304,
-     "rebounds": 54,
-     "assists": 63,
-     "steals": 11,
-     "blocks": 5,
-     "turnovers": 28,
-     "fgMade": 109,
-     "fgAttempted": 210,
-     "threeMade": 38,
-     "threeAttempted": 80,
-     "ftMade": 48,
-     "ftAttempted": 56
-    }
-   }
-  },
-  {
    "id": "kuminjo01",
    "name": "Jonathan Kuminga",
    "number": "24",
@@ -203,21 +203,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png",
    "current": {
     "regular": {
-     "games": 22,
-     "started": 22,
-     "minutes": 698.3,
-     "points": 303,
-     "rebounds": 124,
-     "assists": 61,
-     "steals": 22,
+     "games": 23,
+     "started": 23,
+     "minutes": 736.2,
+     "points": 324,
+     "rebounds": 129,
+     "assists": 64,
+     "steals": 24,
      "blocks": 15,
-     "turnovers": 41,
-     "fgMade": 109,
-     "fgAttempted": 244,
-     "threeMade": 34,
-     "threeAttempted": 89,
-     "ftMade": 51,
-     "ftAttempted": 77
+     "turnovers": 42,
+     "fgMade": 116,
+     "fgAttempted": 261,
+     "threeMade": 35,
+     "threeAttempted": 91,
+     "ftMade": 57,
+     "ftAttempted": 87
     }
    },
    "lastFull": {
@@ -292,21 +292,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png",
    "current": {
     "regular": {
-     "games": 21,
-     "started": 21,
-     "minutes": 619.2,
-     "points": 179,
-     "rebounds": 215,
-     "assists": 40,
+     "games": 22,
+     "started": 22,
+     "minutes": 651.3,
+     "points": 188,
+     "rebounds": 222,
+     "assists": 42,
      "steals": 13,
      "blocks": 21,
-     "turnovers": 25,
-     "fgMade": 66,
-     "fgAttempted": 130,
+     "turnovers": 27,
+     "fgMade": 70,
+     "fgAttempted": 135,
      "threeMade": 0,
      "threeAttempted": 4,
-     "ftMade": 47,
-     "ftAttempted": 108
+     "ftMade": 48,
+     "ftAttempted": 111
     }
    },
    "lastFull": {
@@ -454,21 +454,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
    "current": {
     "regular": {
-     "games": 20,
-     "started": 4,
-     "minutes": 485,
-     "points": 269,
-     "rebounds": 65,
-     "assists": 59,
-     "steals": 9,
+     "games": 21,
+     "started": 5,
+     "minutes": 521.3,
+     "points": 287,
+     "rebounds": 67,
+     "assists": 64,
+     "steals": 12,
      "blocks": 1,
-     "turnovers": 31,
-     "fgMade": 88,
-     "fgAttempted": 180,
-     "threeMade": 29,
-     "threeAttempted": 70,
-     "ftMade": 64,
-     "ftAttempted": 82
+     "turnovers": 34,
+     "fgMade": 94,
+     "fgAttempted": 195,
+     "threeMade": 31,
+     "threeAttempted": 76,
+     "ftMade": 68,
+     "ftAttempted": 88
     }
    },
    "lastFull": {
@@ -544,19 +544,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png",
    "current": {
     "regular": {
-     "games": 23,
-     "started": 0,
-     "minutes": 450.5,
-     "points": 153,
-     "rebounds": 100,
+     "games": 24,
+     "started": 1,
+     "minutes": 486.9,
+     "points": 170,
+     "rebounds": 110,
      "assists": 29,
      "steals": 9,
      "blocks": 6,
-     "turnovers": 13,
-     "fgMade": 51,
-     "fgAttempted": 111,
-     "threeMade": 27,
-     "threeAttempted": 75,
+     "turnovers": 14,
+     "fgMade": 58,
+     "fgAttempted": 125,
+     "threeMade": 30,
+     "threeAttempted": 81,
      "ftMade": 24,
      "ftAttempted": 37
     }
@@ -580,21 +580,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279133.png",
    "current": {
     "regular": {
-     "games": 23,
+     "games": 24,
      "started": 2,
-     "minutes": 413.2,
-     "points": 124,
-     "rebounds": 144,
-     "assists": 14,
+     "minutes": 429.1,
+     "points": 132,
+     "rebounds": 153,
+     "assists": 15,
      "steals": 13,
-     "blocks": 35,
-     "turnovers": 13,
-     "fgMade": 45,
-     "fgAttempted": 72,
+     "blocks": 36,
+     "turnovers": 15,
+     "fgMade": 48,
+     "fgAttempted": 76,
      "threeMade": 0,
      "threeAttempted": 0,
-     "ftMade": 34,
-     "ftAttempted": 52
+     "ftMade": 36,
+     "ftAttempted": 54
     }
    },
    "lastFull": {
@@ -670,21 +670,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
    "current": {
     "regular": {
-     "games": 23,
+     "games": 24,
      "started": 0,
-     "minutes": 370.3,
-     "points": 263,
-     "rebounds": 40,
-     "assists": 75,
-     "steals": 18,
-     "blocks": 7,
-     "turnovers": 28,
-     "fgMade": 90,
-     "fgAttempted": 193,
-     "threeMade": 52,
-     "threeAttempted": 120,
-     "ftMade": 31,
-     "ftAttempted": 39
+     "minutes": 398.3,
+     "points": 280,
+     "rebounds": 45,
+     "assists": 79,
+     "steals": 20,
+     "blocks": 8,
+     "turnovers": 32,
+     "fgMade": 96,
+     "fgAttempted": 205,
+     "threeMade": 55,
+     "threeAttempted": 127,
+     "ftMade": 33,
+     "ftAttempted": 41
     }
    },
    "lastFull": {
@@ -940,21 +940,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png",
    "current": {
     "regular": {
-     "games": 8,
+     "games": 9,
      "started": 0,
-     "minutes": 65.1,
-     "points": 28,
-     "rebounds": 11,
+     "minutes": 74.4,
+     "points": 31,
+     "rebounds": 12,
      "assists": 9,
      "steals": 0,
      "blocks": 0,
      "turnovers": 3,
-     "fgMade": 10,
-     "fgAttempted": 18,
+     "fgMade": 11,
+     "fgAttempted": 21,
      "threeMade": 1,
      "threeAttempted": 4,
-     "ftMade": 7,
-     "ftAttempted": 8
+     "ftMade": 8,
+     "ftAttempted": 10
     }
    },
    "lastFull": {
@@ -995,19 +995,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png",
    "current": {
     "regular": {
-     "games": 12,
+     "games": 13,
      "started": 1,
-     "minutes": 60,
-     "points": 0,
+     "minutes": 70.2,
+     "points": 2,
      "rebounds": 6,
-     "assists": 0,
+     "assists": 1,
      "steals": 2,
      "blocks": 2,
-     "turnovers": 2,
-     "fgMade": 0,
-     "fgAttempted": 7,
+     "turnovers": 4,
+     "fgMade": 1,
+     "fgAttempted": 11,
      "threeMade": 0,
-     "threeAttempted": 3,
+     "threeAttempted": 6,
      "ftMade": 0,
      "ftAttempted": 0
     }
