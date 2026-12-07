@@ -396,13 +396,13 @@
    "abbr": "DEN",
    "conference": "West",
    "division": "Northwest",
-   "wins": 11,
+   "wins": 12,
    "losses": 9,
    "divisionRank": 3,
    "conferenceRank": 7,
-   "divisionGamesBehind": 5,
+   "divisionGamesBehind": 4.5,
    "home": {
-    "wins": 4,
+    "wins": 5,
     "losses": 4
    },
    "road": {
@@ -413,7 +413,7 @@
     "wins": 5,
     "losses": 5
    },
-   "streak": "L3"
+   "streak": "W1"
   },
   "OKC": {
    "abbr": "OKC",
@@ -558,23 +558,23 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 2,
-   "losses": 19,
+   "losses": 20,
    "divisionRank": 5,
    "conferenceRank": 15,
-   "divisionGamesBehind": 15,
+   "divisionGamesBehind": 15.5,
    "home": {
     "wins": 1,
     "losses": 12
    },
    "road": {
     "wins": 1,
-    "losses": 7
+    "losses": 8
    },
    "lastTen": {
     "wins": 1,
     "losses": 9
    },
-   "streak": "L5"
+   "streak": "L6"
   },
   "SAS": {
    "abbr": "SAS",
