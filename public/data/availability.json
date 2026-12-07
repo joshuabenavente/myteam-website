@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:23:45.682Z",
+ "updatedAt": "2026-12-07T18:23:47.681Z",
  "teams": {
   "ATL": [
    {
@@ -52,13 +52,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
-   },
-   {
-    "name": "Egor Demin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-07"
    }
   ],
   "CHA": [
@@ -88,9 +81,9 @@
    {
     "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-07"
+    "returnDate": "2026-12-10"
    }
   ],
   "CLE": [
@@ -391,10 +384,17 @@
   "NOP": [
    {
     "name": "Bennedict Mathurin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-07"
+    "returnDate": "2026-12-10"
+   },
+   {
+    "name": "Karlo Matkovic",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Achilles (soreness)",
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Julian Reese",
@@ -402,13 +402,6 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-11"
-   },
-   {
-    "name": "Karlo Matkovic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-07"
    }
   ],
   "NYK": [
@@ -425,13 +418,6 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-08"
-   },
-   {
-    "name": "Jaden Akins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-06"
    },
    {
     "name": "OG Anunoby",
@@ -520,7 +506,7 @@
     "name": "Dean Wade",
     "status": "Out",
     "gameTimeDecision": true,
-    "reason": "Hamstring",
+    "reason": "Illness",
     "returnDate": "2026-12-10"
    },
    {
