@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T20:23:42.437Z",
+ "updatedAt": "2026-12-07T23:23:37.283Z",
  "teams": {
   "ATL": [
    {
@@ -84,6 +84,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-10"
+   },
+   {
+    "name": "Josh Giddey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-07"
    }
   ],
   "CLE": [
@@ -307,9 +314,9 @@
    {
     "name": "Jerami Grant",
     "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Calf",
-    "returnDate": "2026-12-12"
+    "gameTimeDecision": true,
+    "reason": "Calf (strain)",
+    "returnDate": "2026-12-08"
    },
    {
     "name": "Richie Saunders",
@@ -321,25 +328,25 @@
    {
     "name": "Scotty Pippen Jr.",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back (soreness)",
-    "returnDate": "2026-12-12"
+    "returnDate": "2026-12-08"
+   },
+   {
+    "name": "Ty Jerome",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-08"
    }
   ],
   "MIA": [
    {
     "name": "Giannis Antetokounmpo",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Toe (soreness)",
-    "returnDate": "2026-12-07"
-   },
-   {
-    "name": "Pelle Larsson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-07"
+    "returnDate": "2026-12-10"
    }
   ],
   "MIL": [
@@ -604,9 +611,9 @@
    {
     "name": "Tobias Harris",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-08"
+    "returnDate": "2026-12-13"
    }
   ],
   "TOR": [
@@ -620,9 +627,9 @@
    {
     "name": "RJ Barrett",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-07"
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Trayce Jackson-Davis",
