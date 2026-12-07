@@ -52,23 +52,23 @@
    "conference": "East",
    "division": "Atlantic",
    "wins": 12,
-   "losses": 10,
+   "losses": 11,
    "divisionRank": 3,
-   "conferenceRank": 6,
-   "divisionGamesBehind": 5,
+   "conferenceRank": 7,
+   "divisionGamesBehind": 5.5,
    "home": {
     "wins": 7,
-    "losses": 5
+    "losses": 6
    },
    "road": {
     "wins": 5,
     "losses": 5
    },
    "lastTen": {
-    "wins": 6,
-    "losses": 4
+    "wins": 5,
+    "losses": 5
    },
-   "streak": "L4"
+   "streak": "L5"
   },
   "TOR": {
    "abbr": "TOR",
@@ -144,13 +144,13 @@
    "conference": "East",
    "division": "Central",
    "wins": 10,
-   "losses": 12,
+   "losses": 13,
    "divisionRank": 2,
    "conferenceRank": 8,
-   "divisionGamesBehind": 4,
+   "divisionGamesBehind": 4.5,
    "home": {
     "wins": 7,
-    "losses": 5
+    "losses": 6
    },
    "road": {
     "wins": 3,
@@ -160,7 +160,7 @@
     "wins": 4,
     "losses": 6
    },
-   "streak": "W1"
+   "streak": "L1"
   },
   "CHI": {
    "abbr": "CHI",
@@ -281,47 +281,47 @@
    "abbr": "ORL",
    "conference": "East",
    "division": "Southeast",
-   "wins": 10,
+   "wins": 11,
    "losses": 10,
    "divisionRank": 3,
-   "conferenceRank": 7,
-   "divisionGamesBehind": 3.5,
+   "conferenceRank": 6,
+   "divisionGamesBehind": 3,
    "home": {
     "wins": 1,
     "losses": 6
    },
    "road": {
-    "wins": 9,
+    "wins": 10,
     "losses": 4
    },
    "lastTen": {
     "wins": 7,
     "losses": 3
    },
-   "streak": "W3"
+   "streak": "W4"
   },
   "WAS": {
    "abbr": "WAS",
    "conference": "East",
    "division": "Southeast",
-   "wins": 7,
+   "wins": 8,
    "losses": 15,
    "divisionRank": 4,
    "conferenceRank": 12,
-   "divisionGamesBehind": 7.5,
+   "divisionGamesBehind": 7,
    "home": {
     "wins": 3,
     "losses": 7
    },
    "road": {
-    "wins": 4,
+    "wins": 5,
     "losses": 8
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "L4"
+   "streak": "W1"
   },
   "CHA": {
    "abbr": "CHA",
