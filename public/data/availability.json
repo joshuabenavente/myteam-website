@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:23:42.983Z",
+ "updatedAt": "2026-12-07T16:23:38.435Z",
  "teams": {
   "ATL": [
    {
@@ -24,18 +24,18 @@
     "returnDate": "2027-07-01"
    },
    {
+    "name": "Luguentz Dort",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Shoulder (sprain)",
+    "returnDate": "2026-12-17"
+   },
+   {
     "name": "Mouhamed Gueye",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Luguentz Dort",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (bruise)",
-    "returnDate": "2026-12-08"
    }
   ],
   "BKN": [
@@ -97,7 +97,7 @@
    {
     "name": "Evan Mobley",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-10"
    },
@@ -272,7 +272,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Jordan Miller",
@@ -284,7 +284,7 @@
    {
     "name": "Yanic Konan Niederhauser",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-10"
    }
@@ -369,14 +369,14 @@
    {
     "name": "Jaylen Clark",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-10"
    },
    {
     "name": "LaMelo Ball",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-10"
    },
@@ -629,7 +629,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-22"
    }
   ],
   "UTA": [
