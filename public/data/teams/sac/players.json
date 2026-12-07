@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-07T08:22:37.553Z",
+ "updatedAt": "2026-12-07T14:22:48.646Z",
  "teamGamesPlayed": {
   "regular": 22,
   "playoffs": 0
@@ -24,98 +24,25 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
    "current": {
     "regular": {
-     "games": 21,
-     "started": 21,
-     "minutes": 771.5,
-     "points": 526,
-     "rebounds": 73,
-     "assists": 147,
+     "games": 22,
+     "started": 22,
+     "minutes": 808.5,
+     "points": 548,
+     "rebounds": 76,
+     "assists": 152,
      "steals": 17,
-     "blocks": 4,
-     "turnovers": 73,
-     "fgMade": 194,
-     "fgAttempted": 473,
-     "threeMade": 61,
-     "threeAttempted": 192,
+     "blocks": 6,
+     "turnovers": 75,
+     "fgMade": 204,
+     "fgAttempted": 498,
+     "threeMade": 63,
+     "threeAttempted": 199,
      "ftMade": 77,
      "ftAttempted": 91
     }
    },
    "lastFull": {},
    "lastToDate": {}
-  },
-  {
-   "id": "sabondo01",
-   "name": "Domantas Sabonis",
-   "number": "11",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 10\"",
-    "weight": 240,
-    "birthDate": "1996-05-03",
-    "experience": 10,
-    "college": "Gonzaga",
-    "birthPlace": "Kaunas, Lithuania"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
-   "current": {
-    "regular": {
-     "games": 20,
-     "started": 20,
-     "minutes": 649.8,
-     "points": 300,
-     "rebounds": 263,
-     "assists": 105,
-     "steals": 11,
-     "blocks": 2,
-     "turnovers": 62,
-     "fgMade": 115,
-     "fgAttempted": 185,
-     "threeMade": 5,
-     "threeAttempted": 15,
-     "ftMade": 65,
-     "ftAttempted": 86
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 19,
-     "started": 15,
-     "minutes": 563.6,
-     "points": 301,
-     "rebounds": 216,
-     "assists": 78,
-     "steals": 18,
-     "blocks": 4,
-     "turnovers": 51,
-     "fgMade": 120,
-     "fgAttempted": 221,
-     "threeMade": 5,
-     "threeAttempted": 27,
-     "ftMade": 56,
-     "ftAttempted": 77
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 11,
-     "started": 11,
-     "minutes": 365.1,
-     "points": 189,
-     "rebounds": 135,
-     "assists": 41,
-     "steals": 13,
-     "blocks": 2,
-     "turnovers": 28,
-     "fgMade": 74,
-     "fgAttempted": 145,
-     "threeMade": 4,
-     "threeAttempted": 20,
-     "ftMade": 37,
-     "ftAttempted": 51
-    }
-   }
   },
   {
    "id": "huntede01",
@@ -134,21 +61,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
    "current": {
     "regular": {
-     "games": 19,
-     "started": 19,
-     "minutes": 647.2,
-     "points": 264,
-     "rebounds": 83,
-     "assists": 40,
-     "steals": 12,
-     "blocks": 3,
-     "turnovers": 28,
-     "fgMade": 90,
-     "fgAttempted": 211,
-     "threeMade": 36,
-     "threeAttempted": 97,
-     "ftMade": 48,
-     "ftAttempted": 65
+     "games": 20,
+     "started": 20,
+     "minutes": 684.5,
+     "points": 290,
+     "rebounds": 93,
+     "assists": 44,
+     "steals": 13,
+     "blocks": 4,
+     "turnovers": 30,
+     "fgMade": 99,
+     "fgAttempted": 228,
+     "threeMade": 39,
+     "threeAttempted": 106,
+     "ftMade": 53,
+     "ftAttempted": 71
     }
    },
    "lastFull": {
@@ -187,6 +114,79 @@
      "threeAttempted": 121,
      "ftMade": 58,
      "ftAttempted": 70
+    }
+   }
+  },
+  {
+   "id": "sabondo01",
+   "name": "Domantas Sabonis",
+   "number": "11",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 10\"",
+    "weight": 240,
+    "birthDate": "1996-05-03",
+    "experience": 10,
+    "college": "Gonzaga",
+    "birthPlace": "Kaunas, Lithuania"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 21,
+     "minutes": 679.3,
+     "points": 308,
+     "rebounds": 276,
+     "assists": 109,
+     "steals": 11,
+     "blocks": 2,
+     "turnovers": 65,
+     "fgMade": 117,
+     "fgAttempted": 192,
+     "threeMade": 5,
+     "threeAttempted": 15,
+     "ftMade": 69,
+     "ftAttempted": 92
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 19,
+     "started": 15,
+     "minutes": 563.6,
+     "points": 301,
+     "rebounds": 216,
+     "assists": 78,
+     "steals": 18,
+     "blocks": 4,
+     "turnovers": 51,
+     "fgMade": 120,
+     "fgAttempted": 221,
+     "threeMade": 5,
+     "threeAttempted": 27,
+     "ftMade": 56,
+     "ftAttempted": 77
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 11,
+     "started": 11,
+     "minutes": 365.1,
+     "points": 189,
+     "rebounds": 135,
+     "assists": 41,
+     "steals": 13,
+     "blocks": 2,
+     "turnovers": 28,
+     "fgMade": 74,
+     "fgAttempted": 145,
+     "threeMade": 4,
+     "threeAttempted": 20,
+     "ftMade": 37,
+     "ftAttempted": 51
     }
    }
   },
@@ -280,19 +280,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594327.png",
    "current": {
     "regular": {
-     "games": 14,
-     "started": 12,
-     "minutes": 435.4,
-     "points": 151,
-     "rebounds": 63,
-     "assists": 22,
-     "steals": 12,
-     "blocks": 9,
-     "turnovers": 18,
-     "fgMade": 61,
-     "fgAttempted": 149,
-     "threeMade": 13,
-     "threeAttempted": 56,
+     "games": 15,
+     "started": 13,
+     "minutes": 471.4,
+     "points": 168,
+     "rebounds": 69,
+     "assists": 24,
+     "steals": 13,
+     "blocks": 10,
+     "turnovers": 19,
+     "fgMade": 67,
+     "fgAttempted": 161,
+     "threeMade": 18,
+     "threeAttempted": 64,
      "ftMade": 16,
      "ftAttempted": 22
     }
@@ -353,21 +353,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png",
    "current": {
     "regular": {
-     "games": 18,
-     "started": 10,
-     "minutes": 407.8,
-     "points": 173,
-     "rebounds": 98,
-     "assists": 20,
-     "steals": 19,
-     "blocks": 13,
-     "turnovers": 18,
-     "fgMade": 70,
-     "fgAttempted": 134,
+     "games": 19,
+     "started": 11,
+     "minutes": 437.5,
+     "points": 182,
+     "rebounds": 103,
+     "assists": 22,
+     "steals": 20,
+     "blocks": 14,
+     "turnovers": 19,
+     "fgMade": 74,
+     "fgAttempted": 143,
      "threeMade": 6,
      "threeAttempted": 18,
-     "ftMade": 27,
-     "ftAttempted": 44
+     "ftMade": 28,
+     "ftAttempted": 47
     }
    },
    "lastFull": {
@@ -426,24 +426,79 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106058.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 3,
-     "minutes": 374.7,
+     "minutes": 383.3,
      "points": 117,
-     "rebounds": 27,
+     "rebounds": 28,
      "assists": 19,
      "steals": 18,
      "blocks": 4,
-     "turnovers": 15,
+     "turnovers": 16,
      "fgMade": 42,
-     "fgAttempted": 106,
+     "fgAttempted": 107,
      "threeMade": 27,
-     "threeAttempted": 75,
+     "threeAttempted": 76,
      "ftMade": 6,
      "ftAttempted": 7
     }
    },
    "lastFull": {},
+   "lastToDate": {}
+  },
+  {
+   "id": "blackle01",
+   "name": "Leaky Black",
+   "number": "19",
+   "position": "SF",
+   "twoWay": true,
+   "bio": {
+    "height": "6' 6\"",
+    "weight": 209,
+    "birthDate": "1999-06-14",
+    "experience": 2,
+    "college": "North Carolina",
+    "birthPlace": "Concord, NC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png",
+   "current": {
+    "regular": {
+     "games": 18,
+     "started": 1,
+     "minutes": 313.2,
+     "points": 73,
+     "rebounds": 52,
+     "assists": 25,
+     "steals": 24,
+     "blocks": 9,
+     "turnovers": 5,
+     "fgMade": 27,
+     "fgAttempted": 68,
+     "threeMade": 18,
+     "threeAttempted": 48,
+     "ftMade": 1,
+     "ftAttempted": 2
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 15,
+     "started": 9,
+     "minutes": 433.2,
+     "points": 106,
+     "rebounds": 75,
+     "assists": 22,
+     "steals": 18,
+     "blocks": 8,
+     "turnovers": 14,
+     "fgMade": 40,
+     "fgAttempted": 103,
+     "threeMade": 19,
+     "threeAttempted": 55,
+     "ftMade": 7,
+     "ftAttempted": 8
+    }
+   },
    "lastToDate": {}
   },
   {
@@ -520,61 +575,6 @@
    }
   },
   {
-   "id": "blackle01",
-   "name": "Leaky Black",
-   "number": "19",
-   "position": "SF",
-   "twoWay": true,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 209,
-    "birthDate": "1999-06-14",
-    "experience": 2,
-    "college": "North Carolina",
-    "birthPlace": "Concord, NC"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png",
-   "current": {
-    "regular": {
-     "games": 17,
-     "started": 1,
-     "minutes": 297.5,
-     "points": 69,
-     "rebounds": 51,
-     "assists": 25,
-     "steals": 24,
-     "blocks": 9,
-     "turnovers": 5,
-     "fgMade": 25,
-     "fgAttempted": 65,
-     "threeMade": 18,
-     "threeAttempted": 48,
-     "ftMade": 1,
-     "ftAttempted": 2
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 15,
-     "started": 9,
-     "minutes": 433.2,
-     "points": 106,
-     "rebounds": 75,
-     "assists": 22,
-     "steals": 18,
-     "blocks": 8,
-     "turnovers": 14,
-     "fgMade": 40,
-     "fgAttempted": 103,
-     "threeMade": 19,
-     "threeAttempted": 55,
-     "ftMade": 7,
-     "ftAttempted": 8
-    }
-   },
-   "lastToDate": {}
-  },
-  {
    "id": "plowdda01",
    "name": "Daeqwon Plowden",
    "number": "29",
@@ -591,19 +591,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png",
    "current": {
     "regular": {
-     "games": 14,
+     "games": 15,
      "started": 0,
-     "minutes": 152.2,
-     "points": 42,
-     "rebounds": 14,
+     "minutes": 165.2,
+     "points": 45,
+     "rebounds": 15,
      "assists": 5,
      "steals": 4,
      "blocks": 1,
      "turnovers": 4,
-     "fgMade": 14,
-     "fgAttempted": 37,
-     "threeMade": 8,
-     "threeAttempted": 27,
+     "fgMade": 15,
+     "fgAttempted": 40,
+     "threeMade": 9,
+     "threeAttempted": 29,
      "ftMade": 6,
      "ftAttempted": 10
     }
@@ -791,21 +791,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png",
    "current": {
     "regular": {
-     "games": 4,
+     "games": 5,
      "started": 0,
-     "minutes": 44.2,
-     "points": 21,
+     "minutes": 58.9,
+     "points": 30,
      "rebounds": 2,
-     "assists": 1,
-     "steals": 3,
+     "assists": 6,
+     "steals": 5,
      "blocks": 0,
-     "turnovers": 3,
-     "fgMade": 7,
-     "fgAttempted": 21,
-     "threeMade": 6,
-     "threeAttempted": 15,
-     "ftMade": 1,
-     "ftAttempted": 1
+     "turnovers": 5,
+     "fgMade": 10,
+     "fgAttempted": 28,
+     "threeMade": 7,
+     "threeAttempted": 18,
+     "ftMade": 3,
+     "ftAttempted": 3
     }
    },
    "lastFull": {
@@ -881,17 +881,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
    "current": {
     "regular": {
-     "games": 1,
+     "games": 2,
      "started": 0,
-     "minutes": 10.6,
-     "points": 6,
-     "rebounds": 2,
-     "assists": 2,
+     "minutes": 25.7,
+     "points": 10,
+     "rebounds": 4,
+     "assists": 7,
      "steals": 0,
      "blocks": 0,
-     "turnovers": 1,
-     "fgMade": 2,
-     "fgAttempted": 3,
+     "turnovers": 2,
+     "fgMade": 4,
+     "fgAttempted": 8,
      "threeMade": 0,
      "threeAttempted": 0,
      "ftMade": 2,
