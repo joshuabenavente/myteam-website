@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:23:47.681Z",
+ "updatedAt": "2026-12-07T20:23:42.437Z",
  "teams": {
   "ATL": [
    {
@@ -160,6 +160,13 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-17"
+   },
+   {
+    "name": "Jamal Murray",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-10"
    }
   ],
   "DET": [
@@ -300,9 +307,9 @@
    {
     "name": "Jerami Grant",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf",
-    "returnDate": "2026-12-08"
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Richie Saunders",
@@ -314,9 +321,9 @@
    {
     "name": "Scotty Pippen Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (soreness)",
-    "returnDate": "2026-12-08"
+    "returnDate": "2026-12-12"
    }
   ],
   "MIA": [
