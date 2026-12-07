@@ -549,7 +549,11 @@
    "startUtc": "2026-12-07T00:00:00Z",
    "home": true,
    "opponent": "LAL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KSBI OKC",
