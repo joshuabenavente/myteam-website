@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T03:23:55.446Z",
+ "updatedAt": "2026-12-08T07:23:44.992Z",
  "teams": {
   "ATL": [
    {
@@ -72,17 +72,17 @@
     "returnDate": "2026-12-13"
    },
    {
-    "name": "Josh Giddey",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-10"
-   },
-   {
     "name": "Norman Powell",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-10"
+   },
+   {
+    "name": "Josh Giddey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
     "returnDate": "2026-12-10"
    }
   ],
