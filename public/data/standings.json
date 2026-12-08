@@ -97,24 +97,24 @@
    "abbr": "BKN",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 6,
+   "wins": 7,
    "losses": 15,
    "divisionRank": 5,
    "conferenceRank": 13,
-   "divisionGamesBehind": 10.5,
+   "divisionGamesBehind": 10,
    "home": {
     "wins": 1,
     "losses": 7
    },
    "road": {
-    "wins": 5,
+    "wins": 6,
     "losses": 8
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "W1"
+   "streak": "W2"
   },
   "DET": {
    "abbr": "DET",
@@ -190,23 +190,23 @@
    "conference": "East",
    "division": "Central",
    "wins": 8,
-   "losses": 13,
+   "losses": 14,
    "divisionRank": 4,
    "conferenceRank": 11,
-   "divisionGamesBehind": 5.5,
+   "divisionGamesBehind": 6,
    "home": {
     "wins": 4,
-    "losses": 7
+    "losses": 8
    },
    "road": {
     "wins": 4,
     "losses": 6
    },
    "lastTen": {
-    "wins": 6,
-    "losses": 4
+    "wins": 5,
+    "losses": 5
    },
-   "streak": "L1"
+   "streak": "L2"
   },
   "MIL": {
    "abbr": "MIL",
@@ -488,24 +488,24 @@
    "abbr": "GSW",
    "conference": "West",
    "division": "Pacific",
-   "wins": 11,
+   "wins": 12,
    "losses": 10,
    "divisionRank": 2,
    "conferenceRank": 9,
-   "divisionGamesBehind": 6,
+   "divisionGamesBehind": 5.5,
    "home": {
     "wins": 9,
     "losses": 2
    },
    "road": {
-    "wins": 2,
+    "wins": 3,
     "losses": 8
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "PHX": {
    "abbr": "PHX",
@@ -673,13 +673,13 @@
    "conference": "West",
    "division": "Southwest",
    "wins": 7,
-   "losses": 16,
+   "losses": 17,
    "divisionRank": 5,
    "conferenceRank": 12,
-   "divisionGamesBehind": 11.5,
+   "divisionGamesBehind": 12,
    "home": {
     "wins": 4,
-    "losses": 9
+    "losses": 10
    },
    "road": {
     "wins": 3,
@@ -689,7 +689,7 @@
     "wins": 3,
     "losses": 7
    },
-   "streak": "L1"
+   "streak": "L2"
   }
  }
 }
