@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:23:44.992Z",
+ "updatedAt": "2026-12-08T15:24:01.840Z",
  "teams": {
   "ATL": [
    {
@@ -74,7 +74,7 @@
    {
     "name": "Norman Powell",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-10"
    },
@@ -398,16 +398,9 @@
   "NOP": [
    {
     "name": "Bennedict Mathurin",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot",
-    "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Karlo Matkovic",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Achilles (soreness)",
     "returnDate": "2026-12-10"
    },
    {
@@ -416,6 +409,13 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-11"
+   },
+   {
+    "name": "Karlo Matkovic",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Achilles (soreness)",
+    "returnDate": "2026-12-10"
    }
   ],
   "NYK": [
