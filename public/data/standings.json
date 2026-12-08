@@ -31,7 +31,7 @@
    "wins": 15,
    "losses": 8,
    "divisionRank": 2,
-   "conferenceRank": 3,
+   "conferenceRank": 2,
    "divisionGamesBehind": 2.5,
    "home": {
     "wins": 7,
@@ -74,13 +74,13 @@
    "abbr": "TOR",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 8,
+   "wins": 9,
    "losses": 13,
    "divisionRank": 4,
    "conferenceRank": 9,
-   "divisionGamesBehind": 8.5,
+   "divisionGamesBehind": 8,
    "home": {
-    "wins": 4,
+    "wins": 5,
     "losses": 7
    },
    "road": {
@@ -88,10 +88,10 @@
     "losses": 6
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "L2"
+   "streak": "W1"
   },
   "BKN": {
    "abbr": "BKN",
@@ -123,7 +123,7 @@
    "wins": 14,
    "losses": 8,
    "divisionRank": 1,
-   "conferenceRank": 5,
+   "conferenceRank": 4,
    "divisionGamesBehind": 0,
    "home": {
     "wins": 6,
@@ -162,14 +162,37 @@
    },
    "streak": "L1"
   },
+  "IND": {
+   "abbr": "IND",
+   "conference": "East",
+   "division": "Central",
+   "wins": 9,
+   "losses": 14,
+   "divisionRank": 3,
+   "conferenceRank": 10,
+   "divisionGamesBehind": 5.5,
+   "home": {
+    "wins": 4,
+    "losses": 7
+   },
+   "road": {
+    "wins": 5,
+    "losses": 7
+   },
+   "lastTen": {
+    "wins": 4,
+    "losses": 6
+   },
+   "streak": "W3"
+  },
   "CHI": {
    "abbr": "CHI",
    "conference": "East",
    "division": "Central",
    "wins": 8,
    "losses": 13,
-   "divisionRank": 3,
-   "conferenceRank": 10,
+   "divisionRank": 4,
+   "conferenceRank": 11,
    "divisionGamesBehind": 5.5,
    "home": {
     "wins": 4,
@@ -184,29 +207,6 @@
     "losses": 4
    },
    "streak": "L1"
-  },
-  "IND": {
-   "abbr": "IND",
-   "conference": "East",
-   "division": "Central",
-   "wins": 8,
-   "losses": 14,
-   "divisionRank": 4,
-   "conferenceRank": 11,
-   "divisionGamesBehind": 6,
-   "home": {
-    "wins": 3,
-    "losses": 7
-   },
-   "road": {
-    "wins": 5,
-    "losses": 7
-   },
-   "lastTen": {
-    "wins": 4,
-    "losses": 6
-   },
-   "streak": "W2"
   },
   "MIL": {
    "abbr": "MIL",
@@ -236,9 +236,9 @@
    "conference": "East",
    "division": "Southeast",
    "wins": 14,
-   "losses": 7,
+   "losses": 8,
    "divisionRank": 1,
-   "conferenceRank": 2,
+   "conferenceRank": 3,
    "divisionGamesBehind": 0,
    "home": {
     "wins": 8,
@@ -246,13 +246,13 @@
    },
    "road": {
     "wins": 6,
-    "losses": 4
+    "losses": 5
    },
    "lastTen": {
-    "wins": 9,
-    "losses": 1
+    "wins": 8,
+    "losses": 2
    },
-   "streak": "W4"
+   "streak": "L1"
   },
   "ATL": {
    "abbr": "ATL",
@@ -261,8 +261,8 @@
    "wins": 14,
    "losses": 8,
    "divisionRank": 2,
-   "conferenceRank": 4,
-   "divisionGamesBehind": 0.5,
+   "conferenceRank": 5,
+   "divisionGamesBehind": 0,
    "home": {
     "wins": 6,
     "losses": 4
@@ -285,7 +285,7 @@
    "losses": 10,
    "divisionRank": 3,
    "conferenceRank": 6,
-   "divisionGamesBehind": 3,
+   "divisionGamesBehind": 2.5,
    "home": {
     "wins": 1,
     "losses": 6
@@ -308,7 +308,7 @@
    "losses": 15,
    "divisionRank": 4,
    "conferenceRank": 12,
-   "divisionGamesBehind": 7,
+   "divisionGamesBehind": 6.5,
    "home": {
     "wins": 3,
     "losses": 7
@@ -328,7 +328,7 @@
    "conference": "East",
    "division": "Southeast",
    "wins": 5,
-   "losses": 15,
+   "losses": 16,
    "divisionRank": 5,
    "conferenceRank": 14,
    "divisionGamesBehind": 8.5,
@@ -338,13 +338,13 @@
    },
    "road": {
     "wins": 1,
-    "losses": 8
+    "losses": 9
    },
    "lastTen": {
-    "wins": 2,
-    "losses": 8
+    "wins": 1,
+    "losses": 9
    },
-   "streak": "L1"
+   "streak": "L2"
   },
   "MIN": {
    "abbr": "MIN",

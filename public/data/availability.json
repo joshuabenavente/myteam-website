@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:23:43.513Z",
+ "updatedAt": "2026-12-08T03:23:55.446Z",
  "teams": {
   "ATL": [
    {
@@ -247,7 +247,7 @@
    {
     "name": "Johnny Furphy",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-10"
    },
@@ -336,15 +336,15 @@
   "MIA": [
    {
     "name": "Giannis Antetokounmpo",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-10"
    },
    {
     "name": "Klay Thompson",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-10"
    }
@@ -627,7 +627,7 @@
    {
     "name": "RJ Barrett",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-10"
    },
