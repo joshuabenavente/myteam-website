@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:24:01.840Z",
+ "updatedAt": "2026-12-08T16:23:43.564Z",
  "teams": {
   "ATL": [
    {
@@ -42,7 +42,7 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-10"
    },
@@ -208,13 +208,6 @@
   ],
   "GSW": [
    {
-    "name": "Gary Payton II",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
-    "returnDate": "2026-12-10"
-   },
-   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -234,6 +227,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Gary Payton II",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-10"
    }
   ],
   "IND": [
