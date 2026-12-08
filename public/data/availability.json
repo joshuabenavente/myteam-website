@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T23:23:37.283Z",
+ "updatedAt": "2026-12-08T00:23:37.003Z",
  "teams": {
   "ATL": [
    {
@@ -61,13 +61,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Coby White",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-07"
    }
   ],
   "CHI": [
@@ -79,18 +72,18 @@
     "returnDate": "2026-12-13"
    },
    {
+    "name": "Josh Giddey",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-10"
+   },
+   {
     "name": "Norman Powell",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Josh Giddey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-07"
    }
   ],
   "CLE": [
@@ -241,13 +234,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Abdomen",
-    "returnDate": "2026-12-07"
    }
   ],
   "IND": [
@@ -330,6 +316,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Back (soreness)",
+    "returnDate": "2026-12-08"
+   },
+   {
+    "name": "Cedric Coward",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (soreness)",
     "returnDate": "2026-12-08"
    },
    {
