@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:23:51.563Z",
+ "updatedAt": "2026-12-09T22:23:40.642Z",
  "teams": {
   "ATL": [
    {
@@ -42,9 +42,9 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Nolan Traore",
@@ -80,6 +80,13 @@
    }
   ],
   "CLE": [
+   {
+    "name": "Craig Porter Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-12"
+   },
    {
     "name": "Evan Mobley",
     "status": "Out",
@@ -166,9 +173,9 @@
    {
     "name": "Cade Cunningham",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Jalen Duren",
@@ -187,16 +194,16 @@
    {
     "name": "Javonte Green",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin",
-    "returnDate": "2026-12-10"
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Paul Reed",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-10"
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-13"
    }
   ],
   "GSW": [
@@ -417,9 +424,9 @@
    {
     "name": "Jordan Clarkson",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Dalton Knecht",
@@ -521,8 +528,15 @@
    {
     "name": "Jaylen Brown",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Adem Bona",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
     "returnDate": "2026-12-10"
    }
   ],
@@ -699,13 +713,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Deandre Ayton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
    },
    {
     "name": "Felix Okpara",
