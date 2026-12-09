@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:23:37.630Z",
+ "updatedAt": "2026-12-09T06:23:56.806Z",
  "teams": {
   "ATL": [
    {
@@ -316,9 +316,9 @@
    {
     "name": "Jerami Grant",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-11"
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Richie Saunders",
@@ -329,10 +329,10 @@
    },
    {
     "name": "Ty Jerome",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-11"
+    "returnDate": "2026-12-12"
    }
   ],
   "MIA": [
@@ -433,7 +433,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
-    "returnDate": "2026-12-08"
+    "returnDate": "2026-12-11"
    },
    {
     "name": "OG Anunoby",
@@ -611,16 +611,9 @@
     "returnDate": "2026-12-13"
    },
    {
-    "name": "Luke Kornet",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Personal",
-    "returnDate": "2026-12-11"
-   },
-   {
     "name": "Tobias Harris",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-11"
    },
@@ -636,6 +629,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hamstring",
+    "returnDate": "2026-12-11"
+   },
+   {
+    "name": "Luke Kornet",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Personal",
     "returnDate": "2026-12-11"
    }
   ],
