@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:23:39.411Z",
+ "updatedAt": "2026-12-10T17:23:46.518Z",
  "teams": {
   "ATL": [
    {
@@ -69,14 +69,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hand",
-    "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Josh Giddey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-21"
    }
   ],
   "CLE": [
@@ -236,6 +229,13 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Johnny Furphy",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Quenton Jackson",
@@ -604,6 +604,13 @@
     "returnDate": "2026-12-13"
    },
    {
+    "name": "Keldon Johnson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Tobias Harris",
     "status": "Out",
     "gameTimeDecision": true,
@@ -615,13 +622,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle",
-    "returnDate": "2026-12-11"
-   },
-   {
-    "name": "Keldon Johnson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
     "returnDate": "2026-12-11"
    },
    {
