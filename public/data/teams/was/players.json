@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-10T07:21:21.131Z",
+ "updatedAt": "2026-12-10T13:21:20.592Z",
  "teamGamesPlayed": {
   "regular": 23,
   "playoffs": 0
@@ -1046,41 +1046,6 @@
    "lastToDate": {}
   },
   {
-   "id": "beekmre01",
-   "name": "Reece Beekman",
-   "number": "26",
-   "position": "PG",
-   "twoWay": true,
-   "bio": {
-    "height": "6' 3\"",
-    "weight": 190,
-    "birthDate": "2001-10-08",
-    "experience": 1,
-    "college": "Virginia"
-   },
-   "current": {
-    "regular": {
-     "games": 1,
-     "started": 0,
-     "minutes": 1,
-     "points": 0,
-     "rebounds": 0,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 0,
-     "fgAttempted": 0,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastFull": {},
-   "lastToDate": {}
-  },
-  {
    "id": "watkija01",
    "name": "Jamir Watkins",
    "position": "SG",
@@ -1188,6 +1153,24 @@
      "ftAttempted": 46
     }
    }
+  },
+  {
+   "id": "ukomajo01",
+   "name": "John Ukomadu",
+   "position": "SF",
+   "twoWay": true,
+   "bio": {
+    "height": "6' 7\"",
+    "weight": 195,
+    "birthDate": "2001-10-30",
+    "experience": 0,
+    "college": "Eastern Kentucky",
+    "birthPlace": "Southfield, MI"
+   },
+   "number": "14",
+   "current": {},
+   "lastFull": {},
+   "lastToDate": {}
   }
  ]
 }
