@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:23:46.250Z",
+ "updatedAt": "2026-12-10T20:23:40.933Z",
  "teams": {
   "ATL": [
    {
@@ -275,13 +275,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (bruise)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Adou Thiero",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
    }
   ],
   "MEM": [
@@ -315,7 +308,7 @@
    },
    {
     "name": "Ty Jerome",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-03"
@@ -362,25 +355,18 @@
     "returnDate": "2026-12-12"
    },
    {
+    "name": "Joan Beringer",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-12"
+   },
+   {
     "name": "LaMelo Ball",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Joan Beringer",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (bruise)",
-    "returnDate": "2026-12-10"
    }
   ],
   "NOP": [
