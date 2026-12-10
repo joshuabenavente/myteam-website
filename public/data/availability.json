@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:23:46.518Z",
+ "updatedAt": "2026-12-10T18:23:40.005Z",
  "teams": {
   "ATL": [
    {
@@ -328,13 +328,6 @@
     "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Klay Thompson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-10"
    }
   ],
   "MIL": [
@@ -611,11 +604,18 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Luke Kornet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-13"
+   },
+   {
     "name": "Tobias Harris",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-11"
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Dylan Harper",
@@ -625,10 +625,10 @@
     "returnDate": "2026-12-11"
    },
    {
-    "name": "Luke Kornet",
+    "name": "Victor Wembanyama",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Personal",
+    "reason": "Knee",
     "returnDate": "2026-12-11"
    }
   ],
@@ -706,6 +706,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
+   },
+   {
+    "name": "AJ Dybantsa",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-10"
    },
    {
     "name": "Felix Okpara",
