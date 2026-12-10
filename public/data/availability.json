@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:23:40.933Z",
+ "updatedAt": "2026-12-10T21:23:52.086Z",
  "teams": {
   "ATL": [
    {
@@ -161,7 +161,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Jalen Duren",
@@ -189,7 +189,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-27"
    }
   ],
   "GSW": [
@@ -324,6 +324,13 @@
    }
   ],
   "MIL": [
+   {
+    "name": "Gary Trent Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin",
+    "returnDate": "2026-12-12"
+   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -526,6 +533,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Luke Kennard",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-10"
    }
   ],
   "POR": [
