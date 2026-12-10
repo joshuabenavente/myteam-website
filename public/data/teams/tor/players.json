@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-10T17:21:17.924Z",
+ "updatedAt": "2026-12-10T23:21:10.845Z",
  "teamGamesPlayed": {
   "regular": 22,
   "playoffs": 0
@@ -803,96 +803,6 @@
    "lastToDate": {}
   },
   {
-   "id": "jackstr02",
-   "name": "Trayce Jackson-Davis",
-   "number": "32",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 9\"",
-    "weight": 245,
-    "birthDate": "2000-02-22",
-    "experience": 3,
-    "college": "Indiana",
-    "birthPlace": "Greenwood, IN"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431684.png",
-   "current": {
-    "regular": {
-     "games": 15,
-     "started": 1,
-     "minutes": 131.3,
-     "points": 49,
-     "rebounds": 44,
-     "assists": 8,
-     "steals": 11,
-     "blocks": 7,
-     "turnovers": 3,
-     "fgMade": 21,
-     "fgAttempted": 32,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 7,
-     "ftAttempted": 13
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 53,
-     "started": 1,
-     "minutes": 496.2,
-     "points": 181,
-     "rebounds": 145,
-     "assists": 39,
-     "steals": 17,
-     "blocks": 24,
-     "turnovers": 22,
-     "fgMade": 71,
-     "fgAttempted": 124,
-     "threeMade": 1,
-     "threeAttempted": 1,
-     "ftMade": 38,
-     "ftAttempted": 74
-    },
-    "playoffs": {
-     "games": 3,
-     "started": 0,
-     "minutes": 4,
-     "points": 2,
-     "rebounds": 1,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 1,
-     "fgMade": 0,
-     "fgAttempted": 1,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 2,
-     "ftAttempted": 2
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 12,
-     "started": 1,
-     "minutes": 148.1,
-     "points": 53,
-     "rebounds": 39,
-     "assists": 12,
-     "steals": 3,
-     "blocks": 7,
-     "turnovers": 8,
-     "fgMade": 20,
-     "fgAttempted": 38,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 13,
-     "ftAttempted": 20
-    }
-   }
-  },
-  {
    "id": "anderky01",
    "name": "Kyle Anderson",
    "number": "12",
@@ -981,43 +891,6 @@
      "ftAttempted": 15
     }
    }
-  },
-  {
-   "id": "bradlja02",
-   "name": "Jaden Bradley",
-   "number": "8",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 3\"",
-    "weight": 205,
-    "birthDate": "2003-09-14",
-    "experience": 0,
-    "college": "Arizona",
-    "birthPlace": "Rochester, NY"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432737.png",
-   "current": {
-    "regular": {
-     "games": 10,
-     "started": 0,
-     "minutes": 55.4,
-     "points": 18,
-     "rebounds": 6,
-     "assists": 9,
-     "steals": 4,
-     "blocks": 0,
-     "turnovers": 6,
-     "fgMade": 3,
-     "fgAttempted": 9,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 12,
-     "ftAttempted": 15
-    }
-   },
-   "lastFull": {},
-   "lastToDate": {}
   },
   {
    "id": "leonaka01",
@@ -1185,6 +1058,78 @@
    "lastToDate": {}
   },
   {
+   "id": "jackstr02",
+   "name": "Trayce Jackson-Davis",
+   "number": "32",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 9\"",
+    "weight": 245,
+    "birthDate": "2000-02-22",
+    "experience": 3,
+    "college": "Indiana",
+    "birthPlace": "Greenwood, IN"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431684.png",
+   "current": {},
+   "lastFull": {
+    "regular": {
+     "games": 53,
+     "started": 1,
+     "minutes": 496.2,
+     "points": 181,
+     "rebounds": 145,
+     "assists": 39,
+     "steals": 17,
+     "blocks": 24,
+     "turnovers": 22,
+     "fgMade": 71,
+     "fgAttempted": 124,
+     "threeMade": 1,
+     "threeAttempted": 1,
+     "ftMade": 38,
+     "ftAttempted": 74
+    },
+    "playoffs": {
+     "games": 3,
+     "started": 0,
+     "minutes": 4,
+     "points": 2,
+     "rebounds": 1,
+     "assists": 0,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 1,
+     "fgMade": 0,
+     "fgAttempted": 1,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 2,
+     "ftAttempted": 2
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 12,
+     "started": 1,
+     "minutes": 148.1,
+     "points": 53,
+     "rebounds": 39,
+     "assists": 12,
+     "steals": 3,
+     "blocks": 7,
+     "turnovers": 8,
+     "fgMade": 20,
+     "fgAttempted": 38,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 13,
+     "ftAttempted": 20
+    }
+   }
+  },
+  {
    "id": "mcculke01",
    "name": "Kevin McCullar Jr.",
    "position": "SF",
@@ -1219,6 +1164,25 @@
      "ftAttempted": 5
     }
    },
+   "lastToDate": {}
+  },
+  {
+   "id": "bradlja02",
+   "name": "Jaden Bradley",
+   "number": "8",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 3\"",
+    "weight": 205,
+    "birthDate": "2003-09-14",
+    "experience": 0,
+    "college": "Arizona",
+    "birthPlace": "Rochester, NY"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432737.png",
+   "current": {},
+   "lastFull": {},
    "lastToDate": {}
   }
  ]

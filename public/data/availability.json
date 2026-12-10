@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T22:23:40.288Z",
+ "updatedAt": "2026-12-10T23:23:38.950Z",
  "teams": {
   "ATL": [
    {
@@ -60,7 +60,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    }
   ],
   "CHI": [
@@ -81,11 +81,11 @@
     "returnDate": "2026-12-12"
    },
    {
-    "name": "Evan Mobley",
+    "name": "Meleek Thomas",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Toe (sprain)",
-    "returnDate": "2026-12-10"
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Nae'Qwan Tomlin",
@@ -100,13 +100,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2027-01-13"
-   },
-   {
-    "name": "Meleek Thomas",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
    }
   ],
   "DAL": [
@@ -130,20 +123,6 @@
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "P.J. Washington",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
-   },
-   {
-    "name": "Walter Clayton Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (sprain)",
-    "returnDate": "2026-12-10"
    }
   ],
   "DEN": [
@@ -517,13 +496,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Adem Bona",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-10"
    }
   ],
   "PHX": [
@@ -706,13 +678,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "AJ Dybantsa",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
    },
    {
     "name": "Felix Okpara",
