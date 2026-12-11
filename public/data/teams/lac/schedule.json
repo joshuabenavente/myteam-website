@@ -459,7 +459,11 @@
    "startUtc": "2026-12-11T03:30:00Z",
    "home": true,
    "opponent": "HOU",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "ClipperVision",
