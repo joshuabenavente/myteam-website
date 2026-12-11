@@ -1,9 +1,9 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-11T02:22:29.409Z",
+ "updatedAt": "2026-12-11T08:22:27.812Z",
  "teamGamesPlayed": {
-  "regular": 24,
+  "regular": 25,
   "playoffs": 0
  },
  "players": [
@@ -62,21 +62,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 24,
-     "started": 24,
-     "minutes": 802.2,
-     "points": 550,
-     "rebounds": 96,
-     "assists": 163,
+     "games": 25,
+     "started": 25,
+     "minutes": 843.1,
+     "points": 587,
+     "rebounds": 101,
+     "assists": 169,
      "steals": 21,
      "blocks": 7,
-     "turnovers": 85,
-     "fgMade": 172,
-     "fgAttempted": 387,
-     "threeMade": 53,
-     "threeAttempted": 155,
-     "ftMade": 153,
-     "ftAttempted": 168
+     "turnovers": 87,
+     "fgMade": 183,
+     "fgAttempted": 407,
+     "threeMade": 58,
+     "threeAttempted": 165,
+     "ftMade": 163,
+     "ftAttempted": 180
     }
    }
   },
@@ -172,19 +172,19 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 24,
-     "started": 15,
-     "minutes": 565.6,
-     "points": 244,
-     "rebounds": 79,
-     "assists": 40,
+     "games": 25,
+     "started": 16,
+     "minutes": 589.9,
+     "points": 251,
+     "rebounds": 81,
+     "assists": 43,
      "steals": 19,
      "blocks": 10,
-     "turnovers": 33,
-     "fgMade": 96,
-     "fgAttempted": 218,
-     "threeMade": 35,
-     "threeAttempted": 99,
+     "turnovers": 34,
+     "fgMade": 99,
+     "fgAttempted": 227,
+     "threeMade": 36,
+     "threeAttempted": 103,
      "ftMade": 17,
      "ftAttempted": 22
     }
@@ -245,19 +245,19 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 23,
-     "started": 0,
-     "minutes": 361.9,
-     "points": 200,
-     "rebounds": 57,
-     "assists": 27,
+     "games": 24,
+     "started": 1,
+     "minutes": 383.5,
+     "points": 204,
+     "rebounds": 59,
+     "assists": 30,
      "steals": 16,
-     "blocks": 4,
-     "turnovers": 19,
-     "fgMade": 68,
-     "fgAttempted": 165,
+     "blocks": 5,
+     "turnovers": 20,
+     "fgMade": 70,
+     "fgAttempted": 168,
      "threeMade": 36,
-     "threeAttempted": 103,
+     "threeAttempted": 104,
      "ftMade": 28,
      "ftAttempted": 33
     }
@@ -335,21 +335,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 2,
-     "minutes": 353.5,
-     "points": 109,
-     "rebounds": 83,
-     "assists": 20,
+     "minutes": 371.2,
+     "points": 121,
+     "rebounds": 92,
+     "assists": 22,
      "steals": 7,
      "blocks": 16,
-     "turnovers": 9,
-     "fgMade": 45,
-     "fgAttempted": 62,
+     "turnovers": 11,
+     "fgMade": 49,
+     "fgAttempted": 66,
      "threeMade": 1,
      "threeAttempted": 1,
-     "ftMade": 18,
-     "ftAttempted": 29
+     "ftMade": 22,
+     "ftAttempted": 34
     }
    }
   },
@@ -425,19 +425,19 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 24,
-     "started": 18,
-     "minutes": 517.5,
-     "points": 171,
-     "rebounds": 72,
-     "assists": 25,
+     "games": 25,
+     "started": 19,
+     "minutes": 546.1,
+     "points": 180,
+     "rebounds": 75,
+     "assists": 26,
      "steals": 32,
-     "blocks": 5,
+     "blocks": 6,
      "turnovers": 21,
-     "fgMade": 59,
-     "fgAttempted": 125,
-     "threeMade": 26,
-     "threeAttempted": 63,
+     "fgMade": 62,
+     "fgAttempted": 130,
+     "threeMade": 29,
+     "threeAttempted": 68,
      "ftMade": 27,
      "ftAttempted": 37
     }
@@ -569,7 +569,25 @@
      "ftAttempted": 28
     }
    },
-   "lastToDate": {}
+   "lastToDate": {
+    "regular": {
+     "games": 1,
+     "started": 0,
+     "minutes": 17.4,
+     "points": 2,
+     "rebounds": 0,
+     "assists": 1,
+     "steals": 1,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 1,
+     "fgAttempted": 2,
+     "threeMade": 0,
+     "threeAttempted": 1,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   }
   },
   {
    "id": "bambamo01",
@@ -681,21 +699,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 1,
-     "minutes": 330.3,
-     "points": 116,
-     "rebounds": 31,
-     "assists": 85,
-     "steals": 7,
-     "blocks": 5,
+     "minutes": 361.6,
+     "points": 126,
+     "rebounds": 34,
+     "assists": 93,
+     "steals": 9,
+     "blocks": 6,
      "turnovers": 33,
-     "fgMade": 38,
-     "fgAttempted": 76,
+     "fgMade": 42,
+     "fgAttempted": 84,
      "threeMade": 5,
-     "threeAttempted": 14,
-     "ftMade": 35,
-     "ftAttempted": 52
+     "threeAttempted": 16,
+     "ftMade": 37,
+     "ftAttempted": 54
     }
    }
   },
@@ -754,21 +772,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 23,
-     "started": 23,
-     "minutes": 808.5,
-     "points": 634,
-     "rebounds": 153,
-     "assists": 46,
-     "steals": 19,
-     "blocks": 9,
-     "turnovers": 31,
-     "fgMade": 212,
-     "fgAttempted": 452,
-     "threeMade": 69,
-     "threeAttempted": 193,
-     "ftMade": 141,
-     "ftAttempted": 157
+     "games": 24,
+     "started": 24,
+     "minutes": 848.3,
+     "points": 667,
+     "rebounds": 169,
+     "assists": 51,
+     "steals": 23,
+     "blocks": 10,
+     "turnovers": 32,
+     "fgMade": 223,
+     "fgAttempted": 475,
+     "threeMade": 70,
+     "threeAttempted": 199,
+     "ftMade": 151,
+     "ftAttempted": 169
     }
    }
   },
@@ -827,21 +845,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 23,
-     "started": 7,
-     "minutes": 516.7,
-     "points": 214,
-     "rebounds": 144,
-     "assists": 55,
+     "games": 24,
+     "started": 8,
+     "minutes": 554.3,
+     "points": 239,
+     "rebounds": 153,
+     "assists": 56,
      "steals": 13,
-     "blocks": 11,
-     "turnovers": 27,
-     "fgMade": 77,
-     "fgAttempted": 166,
-     "threeMade": 21,
-     "threeAttempted": 64,
-     "ftMade": 39,
-     "ftAttempted": 54
+     "blocks": 12,
+     "turnovers": 29,
+     "fgMade": 86,
+     "fgAttempted": 179,
+     "threeMade": 23,
+     "threeAttempted": 68,
+     "ftMade": 44,
+     "ftAttempted": 60
     }
    }
   },
@@ -900,21 +918,21 @@
    },
    "lastToDate": {
     "regular": {
-     "games": 22,
-     "started": 22,
-     "minutes": 645.4,
-     "points": 374,
-     "rebounds": 110,
-     "assists": 41,
+     "games": 23,
+     "started": 23,
+     "minutes": 672,
+     "points": 386,
+     "rebounds": 115,
+     "assists": 44,
      "steals": 18,
-     "blocks": 22,
-     "turnovers": 45,
-     "fgMade": 137,
-     "fgAttempted": 295,
+     "blocks": 23,
+     "turnovers": 46,
+     "fgMade": 143,
+     "fgAttempted": 308,
      "threeMade": 34,
-     "threeAttempted": 102,
+     "threeAttempted": 105,
      "ftMade": 66,
-     "ftAttempted": 84
+     "ftAttempted": 86
     }
    }
   },
