@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:23:45.885Z",
+ "updatedAt": "2026-12-11T06:23:45.628Z",
  "teams": {
   "ATL": [
    {
@@ -180,20 +180,6 @@
   ],
   "GSW": [
    {
-    "name": "De'Anthony Melton",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Neck",
-    "returnDate": "2026-12-12"
-   },
-   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -213,6 +199,20 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
+   },
+   {
+    "name": "De'Anthony Melton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Neck",
+    "returnDate": "2026-12-12"
    }
   ],
   "IND": [
@@ -249,7 +249,7 @@
    {
     "name": "Yanic Konan Niederhauser",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Toe (soreness)",
     "returnDate": "2026-12-13"
    }
@@ -257,8 +257,8 @@
   "LAL": [
    {
     "name": "Luka Doncic",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf (bruise)",
     "returnDate": "2026-12-14"
    }
@@ -334,22 +334,22 @@
    {
     "name": "Jaylen Clark",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Joan Beringer",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (soreness)",
     "returnDate": "2026-12-12"
    },
    {
     "name": "LaMelo Ball",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Joan Beringer",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
     "returnDate": "2026-12-12"
    }
   ],
@@ -424,7 +424,7 @@
    {
     "name": "Jaylin Williams",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-13"
    },
@@ -491,18 +491,18 @@
   ],
   "PHX": [
    {
-    "name": "Luke Kennard",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back",
-    "returnDate": "2026-12-12"
-   },
-   {
     "name": "Mark Williams",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Luke Kennard",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-12"
    }
   ],
   "POR": [
@@ -629,7 +629,7 @@
    {
     "name": "Svi Mykhailiuk",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-12"
    }
