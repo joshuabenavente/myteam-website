@@ -454,7 +454,11 @@
    "startUtc": "2026-12-11T03:00:00Z",
    "home": true,
    "opponent": "DEN",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSBA/PCK-GSW",
