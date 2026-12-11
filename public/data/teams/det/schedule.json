@@ -465,7 +465,11 @@
    "startUtc": "2026-12-11T00:00:00Z",
    "home": false,
    "opponent": "PHI",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV20 Detroit/DAZN-DET",

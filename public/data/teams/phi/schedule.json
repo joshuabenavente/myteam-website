@@ -528,7 +528,11 @@
    "startUtc": "2026-12-11T00:00:00Z",
    "home": true,
    "opponent": "DET",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSP/PCK-PHI",

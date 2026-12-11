@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T23:23:38.950Z",
+ "updatedAt": "2026-12-11T00:23:39.687Z",
  "teams": {
   "ATL": [
    {
@@ -293,15 +293,6 @@
     "returnDate": "2027-01-03"
    }
   ],
-  "MIA": [
-   {
-    "name": "Giannis Antetokounmpo",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Toe (soreness)",
-    "returnDate": "2026-12-10"
-   }
-  ],
   "MIL": [
    {
     "name": "Gary Trent Jr.",
@@ -358,17 +349,17 @@
   "NOP": [
    {
     "name": "Bennedict Mathurin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-10"
+    "returnDate": "2026-12-13"
    },
    {
-    "name": "DeAndre Jordan",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-10"
+    "name": "Karlo Matkovic",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Achilles (soreness)",
+    "returnDate": "2026-12-13"
    },
    {
     "name": "Julian Reese",
@@ -376,13 +367,6 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-11"
-   },
-   {
-    "name": "Karlo Matkovic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-10"
    }
   ],
   "NYK": [
@@ -611,13 +595,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
     "returnDate": "2026-12-22"
-   },
-   {
-    "name": "RJ Barrett",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-10"
    },
    {
     "name": "Trayce Jackson-Davis",
