@@ -454,7 +454,11 @@
    "startUtc": "2026-12-11T00:30:00Z",
    "home": true,
    "opponent": "CLE",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WPLG Local 10/Local10+ Platinum",
