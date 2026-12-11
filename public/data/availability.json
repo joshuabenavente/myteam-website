@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T04:23:50.656Z",
+ "updatedAt": "2026-12-11T05:23:45.885Z",
  "teams": {
   "ATL": [
    {
@@ -180,6 +180,13 @@
   ],
   "GSW": [
    {
+    "name": "De'Anthony Melton",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-12"
+   },
+   {
     "name": "Draymond Green",
     "status": "Out",
     "gameTimeDecision": false,
@@ -295,18 +302,18 @@
   ],
   "MIL": [
    {
-    "name": "Gary Trent Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Groin",
-    "returnDate": "2026-12-12"
-   },
-   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Gary Trent Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin",
+    "returnDate": "2026-12-12"
    }
   ],
   "MIN": [
@@ -435,7 +442,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (surgery)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Jonathan Isaac",
