@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T22:23:38.449Z",
+ "updatedAt": "2026-12-12T23:23:41.935Z",
  "teams": {
   "ATL": [
    {
@@ -512,6 +512,13 @@
   ],
   "ORL": [
    {
+    "name": "Alex Morales",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-14"
+   },
+   {
     "name": "Izaiyah Nelson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -538,13 +545,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Alex Morales",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-13"
    }
   ],
   "PHI": [
@@ -652,13 +652,6 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Personal",
-    "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Tobias Harris",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Calf (strain)",
     "returnDate": "2026-12-13"
    },
    {
