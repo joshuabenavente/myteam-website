@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:23:39.300Z",
+ "updatedAt": "2026-12-12T00:23:37.130Z",
  "teams": {
   "ATL": [
    {
@@ -357,9 +357,9 @@
    {
     "name": "LaMelo Ball",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-12"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Joan Beringer",
@@ -654,6 +654,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Calf (strain)",
+    "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Jusuf Nurkic",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-12"
    }
   ],

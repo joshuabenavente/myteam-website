@@ -495,11 +495,16 @@
   {
    "id": "0022600390",
    "type": "regular",
-   "startUtc": "2026-12-19T00:30:00Z",
+   "startUtc": "2026-12-19T00:00:00Z",
    "home": true,
    "opponent": "GSW",
    "status": "scheduled",
    "broadcasts": [
+    {
+     "name": "Prime Video",
+     "scope": "national",
+     "kind": "tv"
+    },
     {
      "name": "SN/SN+",
      "scope": "local",
