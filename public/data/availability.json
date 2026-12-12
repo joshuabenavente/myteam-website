@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T15:23:59.698Z",
+ "updatedAt": "2026-12-12T18:23:39.166Z",
  "teams": {
   "ATL": [
    {
@@ -180,6 +180,13 @@
   ],
   "GSW": [
    {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Shoulder",
+    "returnDate": "2026-12-14"
+   },
+   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -212,13 +219,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-12"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Neck",
     "returnDate": "2026-12-12"
    }
   ],
@@ -303,10 +303,10 @@
   "MIA": [
    {
     "name": "Pelle Larsson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-12"
+    "returnDate": "2026-12-14"
    }
   ],
   "MIL": [
@@ -367,6 +367,13 @@
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-12"
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-12"
    }
   ],
   "NOP": [
@@ -383,13 +390,6 @@
     "gameTimeDecision": true,
     "reason": "Achilles (soreness)",
     "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Julian Reese",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-11"
    }
   ],
   "NYK": [
@@ -678,6 +678,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Deandre Ayton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Achilles",
+    "returnDate": "2026-12-12"
    },
    {
     "name": "Felix Okpara",
