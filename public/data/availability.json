@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T03:24:03.627Z",
+ "updatedAt": "2026-12-12T07:23:44.177Z",
  "teams": {
   "ATL": [
    {
@@ -576,13 +576,6 @@
   ],
   "SAS": [
    {
-    "name": "De'Aaron Fox",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-13"
-   },
-   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": false,
@@ -608,6 +601,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
+    "returnDate": "2026-12-13"
+   },
+   {
+    "name": "De'Aaron Fox",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
     "returnDate": "2026-12-13"
    }
   ],
