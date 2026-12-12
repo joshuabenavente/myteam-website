@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:23:48.139Z",
+ "updatedAt": "2026-12-12T22:23:38.449Z",
  "teams": {
   "ATL": [
    {
@@ -38,7 +38,30 @@
     "returnDate": "2027-01-07"
    }
   ],
+  "BOS": [
+   {
+    "name": "Neemias Queta",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Paul George",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-13"
+   }
+  ],
   "BKN": [
+   {
+    "name": "Grant Nelson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
+   },
    {
     "name": "Moritz Wagner",
     "status": "Out",
@@ -54,10 +77,17 @@
     "returnDate": "2027-01-27"
    },
    {
-    "name": "Grant Nelson",
+    "name": "Jordan Poole",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Trey Murphy III",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Undisclosed",
     "returnDate": "2026-12-13"
    }
   ],
@@ -173,9 +203,23 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-13"
+   },
+   {
+    "name": "Javonte Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Paul Reed",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Taurean Prince",
@@ -183,20 +227,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Javonte Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-13"
-   },
-   {
-    "name": "Paul Reed",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-13"
    }
   ],
   "GSW": [
@@ -257,6 +287,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (soreness)",
+    "returnDate": "2026-12-13"
    }
   ],
   "LAC": [
@@ -332,6 +369,13 @@
   ],
   "MIL": [
    {
+    "name": "Gary Trent Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2026-12-14"
+   },
+   {
     "name": "Kyle Kuzma",
     "status": "Out",
     "gameTimeDecision": false,
@@ -344,13 +388,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Gary Trent Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin",
-    "returnDate": "2026-12-12"
    }
   ],
   "MIN": [
@@ -646,6 +683,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Collin Murray-Boyles",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Lower Leg (bruise)",
+    "returnDate": "2026-12-13"
    }
   ],
   "UTA": [
