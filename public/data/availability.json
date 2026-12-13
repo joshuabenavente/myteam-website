@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T21:23:50.658Z",
+ "updatedAt": "2026-12-13T22:23:37.473Z",
  "teams": {
   "ATL": [
    {
@@ -347,8 +347,8 @@
   "MIA": [
    {
     "name": "Pelle Larsson",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-14"
    }
@@ -491,11 +491,11 @@
   ],
   "ORL": [
    {
-    "name": "Alex Morales",
+    "name": "Franz Wagner",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-14"
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Izaiyah Nelson",
@@ -524,13 +524,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Franz Wagner",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
    }
   ],
   "PHI": [
@@ -546,14 +539,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-17"
    },
    {
     "name": "Jaylen Brown",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-17"
    }
   ],
   "PHX": [
@@ -612,10 +605,10 @@
    },
    {
     "name": "Keegan Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-16"
    }
   ],
   "SAS": [
@@ -721,6 +714,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Kyshawn George",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (bruise)",
     "returnDate": "2026-12-14"
    }
   ]
