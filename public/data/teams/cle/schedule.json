@@ -492,7 +492,11 @@
    "startUtc": "2026-12-13T01:00:00Z",
    "home": true,
    "opponent": "GSW",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WOIO/RESN/DAZN-CLE",

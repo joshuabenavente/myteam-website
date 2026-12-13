@@ -547,7 +547,11 @@
    "startUtc": "2026-12-13T00:30:00Z",
    "home": true,
    "opponent": "ORL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSP/PCK-PHI",
