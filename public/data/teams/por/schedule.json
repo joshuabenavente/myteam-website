@@ -598,7 +598,11 @@
    "startUtc": "2026-12-13T03:00:00Z",
    "home": true,
    "opponent": "ATL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KUNP",
