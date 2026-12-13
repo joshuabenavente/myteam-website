@@ -350,7 +350,7 @@
    "abbr": "MIN",
    "conference": "West",
    "division": "Northwest",
-   "wins": 18,
+   "wins": 19,
    "losses": 7,
    "divisionRank": 1,
    "conferenceRank": 4,
@@ -360,14 +360,14 @@
     "losses": 4
    },
    "road": {
-    "wins": 8,
+    "wins": 9,
     "losses": 3
    },
    "lastTen": {
-    "wins": 7,
-    "losses": 3
+    "wins": 8,
+    "losses": 2
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "POR": {
    "abbr": "POR",
@@ -377,7 +377,7 @@
    "losses": 9,
    "divisionRank": 2,
    "conferenceRank": 6,
-   "divisionGamesBehind": 2.5,
+   "divisionGamesBehind": 3,
    "home": {
     "wins": 7,
     "losses": 4
@@ -396,7 +396,7 @@
    "abbr": "DEN",
    "conference": "West",
    "division": "Northwest",
-   "wins": 12,
+   "wins": 13,
    "losses": 10,
    "divisionRank": 3,
    "conferenceRank": 9,
@@ -406,14 +406,14 @@
     "losses": 4
    },
    "road": {
-    "wins": 7,
+    "wins": 8,
     "losses": 6
    },
    "lastTen": {
     "wins": 5,
     "losses": 5
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "OKC": {
    "abbr": "OKC",
@@ -423,7 +423,7 @@
    "losses": 12,
    "divisionRank": 4,
    "conferenceRank": 10,
-   "divisionGamesBehind": 5.5,
+   "divisionGamesBehind": 6,
    "home": {
     "wins": 6,
     "losses": 4
@@ -443,23 +443,23 @@
    "conference": "West",
    "division": "Northwest",
    "wins": 7,
-   "losses": 18,
+   "losses": 19,
    "divisionRank": 5,
    "conferenceRank": 13,
-   "divisionGamesBehind": 11,
+   "divisionGamesBehind": 12,
    "home": {
     "wins": 3,
-    "losses": 10
+    "losses": 11
    },
    "road": {
     "wins": 4,
     "losses": 8
    },
    "lastTen": {
-    "wins": 5,
-    "losses": 5
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "W2"
+   "streak": "L1"
   },
   "LAL": {
    "abbr": "LAL",
@@ -512,23 +512,23 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 10,
-   "losses": 13,
+   "losses": 14,
    "divisionRank": 3,
    "conferenceRank": 11,
-   "divisionGamesBehind": 7.5,
+   "divisionGamesBehind": 8,
    "home": {
     "wins": 6,
-    "losses": 7
+    "losses": 8
    },
    "road": {
     "wins": 4,
     "losses": 6
    },
    "lastTen": {
-    "wins": 4,
-    "losses": 6
+    "wins": 3,
+    "losses": 7
    },
-   "streak": "L2"
+   "streak": "L3"
   },
   "LAC": {
    "abbr": "LAC",
