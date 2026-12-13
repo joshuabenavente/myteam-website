@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T04:23:48.578Z",
+ "updatedAt": "2026-12-13T16:23:36.832Z",
  "teams": {
   "ATL": [
    {
@@ -24,13 +24,6 @@
     "returnDate": "2027-07-01"
    },
    {
-    "name": "Jalen Johnson",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle",
-    "returnDate": "2026-12-14"
-   },
-   {
     "name": "Luguentz Dort",
     "status": "Out",
     "gameTimeDecision": false,
@@ -43,9 +36,23 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-01-07"
+   },
+   {
+    "name": "Jalen Johnson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-14"
    }
   ],
   "BOS": [
+   {
+    "name": "Payton Pritchard",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-14"
+   },
    {
     "name": "Neemias Queta",
     "status": "Day-To-Day",
@@ -184,7 +191,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Javonte Green",
@@ -470,13 +477,6 @@
     "returnDate": "2026-12-14"
    },
    {
-    "name": "Franz Wagner",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
-   },
-   {
     "name": "Izaiyah Nelson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -501,6 +501,13 @@
     "name": "Paolo Banchero",
     "status": "Out",
     "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Franz Wagner",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-14"
    }
