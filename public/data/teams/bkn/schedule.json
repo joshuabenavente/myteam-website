@@ -453,7 +453,11 @@
    "startUtc": "2026-12-13T20:00:00Z",
    "home": true,
    "opponent": "BOS",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "YES / DAZN",
