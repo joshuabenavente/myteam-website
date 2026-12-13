@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T22:23:37.473Z",
+ "updatedAt": "2026-12-13T23:23:36.455Z",
  "teams": {
   "ATL": [
    {
@@ -224,13 +224,6 @@
   ],
   "GSW": [
    {
-    "name": "Draymond Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-14"
-   },
-   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -250,6 +243,20 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Gary Payton II",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (inflammation)",
+    "returnDate": "2026-12-14"
    }
   ],
   "IND": [
@@ -547,6 +554,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-17"
+   },
+   {
+    "name": "Dominick Barlow",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (sprain)",
+    "returnDate": "2026-12-14"
    }
   ],
   "PHX": [
@@ -643,16 +657,14 @@
    {
     "name": "Dylan Harper",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-15"
    },
    {
     "name": "Victor Wembanyama",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (bruise)",
-    "returnDate": "2026-12-13"
+    "gameTimeDecision": false
    }
   ],
   "TOR": [

@@ -28,24 +28,24 @@
    "abbr": "BOS",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 16,
+   "wins": 17,
    "losses": 8,
    "divisionRank": 2,
-   "conferenceRank": 3,
-   "divisionGamesBehind": 1,
+   "conferenceRank": 2,
+   "divisionGamesBehind": 0.5,
    "home": {
     "wins": 7,
     "losses": 2
    },
    "road": {
-    "wins": 9,
+    "wins": 10,
     "losses": 6
    },
    "lastTen": {
-    "wins": 5,
-    "losses": 5
+    "wins": 6,
+    "losses": 4
    },
-   "streak": "W4"
+   "streak": "W5"
   },
   "NYK": {
    "abbr": "NYK",
@@ -75,36 +75,36 @@
    "conference": "East",
    "division": "Atlantic",
    "wins": 10,
-   "losses": 13,
+   "losses": 14,
    "divisionRank": 4,
    "conferenceRank": 8,
-   "divisionGamesBehind": 6.5,
+   "divisionGamesBehind": 7,
    "home": {
     "wins": 5,
     "losses": 7
    },
    "road": {
     "wins": 5,
-    "losses": 6
+    "losses": 7
    },
    "lastTen": {
     "wins": 5,
     "losses": 5
    },
-   "streak": "W2"
+   "streak": "L1"
   },
   "BKN": {
    "abbr": "BKN",
    "conference": "East",
    "division": "Atlantic",
    "wins": 8,
-   "losses": 15,
+   "losses": 16,
    "divisionRank": 5,
    "conferenceRank": 13,
-   "divisionGamesBehind": 8.5,
+   "divisionGamesBehind": 9,
    "home": {
     "wins": 2,
-    "losses": 7
+    "losses": 8
    },
    "road": {
     "wins": 6,
@@ -114,7 +114,7 @@
     "wins": 5,
     "losses": 5
    },
-   "streak": "W3"
+   "streak": "L1"
   },
   "DET": {
    "abbr": "DET",
@@ -238,7 +238,7 @@
    "wins": 16,
    "losses": 8,
    "divisionRank": 1,
-   "conferenceRank": 2,
+   "conferenceRank": 3,
    "divisionGamesBehind": 0,
    "home": {
     "wins": 10,
@@ -419,13 +419,13 @@
    "abbr": "OKC",
    "conference": "West",
    "division": "Northwest",
-   "wins": 12,
+   "wins": 13,
    "losses": 12,
    "divisionRank": 4,
    "conferenceRank": 10,
-   "divisionGamesBehind": 6,
+   "divisionGamesBehind": 5.5,
    "home": {
-    "wins": 6,
+    "wins": 7,
     "losses": 4
    },
    "road": {
@@ -433,10 +433,10 @@
     "losses": 8
    },
    "lastTen": {
-    "wins": 3,
-    "losses": 7
+    "wins": 4,
+    "losses": 6
    },
-   "streak": "W1"
+   "streak": "W2"
   },
   "UTA": {
    "abbr": "UTA",
