@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-13T07:22:45.183Z",
+ "updatedAt": "2026-12-13T13:22:35.334Z",
  "teamGamesPlayed": {
   "regular": 24,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
    "current": {
     "regular": {
-     "games": 23,
-     "started": 23,
-     "minutes": 811.9,
-     "points": 368,
-     "rebounds": 55,
-     "assists": 200,
-     "steals": 27,
-     "blocks": 12,
-     "turnovers": 62,
-     "fgMade": 135,
-     "fgAttempted": 266,
-     "threeMade": 51,
-     "threeAttempted": 118,
-     "ftMade": 47,
-     "ftAttempted": 66
+     "games": 24,
+     "started": 24,
+     "minutes": 849.7,
+     "points": 383,
+     "rebounds": 56,
+     "assists": 207,
+     "steals": 29,
+     "blocks": 13,
+     "turnovers": 64,
+     "fgMade": 141,
+     "fgAttempted": 280,
+     "threeMade": 52,
+     "threeAttempted": 124,
+     "ftMade": 49,
+     "ftAttempted": 68
     }
    },
    "lastFull": {
@@ -97,21 +97,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
    "current": {
     "regular": {
-     "games": 23,
-     "started": 23,
-     "minutes": 761.5,
-     "points": 439,
-     "rebounds": 193,
-     "assists": 86,
+     "games": 24,
+     "started": 24,
+     "minutes": 792.7,
+     "points": 450,
+     "rebounds": 207,
+     "assists": 88,
      "steals": 41,
      "blocks": 16,
-     "turnovers": 33,
-     "fgMade": 150,
-     "fgAttempted": 287,
+     "turnovers": 35,
+     "fgMade": 153,
+     "fgAttempted": 296,
      "threeMade": 22,
-     "threeAttempted": 71,
-     "ftMade": 117,
-     "ftAttempted": 160
+     "threeAttempted": 74,
+     "ftMade": 122,
+     "ftAttempted": 166
     }
    },
    "lastFull": {
@@ -169,21 +169,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
    "current": {
     "regular": {
-     "games": 21,
-     "started": 20,
-     "minutes": 675.6,
-     "points": 590,
-     "rebounds": 261,
-     "assists": 108,
-     "steals": 20,
-     "blocks": 25,
-     "turnovers": 65,
-     "fgMade": 228,
-     "fgAttempted": 377,
-     "threeMade": 11,
-     "threeAttempted": 43,
-     "ftMade": 123,
-     "ftAttempted": 194
+     "games": 22,
+     "started": 21,
+     "minutes": 708.3,
+     "points": 613,
+     "rebounds": 277,
+     "assists": 115,
+     "steals": 21,
+     "blocks": 26,
+     "turnovers": 71,
+     "fgMade": 238,
+     "fgAttempted": 395,
+     "threeMade": 12,
+     "threeAttempted": 45,
+     "ftMade": 125,
+     "ftAttempted": 201
     }
    },
    "lastFull": {
@@ -242,19 +242,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png",
    "current": {
     "regular": {
-     "games": 23,
+     "games": 24,
      "started": 9,
-     "minutes": 573.1,
-     "points": 206,
+     "minutes": 592.2,
+     "points": 211,
      "rebounds": 66,
      "assists": 37,
-     "steals": 15,
+     "steals": 18,
      "blocks": 18,
-     "turnovers": 17,
-     "fgMade": 71,
-     "fgAttempted": 167,
-     "threeMade": 29,
-     "threeAttempted": 87,
+     "turnovers": 18,
+     "fgMade": 73,
+     "fgAttempted": 172,
+     "threeMade": 30,
+     "threeAttempted": 90,
      "ftMade": 35,
      "ftAttempted": 40
     }
@@ -295,6 +295,79 @@
      "threeAttempted": 97,
      "ftMade": 40,
      "ftAttempted": 57
+    }
+   }
+  },
+  {
+   "id": "thompkl01",
+   "name": "Klay Thompson",
+   "number": "11",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 220,
+    "birthDate": "1990-02-08",
+    "experience": 13,
+    "college": "Washington State",
+    "birthPlace": "Los Angeles, CA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
+   "current": {
+    "regular": {
+     "games": 23,
+     "started": 23,
+     "minutes": 563.1,
+     "points": 331,
+     "rebounds": 43,
+     "assists": 52,
+     "steals": 9,
+     "blocks": 17,
+     "turnovers": 21,
+     "fgMade": 110,
+     "fgAttempted": 266,
+     "threeMade": 83,
+     "threeAttempted": 209,
+     "ftMade": 28,
+     "ftAttempted": 33
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 69,
+     "started": 8,
+     "minutes": 1497.2,
+     "points": 810,
+     "rebounds": 143,
+     "assists": 96,
+     "steals": 33,
+     "blocks": 22,
+     "turnovers": 63,
+     "fgMade": 286,
+     "fgAttempted": 728,
+     "threeMade": 202,
+     "threeAttempted": 527,
+     "ftMade": 36,
+     "ftAttempted": 47
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 23,
+     "started": 8,
+     "minutes": 502.1,
+     "points": 253,
+     "rebounds": 60,
+     "assists": 31,
+     "steals": 7,
+     "blocks": 8,
+     "turnovers": 19,
+     "fgMade": 89,
+     "fgAttempted": 243,
+     "threeMade": 63,
+     "threeAttempted": 178,
+     "ftMade": 12,
+     "ftAttempted": 15
     }
    }
   },
@@ -372,79 +445,6 @@
    }
   },
   {
-   "id": "thompkl01",
-   "name": "Klay Thompson",
-   "number": "11",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 5\"",
-    "weight": 220,
-    "birthDate": "1990-02-08",
-    "experience": 13,
-    "college": "Washington State",
-    "birthPlace": "Los Angeles, CA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
-   "current": {
-    "regular": {
-     "games": 22,
-     "started": 22,
-     "minutes": 541.6,
-     "points": 316,
-     "rebounds": 42,
-     "assists": 52,
-     "steals": 8,
-     "blocks": 15,
-     "turnovers": 19,
-     "fgMade": 106,
-     "fgAttempted": 255,
-     "threeMade": 80,
-     "threeAttempted": 199,
-     "ftMade": 24,
-     "ftAttempted": 27
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 69,
-     "started": 8,
-     "minutes": 1497.2,
-     "points": 810,
-     "rebounds": 143,
-     "assists": 96,
-     "steals": 33,
-     "blocks": 22,
-     "turnovers": 63,
-     "fgMade": 286,
-     "fgAttempted": 728,
-     "threeMade": 202,
-     "threeAttempted": 527,
-     "ftMade": 36,
-     "ftAttempted": 47
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 23,
-     "started": 8,
-     "minutes": 502.1,
-     "points": 253,
-     "rebounds": 60,
-     "assists": 31,
-     "steals": 7,
-     "blocks": 8,
-     "turnovers": 19,
-     "fgMade": 89,
-     "fgAttempted": 243,
-     "threeMade": 63,
-     "threeAttempted": 178,
-     "ftMade": 12,
-     "ftAttempted": 15
-    }
-   }
-  },
-  {
    "id": "portibo01",
    "name": "Bobby Portis",
    "number": "95",
@@ -461,19 +461,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png",
    "current": {
     "regular": {
-     "games": 23,
+     "games": 24,
      "started": 3,
-     "minutes": 436.5,
-     "points": 175,
-     "rebounds": 129,
+     "minutes": 452,
+     "points": 187,
+     "rebounds": 136,
      "assists": 27,
      "steals": 16,
      "blocks": 8,
-     "turnovers": 21,
-     "fgMade": 66,
-     "fgAttempted": 169,
-     "threeMade": 29,
-     "threeAttempted": 89,
+     "turnovers": 22,
+     "fgMade": 70,
+     "fgAttempted": 177,
+     "threeMade": 33,
+     "threeAttempted": 95,
      "ftMade": 14,
      "ftAttempted": 17
     }
@@ -534,21 +534,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 0,
-     "minutes": 406.7,
-     "points": 169,
-     "rebounds": 41,
+     "minutes": 435.1,
+     "points": 186,
+     "rebounds": 45,
      "assists": 31,
-     "steals": 17,
+     "steals": 18,
      "blocks": 3,
-     "turnovers": 18,
-     "fgMade": 52,
-     "fgAttempted": 131,
-     "threeMade": 36,
-     "threeAttempted": 96,
-     "ftMade": 29,
-     "ftAttempted": 33
+     "turnovers": 20,
+     "fgMade": 57,
+     "fgAttempted": 140,
+     "threeMade": 40,
+     "threeAttempted": 104,
+     "ftMade": 32,
+     "ftAttempted": 39
     }
    },
    "lastFull": {},
@@ -569,19 +569,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png",
    "current": {
     "regular": {
-     "games": 14,
+     "games": 15,
      "started": 0,
-     "minutes": 187.3,
-     "points": 59,
-     "rebounds": 38,
-     "assists": 31,
+     "minutes": 203.9,
+     "points": 65,
+     "rebounds": 42,
+     "assists": 32,
      "steals": 5,
-     "blocks": 7,
-     "turnovers": 10,
-     "fgMade": 19,
-     "fgAttempted": 50,
-     "threeMade": 9,
-     "threeAttempted": 30,
+     "blocks": 8,
+     "turnovers": 11,
+     "fgMade": 21,
+     "fgAttempted": 54,
+     "threeMade": 11,
+     "threeAttempted": 34,
      "ftMade": 12,
      "ftAttempted": 17
     }
@@ -622,6 +622,79 @@
      "threeAttempted": 60,
      "ftMade": 28,
      "ftAttempted": 39
+    }
+   }
+  },
+  {
+   "id": "gardnmy01",
+   "name": "Myron Gardner",
+   "number": "15",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 225,
+    "birthDate": "2001-05-21",
+    "experience": 1,
+    "college": "Little Rock",
+    "birthPlace": "Detroit, MI"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431772.png",
+   "current": {
+    "regular": {
+     "games": 18,
+     "started": 4,
+     "minutes": 197.4,
+     "points": 57,
+     "rebounds": 39,
+     "assists": 13,
+     "steals": 1,
+     "blocks": 6,
+     "turnovers": 10,
+     "fgMade": 20,
+     "fgAttempted": 45,
+     "threeMade": 9,
+     "threeAttempted": 31,
+     "ftMade": 8,
+     "ftAttempted": 10
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 45,
+     "started": 7,
+     "minutes": 410.6,
+     "points": 163,
+     "rebounds": 122,
+     "assists": 44,
+     "steals": 20,
+     "blocks": 8,
+     "turnovers": 17,
+     "fgMade": 59,
+     "fgAttempted": 123,
+     "threeMade": 26,
+     "threeAttempted": 64,
+     "ftMade": 19,
+     "ftAttempted": 26
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 4,
+     "started": 0,
+     "minutes": 9.4,
+     "points": 6,
+     "rebounds": 2,
+     "assists": 1,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 2,
+     "fgAttempted": 2,
+     "threeMade": 2,
+     "threeAttempted": 2,
+     "ftMade": 0,
+     "ftAttempted": 0
     }
    }
   },
@@ -716,79 +789,6 @@
    }
   },
   {
-   "id": "gardnmy01",
-   "name": "Myron Gardner",
-   "number": "15",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 5\"",
-    "weight": 225,
-    "birthDate": "2001-05-21",
-    "experience": 1,
-    "college": "Little Rock",
-    "birthPlace": "Detroit, MI"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431772.png",
-   "current": {
-    "regular": {
-     "games": 17,
-     "started": 3,
-     "minutes": 170.4,
-     "points": 57,
-     "rebounds": 32,
-     "assists": 10,
-     "steals": 1,
-     "blocks": 5,
-     "turnovers": 10,
-     "fgMade": 20,
-     "fgAttempted": 43,
-     "threeMade": 9,
-     "threeAttempted": 29,
-     "ftMade": 8,
-     "ftAttempted": 10
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 45,
-     "started": 7,
-     "minutes": 410.6,
-     "points": 163,
-     "rebounds": 122,
-     "assists": 44,
-     "steals": 20,
-     "blocks": 8,
-     "turnovers": 17,
-     "fgMade": 59,
-     "fgAttempted": 123,
-     "threeMade": 26,
-     "threeAttempted": 64,
-     "ftMade": 19,
-     "ftAttempted": 26
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 4,
-     "started": 0,
-     "minutes": 9.4,
-     "points": 6,
-     "rebounds": 2,
-     "assists": 1,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 2,
-     "fgAttempted": 2,
-     "threeMade": 2,
-     "threeAttempted": 2,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   }
-  },
-  {
    "id": "fontesi01",
    "name": "Simone Fontecchio",
    "number": "0",
@@ -877,19 +877,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066993.png",
    "current": {
     "regular": {
-     "games": 9,
+     "games": 10,
      "started": 0,
-     "minutes": 81.8,
+     "minutes": 92.1,
      "points": 21,
-     "rebounds": 10,
+     "rebounds": 11,
      "assists": 15,
      "steals": 8,
      "blocks": 1,
      "turnovers": 7,
      "fgMade": 5,
-     "fgAttempted": 15,
+     "fgAttempted": 18,
      "threeMade": 3,
-     "threeAttempted": 8,
+     "threeAttempted": 11,
      "ftMade": 8,
      "ftAttempted": 10
     }
