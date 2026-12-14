@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T20:23:41.753Z",
+ "updatedAt": "2026-12-14T21:23:53.044Z",
  "teams": {
   "ATL": [
    {
@@ -309,6 +309,13 @@
   ],
   "LAL": [
    {
+    "name": "Bronny James",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Luka Doncic",
     "status": "Out",
     "gameTimeDecision": false,
@@ -424,16 +431,16 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-14"
+    "gameTimeDecision": false,
+    "reason": "Foot (plantar fasciitis)",
+    "returnDate": "2026-12-16"
    },
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    }
   ],
   "NYK": [
