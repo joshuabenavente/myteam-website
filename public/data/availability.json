@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:23:39.777Z",
+ "updatedAt": "2026-12-14T18:23:45.405Z",
  "teams": {
   "ATL": [
    {
@@ -47,25 +47,25 @@
   ],
   "BOS": [
    {
-    "name": "Neemias Queta",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "name": "Jayson Tatum",
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    },
    {
-    "name": "Paul George",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "name": "Mitchell Robinson",
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    },
    {
     "name": "Payton Pritchard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Personal",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    }
   ],
   "BKN": [
@@ -84,11 +84,11 @@
     "returnDate": "2027-01-27"
    },
    {
-    "name": "Grant Nelson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
+    "name": "Trey Murphy III",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-16"
    }
   ],
   "CHA": [
@@ -145,14 +145,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (strain)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-22"
    },
    {
     "name": "Tarik Biberovic",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-19"
+    "returnDate": "2026-12-22"
    },
    {
     "name": "Jett Howard",
@@ -344,23 +344,7 @@
     "returnDate": "2027-01-03"
    }
   ],
-  "MIA": [
-   {
-    "name": "Pelle Larsson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-14"
-   }
-  ],
   "MIL": [
-   {
-    "name": "Kasparas Jakucionis",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-16"
-   },
    {
     "name": "Myles Turner",
     "status": "Out",
@@ -575,6 +559,13 @@
     "gameTimeDecision": true,
     "reason": "Knee (sprain)",
     "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Joel Embiid",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (soreness)",
+    "returnDate": "2026-12-14"
    }
   ],
   "PHX": [
@@ -604,14 +595,14 @@
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (soreness)",
     "returnDate": "2026-12-15"
    },
    {
     "name": "Jrue Holiday",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Shoulder (strain)",
     "returnDate": "2026-12-15"
    },
@@ -648,6 +639,13 @@
   ],
   "SAS": [
    {
+    "name": "De'Aaron Fox",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2027-01-06"
+   },
+   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": true,
@@ -662,13 +660,6 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "De'Aaron Fox",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-15"
-   },
-   {
     "name": "Dylan Harper",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -677,6 +668,13 @@
    }
   ],
   "TOR": [
+   {
+    "name": "RJ Barrett",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-16"
+   },
    {
     "name": "Trayce Jackson-Davis",
     "status": "Out",
