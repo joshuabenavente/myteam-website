@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T22:23:38.827Z",
+ "updatedAt": "2026-12-14T23:23:39.695Z",
  "teams": {
   "ATL": [
    {
@@ -134,6 +134,13 @@
     "returnDate": "2026-12-22"
    },
    {
+    "name": "Kyrie Irving",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Sergio de Larrea",
     "status": "Out",
     "gameTimeDecision": false,
@@ -152,20 +159,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thumb",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Moussa Cisse",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (sprain)",
     "returnDate": "2026-12-14"
    }
   ],
@@ -189,7 +182,7 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-16"
    },
@@ -572,9 +565,7 @@
    {
     "name": "Dominick Barlow",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (sprain)",
-    "returnDate": "2026-12-14"
+    "gameTimeDecision": false
    },
    {
     "name": "Joel Embiid",
@@ -664,9 +655,9 @@
    {
     "name": "Jayden Quaintance",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-15"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Keldon Johnson",
@@ -674,6 +665,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Luke Kornet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-16"
    },
    {
     "name": "Dylan Harper",
@@ -684,6 +682,13 @@
    }
   ],
   "TOR": [
+   {
+    "name": "Collin Murray-Boyles",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Lower Leg (bruise)",
+    "returnDate": "2026-12-16"
+   },
    {
     "name": "RJ Barrett",
     "status": "Out",
@@ -697,13 +702,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Collin Murray-Boyles",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg (bruise)",
-    "returnDate": "2026-12-14"
    }
   ],
   "UTA": [
