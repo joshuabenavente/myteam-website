@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T00:23:37.969Z",
+ "updatedAt": "2026-12-14T01:23:43.977Z",
  "teams": {
   "ATL": [
    {
@@ -322,10 +322,10 @@
   "LAL": [
    {
     "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf (bruise)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    }
   ],
   "MEM": [
@@ -438,16 +438,16 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-13"
+    "returnDate": "2026-12-14"
    }
   ],
   "NYK": [
@@ -576,7 +576,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    },
    {
     "name": "Mark Williams",
@@ -584,6 +584,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Khaman Maluach",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
    }
   ],
   "POR": [
