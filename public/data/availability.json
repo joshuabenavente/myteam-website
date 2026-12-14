@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:23:45.405Z",
+ "updatedAt": "2026-12-14T19:24:06.649Z",
  "teams": {
   "ATL": [
    {
@@ -127,9 +127,7 @@
    {
     "name": "Norchad Omier",
     "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Foot (surgery)",
-    "returnDate": "2027-01-13"
+    "gameTimeDecision": false
    }
   ],
   "DAL": [
@@ -198,7 +196,21 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Javonte Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Paul Reed",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-16"
    },
    {
     "name": "Taurean Prince",
@@ -206,20 +218,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Javonte Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Paul Reed",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
    }
   ],
   "GSW": [
@@ -256,6 +254,22 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (inflammation)",
+    "returnDate": "2026-12-14"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "Fred VanVleet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Alperen Sengun",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-14"
    }
   ],
@@ -346,25 +360,25 @@
   ],
   "MIL": [
    {
+    "name": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (inflammation)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Gary Trent Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-14"
    }
   ],
   "MIN": [
@@ -385,9 +399,9 @@
    {
     "name": "Jaylen Clark",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    },
    {
     "name": "LaMelo Ball",
@@ -397,17 +411,17 @@
     "returnDate": "2026-12-14"
    },
    {
+    "name": "Terrence Shannon Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Joan Beringer",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (bruise)",
     "returnDate": "2026-12-14"
    }
   ],
