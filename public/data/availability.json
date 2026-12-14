@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T02:23:42.767Z",
+ "updatedAt": "2026-12-14T03:24:46.033Z",
  "teams": {
   "ATL": [
    {
@@ -275,11 +275,6 @@
     "returnDate": "2027-01-02"
    },
    {
-    "name": "Johnny Furphy",
-    "status": "Out",
-    "gameTimeDecision": false
-   },
-   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -461,6 +456,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Groin",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Jalen Brunson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (soreness)",
     "returnDate": "2026-12-14"
    }
   ],
