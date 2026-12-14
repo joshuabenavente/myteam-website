@@ -1,12 +1,85 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-14T10:21:24.781Z",
+ "updatedAt": "2026-12-14T16:21:13.949Z",
  "teamGamesPlayed": {
   "regular": 26,
   "playoffs": 0
  },
  "players": [
+  {
+   "id": "fearsje01",
+   "name": "Jeremiah Fears",
+   "number": "0",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 3\"",
+    "weight": 190,
+    "birthDate": "2006-10-14",
+    "experience": 1,
+    "college": "Oklahoma",
+    "birthPlace": "Joliet, IL"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png",
+   "current": {
+    "regular": {
+     "games": 26,
+     "started": 26,
+     "minutes": 794.5,
+     "points": 400,
+     "rebounds": 120,
+     "assists": 141,
+     "steals": 33,
+     "blocks": 14,
+     "turnovers": 71,
+     "fgMade": 147,
+     "fgAttempted": 365,
+     "threeMade": 28,
+     "threeAttempted": 107,
+     "ftMade": 78,
+     "ftAttempted": 95
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 82,
+     "started": 49,
+     "minutes": 2113,
+     "points": 1169,
+     "rebounds": 300,
+     "assists": 279,
+     "steals": 97,
+     "blocks": 30,
+     "turnovers": 178,
+     "fgMade": 437,
+     "fgAttempted": 1006,
+     "threeMade": 101,
+     "threeAttempted": 306,
+     "ftMade": 194,
+     "ftAttempted": 246
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 26,
+     "started": 24,
+     "minutes": 717.7,
+     "points": 403,
+     "rebounds": 91,
+     "assists": 81,
+     "steals": 37,
+     "blocks": 4,
+     "turnovers": 59,
+     "fgMade": 152,
+     "fgAttempted": 342,
+     "threeMade": 31,
+     "threeAttempted": 85,
+     "ftMade": 68,
+     "ftAttempted": 85
+    }
+   }
+  },
   {
    "id": "beysa01",
    "name": "Saddiq Bey",
@@ -77,79 +150,6 @@
      "threeAttempted": 130,
      "ftMade": 57,
      "ftAttempted": 75
-    }
-   }
-  },
-  {
-   "id": "fearsje01",
-   "name": "Jeremiah Fears",
-   "number": "0",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 3\"",
-    "weight": 190,
-    "birthDate": "2006-10-14",
-    "experience": 1,
-    "college": "Oklahoma",
-    "birthPlace": "Joliet, IL"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png",
-   "current": {
-    "regular": {
-     "games": 25,
-     "started": 25,
-     "minutes": 771.6,
-     "points": 388,
-     "rebounds": 115,
-     "assists": 137,
-     "steals": 33,
-     "blocks": 13,
-     "turnovers": 69,
-     "fgMade": 144,
-     "fgAttempted": 356,
-     "threeMade": 26,
-     "threeAttempted": 103,
-     "ftMade": 74,
-     "ftAttempted": 91
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 82,
-     "started": 49,
-     "minutes": 2113,
-     "points": 1169,
-     "rebounds": 300,
-     "assists": 279,
-     "steals": 97,
-     "blocks": 30,
-     "turnovers": 178,
-     "fgMade": 437,
-     "fgAttempted": 1006,
-     "threeMade": 101,
-     "threeAttempted": 306,
-     "ftMade": 194,
-     "ftAttempted": 246
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 26,
-     "started": 24,
-     "minutes": 717.7,
-     "points": 403,
-     "rebounds": 91,
-     "assists": 81,
-     "steals": 37,
-     "blocks": 4,
-     "turnovers": 59,
-     "fgMade": 152,
-     "fgAttempted": 342,
-     "threeMade": 31,
-     "threeAttempted": 85,
-     "ftMade": 68,
-     "ftAttempted": 85
     }
    }
   },
@@ -458,6 +458,77 @@
      "threeAttempted": 18,
      "ftMade": 83,
      "ftAttempted": 104
+    }
+   }
+  },
+  {
+   "id": "murphtr02",
+   "name": "Trey Murphy III",
+   "number": "25",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 8\"",
+    "weight": 206,
+    "birthDate": "2000-06-18",
+    "experience": 5,
+    "college": "Rice University, Virginia"
+   },
+   "current": {
+    "regular": {
+     "games": 17,
+     "started": 16,
+     "minutes": 560.4,
+     "points": 288,
+     "rebounds": 80,
+     "assists": 48,
+     "steals": 26,
+     "blocks": 4,
+     "turnovers": 27,
+     "fgMade": 93,
+     "fgAttempted": 206,
+     "threeMade": 42,
+     "threeAttempted": 115,
+     "ftMade": 60,
+     "ftAttempted": 68
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 66,
+     "started": 66,
+     "minutes": 2340.8,
+     "points": 1420,
+     "rebounds": 377,
+     "assists": 250,
+     "steals": 99,
+     "blocks": 24,
+     "turnovers": 120,
+     "fgMade": 494,
+     "fgAttempted": 1050,
+     "threeMade": 214,
+     "threeAttempted": 565,
+     "ftMade": 218,
+     "ftAttempted": 246
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 24,
+     "started": 24,
+     "minutes": 853.3,
+     "points": 508,
+     "rebounds": 153,
+     "assists": 86,
+     "steals": 42,
+     "blocks": 5,
+     "turnovers": 50,
+     "fgMade": 178,
+     "fgAttempted": 366,
+     "threeMade": 65,
+     "threeAttempted": 180,
+     "ftMade": 87,
+     "ftAttempted": 96
     }
    }
   },
@@ -1185,59 +1256,6 @@
    },
    "lastFull": {},
    "lastToDate": {}
-  },
-  {
-   "id": "murphtr02",
-   "name": "Trey Murphy III",
-   "number": "25",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 8\"",
-    "weight": 206,
-    "birthDate": "2000-06-18",
-    "experience": 5,
-    "college": "Rice University, Virginia"
-   },
-   "current": {},
-   "lastFull": {
-    "regular": {
-     "games": 66,
-     "started": 66,
-     "minutes": 2340.8,
-     "points": 1420,
-     "rebounds": 377,
-     "assists": 250,
-     "steals": 99,
-     "blocks": 24,
-     "turnovers": 120,
-     "fgMade": 494,
-     "fgAttempted": 1050,
-     "threeMade": 214,
-     "threeAttempted": 565,
-     "ftMade": 218,
-     "ftAttempted": 246
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 24,
-     "started": 24,
-     "minutes": 853.3,
-     "points": 508,
-     "rebounds": 153,
-     "assists": 86,
-     "steals": 42,
-     "blocks": 5,
-     "turnovers": 50,
-     "fgMade": 178,
-     "fgAttempted": 366,
-     "threeMade": 65,
-     "threeAttempted": 180,
-     "ftMade": 87,
-     "ftAttempted": 96
-    }
-   }
   }
  ]
 }
