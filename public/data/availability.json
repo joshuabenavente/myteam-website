@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:23:38.286Z",
+ "updatedAt": "2026-12-14T17:23:39.777Z",
  "teams": {
   "ATL": [
    {
@@ -70,13 +70,6 @@
   ],
   "BKN": [
    {
-    "name": "Grant Nelson",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-16"
-   },
-   {
     "name": "Moritz Wagner",
     "status": "Out",
     "gameTimeDecision": false,
@@ -89,6 +82,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
+   },
+   {
+    "name": "Grant Nelson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
    }
   ],
   "CHA": [
@@ -113,21 +113,14 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Norman Powell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-14"
+    "returnDate": "2026-12-16"
    }
   ],
   "CLE": [
    {
     "name": "Nae'Qwan Tomlin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-15"
    },
@@ -464,6 +457,13 @@
     "gameTimeDecision": false,
     "reason": "Groin",
     "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Andre Drummond",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-14"
    },
    {
     "name": "Jalen Brunson",
