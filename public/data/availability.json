@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:23:53.230Z",
+ "updatedAt": "2026-12-15T16:23:36.721Z",
  "teams": {
   "ATL": [
    {
@@ -182,21 +182,21 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-16"
    },
    {
     "name": "Javonte Green",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Groin (strain)",
     "returnDate": "2026-12-16"
    },
    {
     "name": "Paul Reed",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-16"
    },
@@ -243,7 +243,7 @@
     "name": "Fred VanVleet",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Knee",
+    "reason": "Rest",
     "returnDate": "2026-12-16"
    }
   ],
@@ -337,6 +337,13 @@
     "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Lawson Lovering",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Toe (sprain)",
+    "returnDate": "2026-12-15"
    }
   ],
   "MIL": [
@@ -419,7 +426,7 @@
    {
     "name": "Jordan Clarkson",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (plantar fasciitis)",
     "returnDate": "2026-12-16"
    },
@@ -493,21 +500,21 @@
    {
     "name": "Jonathan Isaac",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-16"
    },
    {
     "name": "Noah Penda",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-16"
    },
    {
     "name": "Paolo Banchero",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-16"
    }
@@ -523,7 +530,7 @@
    {
     "name": "Dean Wade",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-17"
    },
@@ -688,7 +695,7 @@
     "name": "RJ Barrett",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Hamstring",
+    "reason": "Rest",
     "returnDate": "2026-12-16"
    }
   ],
@@ -696,7 +703,7 @@
    {
     "name": "Josh Green",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-16"
    },
@@ -726,7 +733,7 @@
    {
     "name": "Tristan Vukcevic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-16"
    }
