@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:23:36.721Z",
+ "updatedAt": "2026-12-15T18:23:52.829Z",
  "teams": {
   "ATL": [
    {
@@ -116,6 +116,13 @@
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2027-01-06"
+   },
+   {
+    "name": "Evan Mobley",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-15"
    }
   ],
   "DAL": [
@@ -701,17 +708,17 @@
   ],
   "UTA": [
    {
+    "name": "Darryn Peterson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Josh Green",
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Darryn Peterson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh",
     "returnDate": "2026-12-16"
    }
   ],
