@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T22:23:36.418Z",
+ "updatedAt": "2026-12-15T23:23:39.672Z",
  "teams": {
   "ATL": [
    {
@@ -182,9 +182,9 @@
    {
     "name": "Javonte Green",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Paul Reed",
@@ -238,13 +238,6 @@
     "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Fred VanVleet",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-16"
    }
   ],
   "IND": [
@@ -258,9 +251,9 @@
    {
     "name": "Johnny Furphy",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-17"
    },
    {
     "name": "Quenton Jackson",
@@ -303,10 +296,10 @@
   "LAL": [
    {
     "name": "Bronny James",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Illness",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Luka Doncic",
@@ -360,6 +353,15 @@
     "returnDate": "2026-12-15"
    }
   ],
+  "MIA": [
+   {
+    "name": "Nikola Jovic",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Elbow (soreness)",
+    "returnDate": "2026-12-16"
+   }
+  ],
   "MIL": [
    {
     "name": "Jaime Jaquez Jr.",
@@ -376,17 +378,17 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Kasparas Jakucionis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-16"
-   },
-   {
     "name": "Kyle Kuzma",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Groin (soreness)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Nate Ament",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (spasms)",
     "returnDate": "2026-12-16"
    }
   ],
@@ -431,9 +433,9 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Karlo Matkovic",
@@ -453,17 +455,17 @@
    },
    {
     "name": "Miles McBride",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Groin",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Mohamed Diawara",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf",
-    "returnDate": "2026-12-16"
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Calf (strain)",
+    "returnDate": "2026-12-18"
    }
   ],
   "OKC": [
@@ -523,14 +525,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Noah Penda",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2027-01-06"
    },
    {
     "name": "Paolo Banchero",
@@ -565,6 +567,20 @@
   ],
   "PHX": [
    {
+    "name": "Collin Gillespie",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Koa Peat",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Luke Kennard",
     "status": "Out",
     "gameTimeDecision": true,
@@ -577,20 +593,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Collin Gillespie",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Koa Peat",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-16"
    }
   ],
   "POR": [
