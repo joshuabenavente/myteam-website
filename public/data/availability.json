@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T23:23:39.695Z",
+ "updatedAt": "2026-12-15T00:23:40.590Z",
  "teams": {
   "ATL": [
    {
@@ -28,7 +28,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Luguentz Dort",
@@ -229,20 +229,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Gary Payton II",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-14"
    }
   ],
   "HOU": [
@@ -450,20 +436,6 @@
     "gameTimeDecision": false,
     "reason": "Groin",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Andre Drummond",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Jalen Brunson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (soreness)",
-    "returnDate": "2026-12-14"
    }
   ],
   "OKC": [
@@ -561,18 +533,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-17"
-   },
-   {
-    "name": "Dominick Barlow",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
-   },
-   {
-    "name": "Joel Embiid",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (soreness)",
-    "returnDate": "2026-12-14"
    }
   ],
   "PHX": [
@@ -595,6 +555,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-14"
+   },
+   {
+    "name": "Koa Peat",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
     "returnDate": "2026-12-14"
    }
   ],
@@ -741,13 +708,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Kyshawn George",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (bruise)",
-    "returnDate": "2026-12-14"
    }
   ]
  }
