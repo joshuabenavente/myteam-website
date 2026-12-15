@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T04:23:36.552Z",
+ "updatedAt": "2026-12-15T05:23:40.429Z",
  "teams": {
   "ATL": [
    {
@@ -380,15 +380,8 @@
    {
     "name": "Jaylen Clark",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Wrist (bruise)",
     "returnDate": "2026-12-16"
    },
    {
@@ -396,6 +389,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (sprain)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (bruise)",
     "returnDate": "2026-12-16"
    }
   ],
@@ -537,16 +537,9 @@
   ],
   "PHX": [
    {
-    "name": "Koa Peat",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-16"
-   },
-   {
     "name": "Luke Kennard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-16"
    },
@@ -556,6 +549,20 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Collin Gillespie",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Koa Peat",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-16"
    }
   ],
   "POR": [
