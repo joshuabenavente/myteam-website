@@ -533,7 +533,11 @@
    "startUtc": "2026-12-15T00:30:00Z",
    "home": true,
    "opponent": "WAS",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSB/PCK-BOS",

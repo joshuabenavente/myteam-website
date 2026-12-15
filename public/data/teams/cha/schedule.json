@@ -458,7 +458,11 @@
    "startUtc": "2026-12-15T00:00:00Z",
    "home": true,
    "opponent": "TOR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV 64/DAZN-CHA",

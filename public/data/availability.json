@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T00:23:40.590Z",
+ "updatedAt": "2026-12-15T01:23:52.156Z",
  "teams": {
   "ATL": [
    {
@@ -29,13 +29,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Luguentz Dort",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (sprain)",
-    "returnDate": "2026-12-14"
    },
    {
     "name": "Mouhamed Gueye",
@@ -233,18 +226,18 @@
   ],
   "HOU": [
    {
+    "name": "Alperen Sengun",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Fred VanVleet",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Alperen Sengun",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-14"
    }
   ],
   "IND": [
@@ -385,25 +378,11 @@
     "returnDate": "2026-12-16"
    },
    {
-    "name": "LaMelo Ball",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
-   },
-   {
     "name": "Terrence Shannon Jr.",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Joan Beringer",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-14"
    }
   ],
   "NOP": [
@@ -537,6 +516,13 @@
   ],
   "PHX": [
    {
+    "name": "Koa Peat",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Luke Kennard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -549,20 +535,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Khaman Maluach",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-14"
-   },
-   {
-    "name": "Koa Peat",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-14"
    }
   ],
   "POR": [
@@ -576,9 +548,9 @@
    {
     "name": "Jrue Holiday",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Shoulder (strain)",
-    "returnDate": "2026-12-15"
+    "returnDate": "2026-12-17"
    },
    {
     "name": "Shaedon Sharpe",
@@ -593,6 +565,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Toumani Camara",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-15"
    }
   ],
   "SAC": [
@@ -669,16 +648,16 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Allen Graves",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Head",
+    "returnDate": "2026-12-14"
    }
   ],
   "UTA": [
-   {
-    "name": "Jaren Jackson Jr.",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-14"
-   },
    {
     "name": "Josh Green",
     "status": "Out",
