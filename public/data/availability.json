@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:23:44.001Z",
+ "updatedAt": "2026-12-16T18:23:52.402Z",
  "teams": {
   "ATL": [
    {
@@ -41,17 +41,10 @@
   "BOS": [
    {
     "name": "Derrick White",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Payton Pritchard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    }
   ],
   "BKN": [
@@ -93,13 +86,6 @@
     "gameTimeDecision": false,
     "reason": "Hand",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Leonard Miller",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-16"
    }
   ],
   "CLE": [
@@ -120,11 +106,25 @@
     "returnDate": "2026-12-22"
    },
    {
+    "name": "Jett Howard",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-17"
+   },
+   {
+    "name": "P.J. Washington",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Finger (sprain)",
+    "returnDate": "2026-12-17"
+   },
+   {
     "name": "Sergio de Larrea",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (strain)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-17"
    },
    {
     "name": "Tarik Biberovic",
@@ -132,27 +132,6 @@
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Jett Howard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thumb",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "P.J. Washington",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hand",
-    "returnDate": "2026-12-16"
    }
   ],
   "DEN": [
@@ -199,6 +178,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Isaiah Joe",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-16"
    }
   ],
   "GSW": [
@@ -421,10 +407,10 @@
    },
    {
     "name": "Joan Beringer",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-25"
    },
    {
     "name": "Terrence Shannon Jr.",
@@ -448,6 +434,13 @@
     "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
     "returnDate": "2026-12-18"
+   },
+   {
+    "name": "AJ Johnson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-27"
    }
   ],
   "NYK": [
@@ -556,17 +549,17 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Dean Wade",
+    "name": "Jaylen Brown",
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-17"
    },
    {
-    "name": "Jaylen Brown",
+    "name": "Labaron Philon Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
+    "gameTimeDecision": false,
+    "reason": "Illness",
     "returnDate": "2026-12-17"
    }
   ],
@@ -710,6 +703,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg (bruise)",
+    "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
     "returnDate": "2026-12-16"
    }
   ],

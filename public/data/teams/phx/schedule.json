@@ -699,7 +699,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "AZFS / CBS 5",
+     "name": "3TV / AZFS",
      "scope": "local",
      "kind": "tv"
     },
@@ -721,6 +721,11 @@
     {
      "name": "NBA TV",
      "scope": "national",
+     "kind": "tv"
+    },
+    {
+     "name": "AZFS / CBS 5",
+     "scope": "local",
      "kind": "tv"
     },
     {
