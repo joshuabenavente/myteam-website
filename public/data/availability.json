@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T22:23:36.986Z",
+ "updatedAt": "2026-12-16T23:23:41.340Z",
  "teams": {
   "ATL": [
    {
@@ -110,7 +110,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Finger (sprain)",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Sergio de Larrea",
@@ -152,11 +152,11 @@
     "returnDate": "2026-12-27"
    },
    {
-    "name": "Jalen Duren",
+    "name": "Isaiah Joe",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-16"
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Javonte Green",
@@ -178,13 +178,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Isaiah Joe",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-16"
    }
   ],
   "GSW": [
@@ -563,6 +556,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "Dean Wade",
+    "status": "Out",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-17"
+   },
+   {
     "name": "Jaylen Brown",
     "status": "Out",
     "gameTimeDecision": true,
@@ -595,9 +595,9 @@
    {
     "name": "Luke Kennard",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-16"
+    "gameTimeDecision": false,
+    "reason": "Back (sprain)",
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Mark Williams",
@@ -706,6 +706,20 @@
   ],
   "TOR": [
    {
+    "name": "Collin Murray-Boyles",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Lower Leg (bruise)",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -718,20 +732,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Collin Murray-Boyles",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg (bruise)",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Jamison Battle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-16"
    }
   ],
   "UTA": [
