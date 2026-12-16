@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T23:23:39.672Z",
+ "updatedAt": "2026-12-16T00:23:44.101Z",
  "teams": {
   "ATL": [
    {
@@ -68,6 +68,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
+   },
+   {
+    "name": "Day'Ron Sharpe",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-16"
    }
   ],
   "CHA": [
@@ -325,6 +332,13 @@
     "returnDate": "2027-01-18"
    },
    {
+    "name": "Karim Lopez",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-21"
+   },
+   {
     "name": "Richie Saunders",
     "status": "Out",
     "gameTimeDecision": false,
@@ -337,13 +351,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-03"
-   },
-   {
-    "name": "Karim Lopez",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-16"
    },
    {
     "name": "Lawson Lovering",
@@ -440,9 +447,9 @@
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    }
   ],
   "NYK": [
@@ -664,6 +671,13 @@
     "returnDate": "2027-01-06"
    },
    {
+    "name": "Dylan Harper",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": false,
@@ -683,13 +697,6 @@
     "gameTimeDecision": false,
     "reason": "Personal",
     "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Dylan Harper",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-15"
    }
   ],
   "TOR": [
