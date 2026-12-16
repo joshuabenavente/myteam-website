@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:23:44.234Z",
+ "updatedAt": "2026-12-16T15:24:01.130Z",
  "teams": {
   "ATL": [
    {
@@ -229,6 +229,13 @@
     "gameTimeDecision": true,
     "reason": "Shoulder",
     "returnDate": "2026-12-16"
+   },
+   {
+    "name": "Stephen Curry",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Elbow (inflammation)",
+    "returnDate": "2026-12-16"
    }
   ],
   "HOU": [
@@ -350,7 +357,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
-    "returnDate": "2026-12-15"
+    "returnDate": "2026-12-27"
    }
   ],
   "MIA": [
@@ -368,6 +375,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Kasparas Jakucionis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Not Injury Related",
     "returnDate": "2026-12-18"
    },
    {
@@ -657,13 +671,6 @@
     "returnDate": "2027-01-06"
    },
    {
-    "name": "Dylan Harper",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-16"
-   },
-   {
     "name": "Jayden Quaintance",
     "status": "Out",
     "gameTimeDecision": false,
@@ -678,9 +685,16 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Dylan Harper",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-16"
+   },
+   {
     "name": "Luke Kornet",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Personal",
     "returnDate": "2026-12-16"
    }
