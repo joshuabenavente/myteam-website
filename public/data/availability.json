@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:24:01.130Z",
+ "updatedAt": "2026-12-16T17:23:44.001Z",
  "teams": {
   "ATL": [
    {
@@ -159,7 +159,7 @@
    {
     "name": "Spencer Jones",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-17"
    }
@@ -358,15 +358,6 @@
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-27"
-   }
-  ],
-  "MIA": [
-   {
-    "name": "Nikola Jovic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow (soreness)",
-    "returnDate": "2026-12-16"
    }
   ],
   "MIL": [
@@ -620,7 +611,7 @@
    {
     "name": "Jrue Holiday",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Shoulder (strain)",
     "returnDate": "2026-12-17"
    },
@@ -641,7 +632,7 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-17"
    }
@@ -759,13 +750,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Alex Sarr",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-16"
    }
   ]
  }
