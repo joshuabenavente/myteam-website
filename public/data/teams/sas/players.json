@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-16T04:22:31.679Z",
+ "updatedAt": "2026-12-16T10:22:27.479Z",
  "teamGamesPlayed": {
   "regular": 27,
   "playoffs": 0
@@ -923,19 +923,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134916.png",
    "current": {
     "regular": {
-     "games": 18,
+     "games": 19,
      "started": 0,
-     "minutes": 194.9,
-     "points": 50,
-     "rebounds": 28,
-     "assists": 25,
-     "steals": 15,
+     "minutes": 210.3,
+     "points": 55,
+     "rebounds": 29,
+     "assists": 29,
+     "steals": 18,
      "blocks": 2,
-     "turnovers": 7,
-     "fgMade": 19,
-     "fgAttempted": 46,
-     "threeMade": 5,
-     "threeAttempted": 20,
+     "turnovers": 8,
+     "fgMade": 21,
+     "fgAttempted": 49,
+     "threeMade": 6,
+     "threeAttempted": 21,
      "ftMade": 7,
      "ftAttempted": 8
     }
@@ -1013,21 +1013,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105809.png",
    "current": {
     "regular": {
-     "games": 15,
+     "games": 16,
      "started": 0,
-     "minutes": 104.2,
-     "points": 25,
-     "rebounds": 48,
+     "minutes": 122.4,
+     "points": 33,
+     "rebounds": 52,
      "assists": 4,
-     "steals": 2,
-     "blocks": 4,
+     "steals": 3,
+     "blocks": 5,
      "turnovers": 11,
-     "fgMade": 9,
-     "fgAttempted": 21,
+     "fgMade": 12,
+     "fgAttempted": 25,
      "threeMade": 0,
      "threeAttempted": 1,
-     "ftMade": 7,
-     "ftAttempted": 10
+     "ftMade": 9,
+     "ftAttempted": 12
     }
    },
    "lastFull": {},
@@ -1050,25 +1050,115 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107968.png",
    "current": {
     "regular": {
-     "games": 6,
+     "games": 7,
      "started": 0,
-     "minutes": 52.9,
+     "minutes": 63.4,
      "points": 25,
-     "rebounds": 4,
-     "assists": 6,
+     "rebounds": 5,
+     "assists": 8,
      "steals": 6,
      "blocks": 1,
      "turnovers": 1,
      "fgMade": 9,
-     "fgAttempted": 18,
+     "fgAttempted": 20,
      "threeMade": 7,
-     "threeAttempted": 15,
+     "threeAttempted": 16,
      "ftMade": 0,
      "ftAttempted": 0
     }
    },
    "lastFull": {},
    "lastToDate": {}
+  },
+  {
+   "id": "harrito02",
+   "name": "Tobias Harris",
+   "number": "23",
+   "position": "PF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 8\"",
+    "weight": 230,
+    "birthDate": "1992-07-15",
+    "experience": 15,
+    "college": "Tennessee",
+    "birthPlace": "Dix Hills, NY"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png",
+   "current": {
+    "regular": {
+     "games": 2,
+     "started": 0,
+     "minutes": 37.1,
+     "points": 17,
+     "rebounds": 10,
+     "assists": 3,
+     "steals": 3,
+     "blocks": 1,
+     "turnovers": 3,
+     "fgMade": 6,
+     "fgAttempted": 14,
+     "threeMade": 2,
+     "threeAttempted": 4,
+     "ftMade": 3,
+     "ftAttempted": 4
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 63,
+     "started": 63,
+     "minutes": 1746,
+     "points": 836,
+     "rebounds": 323,
+     "assists": 157,
+     "steals": 58,
+     "blocks": 26,
+     "turnovers": 63,
+     "fgMade": 309,
+     "fgAttempted": 659,
+     "threeMade": 82,
+     "threeAttempted": 223,
+     "ftMade": 136,
+     "ftAttempted": 157
+    },
+    "playoffs": {
+     "games": 14,
+     "started": 14,
+     "minutes": 485.2,
+     "points": 253,
+     "rebounds": 101,
+     "assists": 23,
+     "steals": 21,
+     "blocks": 11,
+     "turnovers": 15,
+     "fgMade": 91,
+     "fgAttempted": 214,
+     "threeMade": 19,
+     "threeAttempted": 65,
+     "ftMade": 52,
+     "ftAttempted": 63
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 17,
+     "started": 17,
+     "minutes": 487,
+     "points": 228,
+     "rebounds": 85,
+     "assists": 41,
+     "steals": 9,
+     "blocks": 4,
+     "turnovers": 17,
+     "fgMade": 81,
+     "fgAttempted": 186,
+     "threeMade": 26,
+     "threeAttempted": 75,
+     "ftMade": 40,
+     "ftAttempted": 48
+    }
+   }
   },
   {
    "id": "jonesda06",
@@ -1140,96 +1230,6 @@
      "threeAttempted": 5,
      "ftMade": 3,
      "ftAttempted": 6
-    }
-   }
-  },
-  {
-   "id": "harrito02",
-   "name": "Tobias Harris",
-   "number": "23",
-   "position": "PF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 8\"",
-    "weight": 230,
-    "birthDate": "1992-07-15",
-    "experience": 15,
-    "college": "Tennessee",
-    "birthPlace": "Dix Hills, NY"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png",
-   "current": {
-    "regular": {
-     "games": 1,
-     "started": 0,
-     "minutes": 15.5,
-     "points": 6,
-     "rebounds": 4,
-     "assists": 1,
-     "steals": 1,
-     "blocks": 1,
-     "turnovers": 2,
-     "fgMade": 2,
-     "fgAttempted": 5,
-     "threeMade": 1,
-     "threeAttempted": 1,
-     "ftMade": 1,
-     "ftAttempted": 2
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 63,
-     "started": 63,
-     "minutes": 1746,
-     "points": 836,
-     "rebounds": 323,
-     "assists": 157,
-     "steals": 58,
-     "blocks": 26,
-     "turnovers": 63,
-     "fgMade": 309,
-     "fgAttempted": 659,
-     "threeMade": 82,
-     "threeAttempted": 223,
-     "ftMade": 136,
-     "ftAttempted": 157
-    },
-    "playoffs": {
-     "games": 14,
-     "started": 14,
-     "minutes": 485.2,
-     "points": 253,
-     "rebounds": 101,
-     "assists": 23,
-     "steals": 21,
-     "blocks": 11,
-     "turnovers": 15,
-     "fgMade": 91,
-     "fgAttempted": 214,
-     "threeMade": 19,
-     "threeAttempted": 65,
-     "ftMade": 52,
-     "ftAttempted": 63
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 17,
-     "started": 17,
-     "minutes": 487,
-     "points": 228,
-     "rebounds": 85,
-     "assists": 41,
-     "steals": 9,
-     "blocks": 4,
-     "turnovers": 17,
-     "fgMade": 81,
-     "fgAttempted": 186,
-     "threeMade": 26,
-     "threeAttempted": 75,
-     "ftMade": 40,
-     "ftAttempted": 48
     }
    }
   },
