@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:23:42.098Z",
+ "updatedAt": "2026-12-16T22:23:36.986Z",
  "teams": {
   "ATL": [
    {
@@ -78,7 +78,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hand",
-    "returnDate": "2026-12-21"
+    "returnDate": "2027-01-02"
    }
   ],
   "CLE": [
@@ -125,6 +125,13 @@
     "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Tobi Lawal",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-17"
    }
   ],
   "DEN": [
@@ -203,17 +210,17 @@
     "returnDate": "2027-01-15"
    },
    {
+    "name": "Stephen Curry",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Elbow (inflammation)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Draymond Green",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Shoulder",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow (inflammation)",
     "returnDate": "2026-12-16"
    }
   ],
@@ -337,6 +344,13 @@
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Quinten Post",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-16"
    }
   ],
   "MIL": [
@@ -557,8 +571,8 @@
    },
    {
     "name": "Labaron Philon Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-17"
    }
@@ -625,9 +639,9 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-19"
    }
   ],
   "SAC": [
