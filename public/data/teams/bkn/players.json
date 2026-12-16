@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-16T05:18:51.984Z",
+ "updatedAt": "2026-12-16T11:18:47.372Z",
  "teamGamesPlayed": {
   "regular": 25,
   "playoffs": 0
@@ -94,77 +94,6 @@
      "threeAttempted": 124,
      "ftMade": 148,
      "ftAttempted": 177
-    }
-   }
-  },
-  {
-   "id": "portemi01",
-   "name": "Michael Porter Jr.",
-   "number": "17",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 10\"",
-    "weight": 218,
-    "birthDate": "1998-06-29",
-    "experience": 7,
-    "college": "Missouri"
-   },
-   "current": {
-    "regular": {
-     "games": 24,
-     "started": 24,
-     "minutes": 812.1,
-     "points": 488,
-     "rebounds": 164,
-     "assists": 43,
-     "steals": 27,
-     "blocks": 8,
-     "turnovers": 51,
-     "fgMade": 165,
-     "fgAttempted": 350,
-     "threeMade": 80,
-     "threeAttempted": 200,
-     "ftMade": 78,
-     "ftAttempted": 103
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 52,
-     "started": 52,
-     "minutes": 1688.9,
-     "points": 1259,
-     "rebounds": 367,
-     "assists": 158,
-     "steals": 55,
-     "blocks": 13,
-     "turnovers": 122,
-     "fgMade": 444,
-     "fgAttempted": 958,
-     "threeMade": 176,
-     "threeAttempted": 485,
-     "ftMade": 195,
-     "ftAttempted": 227
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 21,
-     "started": 21,
-     "minutes": 685,
-     "points": 537,
-     "rebounds": 154,
-     "assists": 68,
-     "steals": 18,
-     "blocks": 5,
-     "turnovers": 48,
-     "fgMade": 192,
-     "fgAttempted": 386,
-     "threeMade": 75,
-     "threeAttempted": 188,
-     "ftMade": 78,
-     "ftAttempted": 96
     }
    }
   },
@@ -315,6 +244,79 @@
    }
   },
   {
+   "id": "murphtr02",
+   "name": "Trey Murphy III",
+   "number": "7",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 8\"",
+    "weight": 206,
+    "birthDate": "2000-06-18",
+    "experience": 5,
+    "college": "Virginia",
+    "birthPlace": "Durham, NC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png",
+   "current": {
+    "regular": {
+     "games": 17,
+     "started": 16,
+     "minutes": 560.4,
+     "points": 288,
+     "rebounds": 80,
+     "assists": 48,
+     "steals": 26,
+     "blocks": 4,
+     "turnovers": 27,
+     "fgMade": 93,
+     "fgAttempted": 206,
+     "threeMade": 42,
+     "threeAttempted": 115,
+     "ftMade": 60,
+     "ftAttempted": 68
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 66,
+     "started": 66,
+     "minutes": 2340.8,
+     "points": 1420,
+     "rebounds": 377,
+     "assists": 250,
+     "steals": 99,
+     "blocks": 24,
+     "turnovers": 120,
+     "fgMade": 494,
+     "fgAttempted": 1050,
+     "threeMade": 214,
+     "threeAttempted": 565,
+     "ftMade": 218,
+     "ftAttempted": 246
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 23,
+     "started": 23,
+     "minutes": 822.2,
+     "points": 484,
+     "rebounds": 147,
+     "assists": 82,
+     "steals": 39,
+     "blocks": 5,
+     "turnovers": 49,
+     "fgMade": 168,
+     "fgAttempted": 352,
+     "threeMade": 64,
+     "threeAttempted": 177,
+     "ftMade": 84,
+     "ftAttempted": 92
+    }
+   }
+  },
+  {
    "id": "brownmi02",
    "name": "Mikel Brown Jr.",
    "number": "0",
@@ -355,7 +357,7 @@
    "id": "wolfda01",
    "name": "Danny Wolf",
    "number": "2",
-   "position": "C",
+   "position": "SG",
    "twoWay": false,
    "bio": {
     "height": "6' 11\"",
@@ -511,6 +513,79 @@
      "threeAttempted": 81,
      "ftMade": 10,
      "ftAttempted": 19
+    }
+   }
+  },
+  {
+   "id": "poolejo01",
+   "name": "Jordan Poole",
+   "number": "12",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 4\"",
+    "weight": 194,
+    "birthDate": "1999-06-19",
+    "experience": 7,
+    "college": "Michigan",
+    "birthPlace": "Milwaukee, WI"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 0,
+     "minutes": 447.3,
+     "points": 253,
+     "rebounds": 35,
+     "assists": 58,
+     "steals": 15,
+     "blocks": 4,
+     "turnovers": 26,
+     "fgMade": 67,
+     "fgAttempted": 159,
+     "threeMade": 39,
+     "threeAttempted": 95,
+     "ftMade": 80,
+     "ftAttempted": 87
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 39,
+     "started": 8,
+     "minutes": 933.4,
+     "points": 524,
+     "rebounds": 77,
+     "assists": 119,
+     "steals": 22,
+     "blocks": 15,
+     "turnovers": 69,
+     "fgMade": 165,
+     "fgAttempted": 444,
+     "threeMade": 96,
+     "threeAttempted": 288,
+     "ftMade": 98,
+     "ftAttempted": 114
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 7,
+     "started": 4,
+     "minutes": 212.4,
+     "points": 121,
+     "rebounds": 12,
+     "assists": 24,
+     "steals": 2,
+     "blocks": 2,
+     "turnovers": 15,
+     "fgMade": 35,
+     "fgAttempted": 99,
+     "threeMade": 20,
+     "threeAttempted": 59,
+     "ftMade": 31,
+     "ftAttempted": 32
     }
    }
   },
@@ -840,77 +915,6 @@
     }
    },
    "lastToDate": {}
-  },
-  {
-   "id": "mannte01",
-   "name": "Terance Mann",
-   "number": "14",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 215,
-    "birthDate": "1996-10-18",
-    "experience": 7,
-    "college": "Florida State"
-   },
-   "current": {
-    "regular": {
-     "games": 12,
-     "started": 0,
-     "minutes": 127.1,
-     "points": 14,
-     "rebounds": 9,
-     "assists": 10,
-     "steals": 6,
-     "blocks": 1,
-     "turnovers": 2,
-     "fgMade": 6,
-     "fgAttempted": 20,
-     "threeMade": 2,
-     "threeAttempted": 12,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 63,
-     "started": 51,
-     "minutes": 1529.4,
-     "points": 455,
-     "rebounds": 200,
-     "assists": 190,
-     "steals": 41,
-     "blocks": 15,
-     "turnovers": 71,
-     "fgMade": 168,
-     "fgAttempted": 368,
-     "threeMade": 56,
-     "threeAttempted": 154,
-     "ftMade": 63,
-     "ftAttempted": 80
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 23,
-     "started": 23,
-     "minutes": 600.5,
-     "points": 202,
-     "rebounds": 81,
-     "assists": 84,
-     "steals": 18,
-     "blocks": 3,
-     "turnovers": 23,
-     "fgMade": 73,
-     "fgAttempted": 161,
-     "threeMade": 24,
-     "threeAttempted": 67,
-     "ftMade": 32,
-     "ftAttempted": 38
-    }
-   }
   },
   {
    "id": "minotjo01",
