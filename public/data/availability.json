@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:23:41.340Z",
+ "updatedAt": "2026-12-17T00:23:48.488Z",
  "teams": {
   "ATL": [
    {
@@ -44,6 +44,20 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Rest",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Paul George",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Payton Pritchard",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
     "returnDate": "2026-12-18"
    }
   ],
@@ -140,7 +154,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    }
   ],
   "DET": [
@@ -182,6 +196,13 @@
   ],
   "GSW": [
    {
+    "name": "De'Anthony Melton",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -208,13 +229,6 @@
     "gameTimeDecision": false,
     "reason": "Elbow (inflammation)",
     "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-16"
    }
   ],
   "HOU": [
@@ -247,13 +261,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf (soreness)",
-    "returnDate": "2026-12-16"
    }
   ],
   "LAC": [
@@ -318,6 +325,13 @@
     "returnDate": "2026-12-21"
    },
    {
+    "name": "Quinten Post",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Richie Saunders",
     "status": "Out",
     "gameTimeDecision": false,
@@ -337,13 +351,6 @@
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Quinten Post",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-16"
    }
   ],
   "MIL": [
@@ -456,7 +463,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Miles McBride",
@@ -505,9 +512,9 @@
    {
     "name": "Isaiah Hartenstein",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-16"
+    "returnDate": "2026-12-18"
    }
   ],
   "ORL": [
@@ -688,20 +695,6 @@
     "gameTimeDecision": false,
     "reason": "Calf",
     "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Dylan Harper",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-16"
-   },
-   {
-    "name": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Body",
-    "returnDate": "2026-12-16"
    }
   ],
   "TOR": [
