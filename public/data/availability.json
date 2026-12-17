@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:23:41.909Z",
+ "updatedAt": "2026-12-17T21:24:12.670Z",
  "teams": {
   "ATL": [
    {
@@ -65,9 +65,9 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-18"
    },
    {
     "name": "Nolan Traore",
@@ -487,16 +487,16 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "AJ Johnson",
@@ -504,6 +504,13 @@
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Bryce McGowens",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-18"
    }
   ],
   "NYK": [
@@ -772,7 +779,7 @@
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Knee (inflammation)",
+    "reason": "Knee (surgery)",
     "returnDate": "2027-02-26"
    },
    {
@@ -799,9 +806,9 @@
    {
     "name": "Scottie Barnes",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    }
   ],
   "UTA": [
