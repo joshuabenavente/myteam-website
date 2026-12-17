@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:23:43.115Z",
+ "updatedAt": "2026-12-17T18:23:38.373Z",
  "teams": {
   "ATL": [
    {
@@ -150,7 +150,7 @@
    {
     "name": "Kyrie Irving",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-17"
    },
@@ -296,6 +296,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-17"
    },
    {
     "name": "Tyrese Haliburton",
@@ -623,6 +630,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Hamstring",
+    "returnDate": "2026-12-17"
+   },
+   {
+    "name": "Jabari Walker",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-17"
    },
    {
