@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:23:38.373Z",
+ "updatedAt": "2026-12-17T19:23:48.189Z",
  "teams": {
   "ATL": [
    {
@@ -65,9 +65,9 @@
    {
     "name": "Moritz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Nolan Traore",
@@ -98,7 +98,7 @@
     "name": "Noa Essengue",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back",
+    "reason": "Neck",
     "returnDate": "2026-12-18"
    }
   ],
@@ -118,6 +118,20 @@
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Jett Howard",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Kyrie Irving",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-19"
    },
    {
     "name": "P.J. Washington",
@@ -141,20 +155,6 @@
     "returnDate": "2026-12-22"
    },
    {
-    "name": "Jett Howard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-17"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-17"
-   },
-   {
     "name": "Tobi Lawal",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -173,23 +173,23 @@
    {
     "name": "Derrick Jones Jr.",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Not Injury Related",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-19"
    },
    {
     "name": "Kris Dunn",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Not Injury Related",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-19"
    },
    {
     "name": "Rui Hachimura",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Not Injury Related",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-19"
    }
   ],
   "DET": [
@@ -286,9 +286,9 @@
    {
     "name": "Johnny Furphy",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-17"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Quenton Jackson",
@@ -298,17 +298,17 @@
     "returnDate": "2027-03-02"
    },
    {
+    "name": "Tyrese Haliburton",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Leg (soreness)",
+    "returnDate": "2026-12-20"
+   },
+   {
     "name": "T.J. McConnell",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hamstring",
-    "returnDate": "2026-12-17"
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Leg (soreness)",
     "returnDate": "2026-12-17"
    }
   ],
