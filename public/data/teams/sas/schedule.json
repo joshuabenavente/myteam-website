@@ -576,7 +576,11 @@
    "startUtc": "2026-12-17T00:30:00Z",
    "home": false,
    "opponent": "TOR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "DAZN-SAS",

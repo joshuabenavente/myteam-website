@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:23:48.488Z",
+ "updatedAt": "2026-12-17T01:23:49.523Z",
  "teams": {
   "ATL": [
    {
@@ -231,15 +231,6 @@
     "returnDate": "2026-12-18"
    }
   ],
-  "HOU": [
-   {
-    "name": "Alperen Sengun",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-16"
-   }
-  ],
   "IND": [
    {
     "name": "Ben Sheppard",
@@ -295,11 +286,11 @@
     "returnDate": "2026-12-18"
    },
    {
-    "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf (bruise)",
-    "returnDate": "2026-12-16"
+    "name": "Cameron Carr",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-18"
    }
   ],
   "MEM": [
@@ -369,6 +360,13 @@
     "returnDate": "2026-12-18"
    },
    {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
@@ -381,13 +379,6 @@
     "gameTimeDecision": false,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-16"
    }
   ],
   "MIN": [
@@ -404,13 +395,6 @@
     "gameTimeDecision": false,
     "reason": "Achilles (surgery)",
     "returnDate": "2027-01-03"
-   },
-   {
-    "name": "Jaylen Clark",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-16"
    },
    {
     "name": "Joan Beringer",
@@ -496,6 +480,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Isaiah Hartenstein",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Jalen Williams",
     "status": "Out",
     "gameTimeDecision": false,
@@ -508,13 +499,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
-   },
-   {
-    "name": "Isaiah Hartenstein",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-18"
    }
   ],
   "ORL": [
@@ -552,6 +536,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Lower Leg",
+    "returnDate": "2026-12-16"
    }
   ],
   "PHI": [
