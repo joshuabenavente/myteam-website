@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-17T05:23:40.795Z",
+ "updatedAt": "2026-12-17T11:23:44.277Z",
  "teamGamesPlayed": {
   "regular": 26,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png",
    "current": {
     "regular": {
-     "games": 25,
-     "started": 17,
-     "minutes": 786.9,
-     "points": 376,
-     "rebounds": 84,
-     "assists": 109,
+     "games": 26,
+     "started": 18,
+     "minutes": 818,
+     "points": 390,
+     "rebounds": 89,
+     "assists": 114,
      "steals": 25,
-     "blocks": 2,
-     "turnovers": 47,
-     "fgMade": 132,
-     "fgAttempted": 299,
-     "threeMade": 59,
-     "threeAttempted": 143,
-     "ftMade": 53,
-     "ftAttempted": 57
+     "blocks": 3,
+     "turnovers": 49,
+     "fgMade": 137,
+     "fgAttempted": 312,
+     "threeMade": 61,
+     "threeAttempted": 152,
+     "ftMade": 55,
+     "ftAttempted": 59
     }
    },
    "lastFull": {
@@ -113,21 +113,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
    "current": {
     "regular": {
-     "games": 24,
-     "started": 24,
-     "minutes": 720.7,
-     "points": 267,
-     "rebounds": 200,
-     "assists": 135,
-     "steals": 35,
+     "games": 25,
+     "started": 25,
+     "minutes": 748.5,
+     "points": 279,
+     "rebounds": 211,
+     "assists": 140,
+     "steals": 37,
      "blocks": 31,
-     "turnovers": 54,
-     "fgMade": 113,
-     "fgAttempted": 207,
+     "turnovers": 56,
+     "fgMade": 118,
+     "fgAttempted": 215,
      "threeMade": 0,
      "threeAttempted": 6,
-     "ftMade": 41,
-     "ftAttempted": 57
+     "ftMade": 43,
+     "ftAttempted": 61
     }
    },
    "lastFull": {
@@ -187,6 +187,79 @@
    }
   },
   {
+   "id": "collijo01",
+   "name": "John Collins",
+   "number": "20",
+   "position": "PF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 9\"",
+    "weight": 226,
+    "birthDate": "1997-09-23",
+    "experience": 9,
+    "college": "Wake Forest",
+    "birthPlace": "West Palm Beach, FL"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
+   "current": {
+    "regular": {
+     "games": 26,
+     "started": 26,
+     "minutes": 670.6,
+     "points": 321,
+     "rebounds": 136,
+     "assists": 22,
+     "steals": 18,
+     "blocks": 22,
+     "turnovers": 38,
+     "fgMade": 118,
+     "fgAttempted": 234,
+     "threeMade": 43,
+     "threeAttempted": 97,
+     "ftMade": 42,
+     "ftAttempted": 59
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 69,
+     "started": 56,
+     "minutes": 1872.3,
+     "points": 935,
+     "rebounds": 367,
+     "assists": 70,
+     "steals": 60,
+     "blocks": 51,
+     "turnovers": 95,
+     "fgMade": 364,
+     "fgAttempted": 659,
+     "threeMade": 89,
+     "threeAttempted": 219,
+     "ftMade": 118,
+     "ftAttempted": 154
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 26,
+     "started": 17,
+     "minutes": 699.7,
+     "points": 312,
+     "rebounds": 118,
+     "assists": 19,
+     "steals": 21,
+     "blocks": 16,
+     "turnovers": 39,
+     "fgMade": 122,
+     "fgAttempted": 246,
+     "threeMade": 22,
+     "threeAttempted": 76,
+     "ftMade": 46,
+     "ftAttempted": 57
+    }
+   }
+  },
+  {
    "id": "huertke01",
    "name": "Kevin Huerter",
    "number": "27",
@@ -203,21 +276,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png",
    "current": {
     "regular": {
-     "games": 24,
+     "games": 25,
      "started": 7,
-     "minutes": 645.6,
-     "points": 234,
-     "rebounds": 75,
-     "assists": 71,
-     "steals": 18,
+     "minutes": 668.1,
+     "points": 244,
+     "rebounds": 78,
+     "assists": 74,
+     "steals": 20,
      "blocks": 19,
-     "turnovers": 39,
-     "fgMade": 90,
-     "fgAttempted": 210,
-     "threeMade": 31,
-     "threeAttempted": 106,
-     "ftMade": 23,
-     "ftAttempted": 31
+     "turnovers": 42,
+     "fgMade": 94,
+     "fgAttempted": 219,
+     "threeMade": 32,
+     "threeAttempted": 111,
+     "ftMade": 24,
+     "ftAttempted": 32
     }
    },
    "lastFull": {
@@ -277,79 +350,6 @@
    }
   },
   {
-   "id": "collijo01",
-   "name": "John Collins",
-   "number": "20",
-   "position": "PF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 9\"",
-    "weight": 226,
-    "birthDate": "1997-09-23",
-    "experience": 9,
-    "college": "Wake Forest",
-    "birthPlace": "West Palm Beach, FL"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png",
-   "current": {
-    "regular": {
-     "games": 25,
-     "started": 25,
-     "minutes": 640.4,
-     "points": 306,
-     "rebounds": 131,
-     "assists": 20,
-     "steals": 18,
-     "blocks": 21,
-     "turnovers": 35,
-     "fgMade": 113,
-     "fgAttempted": 225,
-     "threeMade": 40,
-     "threeAttempted": 92,
-     "ftMade": 40,
-     "ftAttempted": 57
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 69,
-     "started": 56,
-     "minutes": 1872.3,
-     "points": 935,
-     "rebounds": 367,
-     "assists": 70,
-     "steals": 60,
-     "blocks": 51,
-     "turnovers": 95,
-     "fgMade": 364,
-     "fgAttempted": 659,
-     "threeMade": 89,
-     "threeAttempted": 219,
-     "ftMade": 118,
-     "ftAttempted": 154
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 26,
-     "started": 17,
-     "minutes": 699.7,
-     "points": 312,
-     "rebounds": 118,
-     "assists": 19,
-     "steals": 21,
-     "blocks": 16,
-     "turnovers": 39,
-     "fgMade": 122,
-     "fgAttempted": 246,
-     "threeMade": 22,
-     "threeAttempted": 76,
-     "ftMade": 46,
-     "ftAttempted": 57
-    }
-   }
-  },
-  {
    "id": "robindu01",
    "name": "Duncan Robinson",
    "number": "55",
@@ -366,21 +366,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png",
    "current": {
     "regular": {
-     "games": 18,
-     "started": 18,
-     "minutes": 538.4,
-     "points": 280,
-     "rebounds": 34,
-     "assists": 37,
+     "games": 19,
+     "started": 19,
+     "minutes": 568.2,
+     "points": 297,
+     "rebounds": 37,
+     "assists": 41,
      "steals": 22,
      "blocks": 4,
-     "turnovers": 20,
-     "fgMade": 85,
-     "fgAttempted": 204,
-     "threeMade": 58,
-     "threeAttempted": 155,
-     "ftMade": 52,
-     "ftAttempted": 60
+     "turnovers": 21,
+     "fgMade": 89,
+     "fgAttempted": 214,
+     "threeMade": 61,
+     "threeAttempted": 163,
+     "ftMade": 58,
+     "ftAttempted": 68
     }
    },
    "lastFull": {
@@ -813,21 +813,21 @@
    },
    "current": {
     "regular": {
-     "games": 22,
+     "games": 23,
      "started": 0,
-     "minutes": 360,
-     "points": 134,
-     "rebounds": 80,
-     "assists": 37,
-     "steals": 15,
+     "minutes": 381.5,
+     "points": 145,
+     "rebounds": 83,
+     "assists": 39,
+     "steals": 17,
      "blocks": 11,
-     "turnovers": 13,
-     "fgMade": 47,
-     "fgAttempted": 120,
-     "threeMade": 13,
-     "threeAttempted": 47,
-     "ftMade": 27,
-     "ftAttempted": 39
+     "turnovers": 15,
+     "fgMade": 51,
+     "fgAttempted": 130,
+     "threeMade": 14,
+     "threeAttempted": 48,
+     "ftMade": 29,
+     "ftAttempted": 41
     }
    },
    "lastFull": {
@@ -903,17 +903,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397882.png",
    "current": {
     "regular": {
-     "games": 15,
+     "games": 16,
      "started": 0,
-     "minutes": 131.7,
+     "minutes": 147.6,
      "points": 44,
-     "rebounds": 52,
-     "assists": 9,
+     "rebounds": 58,
+     "assists": 10,
      "steals": 2,
      "blocks": 9,
      "turnovers": 8,
      "fgMade": 16,
-     "fgAttempted": 27,
+     "fgAttempted": 31,
      "threeMade": 0,
      "threeAttempted": 0,
      "ftMade": 12,
@@ -977,79 +977,6 @@
    }
   },
   {
-   "id": "harklej01",
-   "name": "Elijah Harkless",
-   "number": "94",
-   "position": "SG",
-   "twoWay": true,
-   "bio": {
-    "height": "6' 3\"",
-    "weight": 195,
-    "birthDate": "2000-02-03",
-    "experience": 2,
-    "college": "UNLV",
-    "birthPlace": "San Bernardino, CA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397449.png",
-   "current": {
-    "regular": {
-     "games": 11,
-     "started": 0,
-     "minutes": 117.7,
-     "points": 38,
-     "rebounds": 15,
-     "assists": 30,
-     "steals": 8,
-     "blocks": 1,
-     "turnovers": 11,
-     "fgMade": 10,
-     "fgAttempted": 35,
-     "threeMade": 6,
-     "threeAttempted": 13,
-     "ftMade": 12,
-     "ftAttempted": 15
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 26,
-     "started": 9,
-     "minutes": 545.1,
-     "points": 178,
-     "rebounds": 53,
-     "assists": 75,
-     "steals": 31,
-     "blocks": 6,
-     "turnovers": 26,
-     "fgMade": 54,
-     "fgAttempted": 161,
-     "threeMade": 21,
-     "threeAttempted": 88,
-     "ftMade": 49,
-     "ftAttempted": 64
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 7,
-     "started": 0,
-     "minutes": 65.8,
-     "points": 17,
-     "rebounds": 6,
-     "assists": 5,
-     "steals": 4,
-     "blocks": 0,
-     "turnovers": 3,
-     "fgMade": 4,
-     "fgAttempted": 11,
-     "threeMade": 2,
-     "threeAttempted": 7,
-     "ftMade": 7,
-     "ftAttempted": 9
-    }
-   }
-  },
-  {
    "id": "laniech01",
    "name": "Chaz Lanier",
    "number": "8",
@@ -1066,19 +993,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4700852.png",
    "current": {
     "regular": {
-     "games": 14,
+     "games": 15,
      "started": 0,
-     "minutes": 115.6,
-     "points": 46,
-     "rebounds": 8,
-     "assists": 3,
-     "steals": 1,
+     "minutes": 138.5,
+     "points": 60,
+     "rebounds": 9,
+     "assists": 6,
+     "steals": 2,
      "blocks": 0,
      "turnovers": 1,
-     "fgMade": 17,
-     "fgAttempted": 34,
-     "threeMade": 12,
-     "threeAttempted": 26,
+     "fgMade": 22,
+     "fgAttempted": 41,
+     "threeMade": 16,
+     "threeAttempted": 32,
      "ftMade": 0,
      "ftAttempted": 0
     }
@@ -1140,6 +1067,79 @@
    }
   },
   {
+   "id": "harklej01",
+   "name": "Elijah Harkless",
+   "number": "94",
+   "position": "SG",
+   "twoWay": true,
+   "bio": {
+    "height": "6' 3\"",
+    "weight": 195,
+    "birthDate": "2000-02-03",
+    "experience": 2,
+    "college": "UNLV",
+    "birthPlace": "San Bernardino, CA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397449.png",
+   "current": {
+    "regular": {
+     "games": 12,
+     "started": 0,
+     "minutes": 119.3,
+     "points": 38,
+     "rebounds": 15,
+     "assists": 30,
+     "steals": 8,
+     "blocks": 1,
+     "turnovers": 11,
+     "fgMade": 10,
+     "fgAttempted": 35,
+     "threeMade": 6,
+     "threeAttempted": 13,
+     "ftMade": 12,
+     "ftAttempted": 15
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 26,
+     "started": 9,
+     "minutes": 545.1,
+     "points": 178,
+     "rebounds": 53,
+     "assists": 75,
+     "steals": 31,
+     "blocks": 6,
+     "turnovers": 26,
+     "fgMade": 54,
+     "fgAttempted": 161,
+     "threeMade": 21,
+     "threeAttempted": 88,
+     "ftMade": 49,
+     "ftAttempted": 64
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 7,
+     "started": 0,
+     "minutes": 65.8,
+     "points": 17,
+     "rebounds": 6,
+     "assists": 5,
+     "steals": 4,
+     "blocks": 0,
+     "turnovers": 3,
+     "fgMade": 4,
+     "fgAttempted": 11,
+     "threeMade": 2,
+     "threeAttempted": 7,
+     "ftMade": 7,
+     "ftAttempted": 9
+    }
+   }
+  },
+  {
    "id": "okorieb01",
    "name": "Ebuka Okorie",
    "number": "23",
@@ -1156,19 +1156,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5258459.png",
    "current": {
     "regular": {
-     "games": 8,
+     "games": 9,
      "started": 0,
-     "minutes": 70,
-     "points": 39,
+     "minutes": 89.4,
+     "points": 43,
      "rebounds": 4,
-     "assists": 6,
-     "steals": 4,
+     "assists": 8,
+     "steals": 5,
      "blocks": 0,
-     "turnovers": 4,
-     "fgMade": 14,
-     "fgAttempted": 33,
+     "turnovers": 6,
+     "fgMade": 16,
+     "fgAttempted": 40,
      "threeMade": 0,
-     "threeAttempted": 9,
+     "threeAttempted": 10,
      "ftMade": 11,
      "ftAttempted": 15
     }
@@ -1193,21 +1193,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png",
    "current": {
     "regular": {
-     "games": 2,
-     "started": 2,
-     "minutes": 38.1,
-     "points": 26,
-     "rebounds": 15,
-     "assists": 4,
+     "games": 3,
+     "started": 3,
+     "minutes": 55.5,
+     "points": 37,
+     "rebounds": 21,
+     "assists": 7,
      "steals": 2,
-     "blocks": 2,
-     "turnovers": 2,
-     "fgMade": 10,
-     "fgAttempted": 17,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 6,
-     "ftAttempted": 7
+     "blocks": 3,
+     "turnovers": 4,
+     "fgMade": 13,
+     "fgAttempted": 25,
+     "threeMade": 2,
+     "threeAttempted": 2,
+     "ftMade": 9,
+     "ftAttempted": 11
     }
    },
    "lastFull": {
