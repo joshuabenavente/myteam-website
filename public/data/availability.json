@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T01:23:49.523Z",
+ "updatedAt": "2026-12-17T02:24:10.152Z",
  "teams": {
   "ATL": [
    {
@@ -252,6 +252,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Leg (soreness)",
+    "returnDate": "2026-12-17"
    }
   ],
   "LAC": [
@@ -390,6 +397,13 @@
     "returnDate": "2026-12-21"
    },
    {
+    "name": "Bones Hyland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Lower Leg",
+    "returnDate": "2026-12-18"
+   },
+   {
     "name": "Donte DiVincenzo",
     "status": "Out",
     "gameTimeDecision": false,
@@ -409,13 +423,6 @@
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Bones Hyland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg",
-    "returnDate": "2026-12-16"
    }
   ],
   "NOP": [
@@ -499,6 +506,13 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
+   },
+   {
+    "name": "Alex Caruso",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-16"
    }
   ],
   "ORL": [
@@ -536,13 +550,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg",
-    "returnDate": "2026-12-16"
    }
   ],
   "PHI": [
