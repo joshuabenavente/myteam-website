@@ -783,6 +783,11 @@
    "status": "scheduled",
    "broadcasts": [
     {
+     "name": "NBA TV",
+     "scope": "national",
+     "kind": "tv"
+    },
+    {
      "name": "Spectrum SportsNet",
      "scope": "local",
      "kind": "tv"

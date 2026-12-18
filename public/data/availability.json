@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T18:23:36.849Z",
+ "updatedAt": "2026-12-18T19:23:55.649Z",
  "teams": {
   "ATL": [
    {
@@ -441,13 +441,6 @@
     "returnDate": "2026-12-20"
    },
    {
-    "name": "Kyle Kuzma",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-18"
-   },
-   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
@@ -456,9 +449,16 @@
    },
    {
     "name": "Nate Ament",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Caris LeVert",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back (spasms)",
+    "reason": "Knee",
     "returnDate": "2026-12-18"
    },
    {
@@ -508,6 +508,13 @@
     "returnDate": "2026-12-26"
    },
    {
+    "name": "Bryce McGowens",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-20"
+   },
+   {
     "name": "Karlo Matkovic",
     "status": "Out",
     "gameTimeDecision": false,
@@ -520,13 +527,6 @@
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Bryce McGowens",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-18"
    }
   ],
   "NYK": [

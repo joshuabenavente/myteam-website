@@ -628,6 +628,11 @@
    "status": "scheduled",
    "broadcasts": [
     {
+     "name": "NBA TV",
+     "scope": "national",
+     "kind": "tv"
+    },
+    {
      "name": "DAZN-MEM",
      "scope": "local",
      "kind": "tv"
