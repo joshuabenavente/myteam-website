@@ -1,14 +1,7 @@
 {
- "updatedAt": "2026-12-18T04:23:57.267Z",
+ "updatedAt": "2026-12-18T05:23:54.858Z",
  "teams": {
   "ATL": [
-   {
-    "name": "Aaron Wiggins",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Achilles (tendinitis)",
-    "returnDate": "2026-12-19"
-   },
    {
     "name": "Asa Newell",
     "status": "Out",
@@ -43,6 +36,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-01-07"
+   },
+   {
+    "name": "Aaron Wiggins",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Achilles (tendinitis)",
+    "returnDate": "2026-12-19"
    }
   ],
   "BOS": [
@@ -127,20 +127,6 @@
     "returnDate": "2026-12-22"
    },
    {
-    "name": "Jett Howard",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
-    "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-19"
-   },
-   {
     "name": "P.J. Washington",
     "status": "Out",
     "gameTimeDecision": false,
@@ -150,7 +136,7 @@
    {
     "name": "Sergio de Larrea",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (strain)",
     "returnDate": "2026-12-19"
    },
@@ -162,41 +148,55 @@
     "returnDate": "2026-12-22"
    },
    {
+    "name": "Jett Howard",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Kyrie Irving",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-19"
+   },
+   {
     "name": "Tobi Lawal",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-19"
    }
   ],
   "DEN": [
    {
-    "name": "Derrick Jones Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Kris Dunn",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
-   },
-   {
     "name": "Spencer Jones",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Derrick Jones Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Kris Dunn",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Rui Hachimura",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-19"
    }
   ],
   "DET": [
@@ -300,7 +300,7 @@
    {
     "name": "Johnny Furphy",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-20"
    },
@@ -313,8 +313,8 @@
    },
    {
     "name": "Tyrese Haliburton",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Leg (soreness)",
     "returnDate": "2026-12-20"
    }
@@ -517,7 +517,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Bryce McGowens",
@@ -634,7 +634,7 @@
    },
    {
     "name": "Jabari Walker",
-    "status": "Out",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-21"
@@ -681,7 +681,7 @@
    {
     "name": "Jrue Holiday",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Shoulder (strain)",
     "returnDate": "2026-12-19"
    },
@@ -702,7 +702,7 @@
    {
     "name": "Yang Hansen",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-19"
    }
