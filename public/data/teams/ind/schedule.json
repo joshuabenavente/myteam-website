@@ -527,7 +527,11 @@
    "startUtc": "2026-12-18T00:00:00Z",
    "home": true,
    "opponent": "POR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WXIN FOX 59/DAZN-IND",
