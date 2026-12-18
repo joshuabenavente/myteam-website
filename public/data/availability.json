@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:24:04.000Z",
+ "updatedAt": "2026-12-18T18:23:36.849Z",
  "teams": {
   "ATL": [
    {
@@ -210,16 +210,16 @@
    {
     "name": "Javonte Green",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Paul Reed",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Taurean Prince",
@@ -237,6 +237,13 @@
    }
   ],
   "GSW": [
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen",
+    "returnDate": "2026-12-20"
+   },
    {
     "name": "Jimmy Butler III",
     "status": "Out",
@@ -263,13 +270,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Abdomen",
     "returnDate": "2026-12-18"
    },
    {
@@ -416,6 +416,22 @@
     "returnDate": "2026-12-18"
    }
   ],
+  "MIA": [
+   {
+    "name": "Andrew Wiggins",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Davion Mitchell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-18"
+   }
+  ],
   "MIL": [
    {
     "name": "Jaime Jaquez Jr.",
@@ -478,23 +494,9 @@
    {
     "name": "Terrence Shannon Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
-    "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Bones Hyland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg",
-    "returnDate": "2026-12-18"
-   },
-   {
-    "name": "Jonathan Kuminga",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-21"
    }
   ],
   "NOP": [
@@ -622,6 +624,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-18"
    }
   ],
   "PHI": [
@@ -827,6 +836,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Alex Sarr",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-18"
    }
   ]
  }
