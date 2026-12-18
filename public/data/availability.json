@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T23:23:42.781Z",
+ "updatedAt": "2026-12-18T00:23:40.390Z",
  "teams": {
   "ATL": [
    {
@@ -437,6 +437,13 @@
     "gameTimeDecision": true,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Tyler Herro",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-12-18"
    }
   ],
   "MIN": [
@@ -619,34 +626,34 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Dean Wade",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-17"
-   },
-   {
     "name": "Jabari Walker",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Illness",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Jaylen Brown",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-17"
    }
   ],
   "PHX": [
    {
+    "name": "Collin Gillespie",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Koa Peat",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-20"
+   },
+   {
     "name": "Luke Kennard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (sprain)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Mark Williams",
@@ -654,20 +661,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Collin Gillespie",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Koa Peat",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-18"
    }
   ],
   "POR": [
@@ -744,13 +737,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Luke Kornet",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-18"
    }
   ],
   "TOR": [
