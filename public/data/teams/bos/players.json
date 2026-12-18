@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-18T10:24:07.024Z",
+ "updatedAt": "2026-12-18T16:24:03.911Z",
  "teamGamesPlayed": {
   "regular": 27,
   "playoffs": 0
@@ -170,6 +170,96 @@
    }
   },
   {
+   "id": "pritcpa01",
+   "name": "Payton Pritchard",
+   "number": "11",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 2\"",
+    "weight": 211,
+    "birthDate": "1998-01-28",
+    "experience": 6,
+    "college": "Oregon",
+    "birthPlace": "West Linn, OR"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png",
+   "current": {
+    "regular": {
+     "games": 24,
+     "started": 1,
+     "minutes": 679.6,
+     "points": 329,
+     "rebounds": 69,
+     "assists": 101,
+     "steals": 15,
+     "blocks": 3,
+     "turnovers": 35,
+     "fgMade": 118,
+     "fgAttempted": 281,
+     "threeMade": 55,
+     "threeAttempted": 156,
+     "ftMade": 38,
+     "ftAttempted": 44
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 79,
+     "started": 50,
+     "minutes": 2556.2,
+     "points": 1345,
+     "rebounds": 312,
+     "assists": 408,
+     "steals": 58,
+     "blocks": 10,
+     "turnovers": 109,
+     "fgMade": 506,
+     "fgAttempted": 1091,
+     "threeMade": 212,
+     "threeAttempted": 562,
+     "ftMade": 121,
+     "ftAttempted": 136
+    },
+    "playoffs": {
+     "games": 7,
+     "started": 0,
+     "minutes": 230.7,
+     "points": 102,
+     "rebounds": 26,
+     "assists": 36,
+     "steals": 3,
+     "blocks": 0,
+     "turnovers": 5,
+     "fgMade": 39,
+     "fgAttempted": 92,
+     "threeMade": 17,
+     "threeAttempted": 55,
+     "ftMade": 7,
+     "ftAttempted": 8
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 27,
+     "started": 27,
+     "minutes": 870.2,
+     "points": 442,
+     "rebounds": 115,
+     "assists": 135,
+     "steals": 20,
+     "blocks": 2,
+     "turnovers": 31,
+     "fgMade": 162,
+     "fgAttempted": 372,
+     "threeMade": 72,
+     "threeAttempted": 218,
+     "ftMade": 46,
+     "ftAttempted": 54
+    }
+   }
+  },
+  {
    "id": "georgpa01",
    "name": "Paul George",
    "number": "13",
@@ -256,6 +346,96 @@
      "threeAttempted": 66,
      "ftMade": 33,
      "ftAttempted": 38
+    }
+   }
+  },
+  {
+   "id": "quetane01",
+   "name": "Neemias Queta",
+   "number": "88",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "7' 0\"",
+    "weight": 260,
+    "birthDate": "1999-07-13",
+    "experience": 5,
+    "college": "Utah State",
+    "birthPlace": "Barreiro, Portugal"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
+   "current": {
+    "regular": {
+     "games": 25,
+     "started": 20,
+     "minutes": 598,
+     "points": 277,
+     "rebounds": 185,
+     "assists": 54,
+     "steals": 10,
+     "blocks": 28,
+     "turnovers": 47,
+     "fgMade": 109,
+     "fgAttempted": 177,
+     "threeMade": 8,
+     "threeAttempted": 13,
+     "ftMade": 51,
+     "ftAttempted": 80
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 76,
+     "started": 75,
+     "minutes": 1927,
+     "points": 776,
+     "rebounds": 636,
+     "assists": 126,
+     "steals": 60,
+     "blocks": 100,
+     "turnovers": 75,
+     "fgMade": 326,
+     "fgAttempted": 499,
+     "threeMade": 1,
+     "threeAttempted": 8,
+     "ftMade": 123,
+     "ftAttempted": 175
+    },
+    "playoffs": {
+     "games": 7,
+     "started": 6,
+     "minutes": 152.2,
+     "points": 65,
+     "rebounds": 60,
+     "assists": 4,
+     "steals": 1,
+     "blocks": 6,
+     "turnovers": 6,
+     "fgMade": 25,
+     "fgAttempted": 34,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 15,
+     "ftAttempted": 19
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 25,
+     "started": 25,
+     "minutes": 618,
+     "points": 248,
+     "rebounds": 200,
+     "assists": 41,
+     "steals": 18,
+     "blocks": 33,
+     "turnovers": 20,
+     "fgMade": 108,
+     "fgAttempted": 166,
+     "threeMade": 0,
+     "threeAttempted": 3,
+     "ftMade": 32,
+     "ftAttempted": 52
     }
    }
   },
@@ -1212,150 +1392,6 @@
      "threeAttempted": 0,
      "ftMade": 1,
      "ftAttempted": 2
-    }
-   }
-  },
-  {
-   "id": "pritcpa01",
-   "name": "Payton Pritchard",
-   "number": "11",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 2\"",
-    "weight": 211,
-    "birthDate": "1998-01-28",
-    "experience": 6,
-    "college": "Oregon",
-    "birthPlace": "West Linn, OR"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png",
-   "current": {},
-   "lastFull": {
-    "regular": {
-     "games": 79,
-     "started": 50,
-     "minutes": 2556.2,
-     "points": 1345,
-     "rebounds": 312,
-     "assists": 408,
-     "steals": 58,
-     "blocks": 10,
-     "turnovers": 109,
-     "fgMade": 506,
-     "fgAttempted": 1091,
-     "threeMade": 212,
-     "threeAttempted": 562,
-     "ftMade": 121,
-     "ftAttempted": 136
-    },
-    "playoffs": {
-     "games": 7,
-     "started": 0,
-     "minutes": 230.7,
-     "points": 102,
-     "rebounds": 26,
-     "assists": 36,
-     "steals": 3,
-     "blocks": 0,
-     "turnovers": 5,
-     "fgMade": 39,
-     "fgAttempted": 92,
-     "threeMade": 17,
-     "threeAttempted": 55,
-     "ftMade": 7,
-     "ftAttempted": 8
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 27,
-     "started": 27,
-     "minutes": 870.2,
-     "points": 442,
-     "rebounds": 115,
-     "assists": 135,
-     "steals": 20,
-     "blocks": 2,
-     "turnovers": 31,
-     "fgMade": 162,
-     "fgAttempted": 372,
-     "threeMade": 72,
-     "threeAttempted": 218,
-     "ftMade": 46,
-     "ftAttempted": 54
-    }
-   }
-  },
-  {
-   "id": "quetane01",
-   "name": "Neemias Queta",
-   "number": "88",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "7' 0\"",
-    "weight": 260,
-    "birthDate": "1999-07-13",
-    "experience": 5,
-    "college": "Utah State",
-    "birthPlace": "Barreiro, Portugal"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
-   "current": {},
-   "lastFull": {
-    "regular": {
-     "games": 76,
-     "started": 75,
-     "minutes": 1927,
-     "points": 776,
-     "rebounds": 636,
-     "assists": 126,
-     "steals": 60,
-     "blocks": 100,
-     "turnovers": 75,
-     "fgMade": 326,
-     "fgAttempted": 499,
-     "threeMade": 1,
-     "threeAttempted": 8,
-     "ftMade": 123,
-     "ftAttempted": 175
-    },
-    "playoffs": {
-     "games": 7,
-     "started": 6,
-     "minutes": 152.2,
-     "points": 65,
-     "rebounds": 60,
-     "assists": 4,
-     "steals": 1,
-     "blocks": 6,
-     "turnovers": 6,
-     "fgMade": 25,
-     "fgAttempted": 34,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 15,
-     "ftAttempted": 19
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 25,
-     "started": 25,
-     "minutes": 618,
-     "points": 248,
-     "rebounds": 200,
-     "assists": 41,
-     "steals": 18,
-     "blocks": 33,
-     "turnovers": 20,
-     "fgMade": 108,
-     "fgAttempted": 166,
-     "threeMade": 0,
-     "threeAttempted": 3,
-     "ftMade": 32,
-     "ftAttempted": 52
     }
    }
   }

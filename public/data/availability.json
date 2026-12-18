@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:23:54.684Z",
+ "updatedAt": "2026-12-18T16:24:04.000Z",
  "teams": {
   "ATL": [
    {
@@ -63,18 +63,18 @@
   ],
   "BKN": [
    {
-    "name": "Moritz Wagner",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-18"
-   },
-   {
     "name": "Nolan Traore",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
+   },
+   {
+    "name": "Egor Demin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-18"
    }
   ],
   "CHA": [
@@ -538,16 +538,16 @@
    {
     "name": "Miles McBride",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-21"
    },
    {
     "name": "Mohamed Diawara",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-21"
    }
   ],
   "OKC": [
