@@ -1,7 +1,14 @@
 {
- "updatedAt": "2026-12-18T20:23:47.456Z",
+ "updatedAt": "2026-12-18T22:23:40.207Z",
  "teams": {
   "ATL": [
+   {
+    "name": "Aaron Wiggins",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Achilles (tendinitis)",
+    "returnDate": "2026-12-20"
+   },
    {
     "name": "Asa Newell",
     "status": "Out",
@@ -36,13 +43,6 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-01-07"
-   },
-   {
-    "name": "Aaron Wiggins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles (tendinitis)",
-    "returnDate": "2026-12-19"
    }
   ],
   "BOS": [
