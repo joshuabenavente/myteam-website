@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:23:54.164Z",
+ "updatedAt": "2026-12-19T20:23:42.819Z",
  "teams": {
   "ATL": [
    {
@@ -102,10 +102,45 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Jalen Smith",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (soreness)",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Josh Giddey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (soreness)",
+    "returnDate": "2026-12-19"
+   },
+   {
     "name": "Noa Essengue",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Neck",
+    "reason": "Pelvis (bruise)",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Norman Powell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Patrick Williams",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Tre Jones",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-19"
    }
   ],
@@ -157,9 +192,9 @@
    {
     "name": "Tarik Biberovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-19"
+    "returnDate": "2026-12-22"
    }
   ],
   "DEN": [
@@ -332,8 +367,22 @@
    {
     "name": "Bronny James",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Illness",
+    "returnDate": "2026-12-21"
+   },
+   {
+    "name": "Luka Doncic",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Calf (bruise)",
+    "returnDate": "2026-12-21"
+   },
+   {
+    "name": "Adou Thiero",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Face",
     "returnDate": "2026-12-19"
    },
    {
