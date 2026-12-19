@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:23:43.114Z",
+ "updatedAt": "2026-12-19T06:23:42.418Z",
  "teams": {
   "ATL": [
    {
@@ -353,7 +353,7 @@
    {
     "name": "Bronny James",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-19"
    },
@@ -419,15 +419,15 @@
   "MIA": [
    {
     "name": "Andrew Wiggins",
-    "status": "Out",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Personal",
     "returnDate": "2026-12-20"
    },
    {
     "name": "Davion Mitchell",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-20"
    }
