@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:23:42.418Z",
+ "updatedAt": "2026-12-19T19:23:54.164Z",
  "teams": {
   "ATL": [
    {
@@ -169,27 +169,6 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Derrick Jones Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Kris Dunn",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-19"
    }
   ],
   "DET": [
@@ -561,6 +540,13 @@
   ],
   "OKC": [
    {
+    "name": "Ajay Mitchell",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2027-10-01"
+   },
+   {
     "name": "Cason Wallace",
     "status": "Out",
     "gameTimeDecision": false,
@@ -587,13 +573,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
-   },
-   {
-    "name": "Ajay Mitchell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-20"
    },
    {
     "name": "Alex Caruso",
