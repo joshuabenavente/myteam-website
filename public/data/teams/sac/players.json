@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-19T09:22:35.206Z",
+ "updatedAt": "2026-12-19T15:22:34.724Z",
  "teamGamesPlayed": {
   "regular": 26,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
    "current": {
     "regular": {
-     "games": 25,
-     "started": 25,
-     "minutes": 921.9,
-     "points": 623,
-     "rebounds": 92,
-     "assists": 171,
+     "games": 26,
+     "started": 26,
+     "minutes": 959.3,
+     "points": 643,
+     "rebounds": 95,
+     "assists": 182,
      "steals": 21,
      "blocks": 7,
-     "turnovers": 85,
-     "fgMade": 229,
-     "fgAttempted": 568,
-     "threeMade": 74,
-     "threeAttempted": 226,
-     "ftMade": 91,
-     "ftAttempted": 106
+     "turnovers": 87,
+     "fgMade": 237,
+     "fgAttempted": 594,
+     "threeMade": 75,
+     "threeAttempted": 235,
+     "ftMade": 94,
+     "ftAttempted": 110
     }
    },
    "lastFull": {},
@@ -61,21 +61,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
    "current": {
     "regular": {
-     "games": 23,
-     "started": 23,
-     "minutes": 788.9,
-     "points": 343,
-     "rebounds": 106,
-     "assists": 47,
+     "games": 24,
+     "started": 24,
+     "minutes": 824.4,
+     "points": 355,
+     "rebounds": 112,
+     "assists": 50,
      "steals": 15,
-     "blocks": 5,
+     "blocks": 6,
      "turnovers": 37,
-     "fgMade": 117,
-     "fgAttempted": 265,
-     "threeMade": 49,
-     "threeAttempted": 126,
-     "ftMade": 60,
-     "ftAttempted": 80
+     "fgMade": 121,
+     "fgAttempted": 273,
+     "threeMade": 51,
+     "threeAttempted": 132,
+     "ftMade": 62,
+     "ftAttempted": 86
     }
    },
    "lastFull": {
@@ -134,21 +134,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
    "current": {
     "regular": {
-     "games": 24,
-     "started": 24,
-     "minutes": 748,
-     "points": 331,
-     "rebounds": 306,
-     "assists": 113,
-     "steals": 11,
-     "blocks": 5,
-     "turnovers": 73,
-     "fgMade": 126,
-     "fgAttempted": 213,
+     "games": 25,
+     "started": 25,
+     "minutes": 785.4,
+     "points": 353,
+     "rebounds": 325,
+     "assists": 116,
+     "steals": 13,
+     "blocks": 6,
+     "turnovers": 77,
+     "fgMade": 136,
+     "fgAttempted": 230,
      "threeMade": 5,
      "threeAttempted": 15,
-     "ftMade": 74,
-     "ftAttempted": 98
+     "ftMade": 76,
+     "ftAttempted": 101
     }
    },
    "lastFull": {
@@ -207,21 +207,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
    "current": {
     "regular": {
-     "games": 18,
-     "started": 18,
-     "minutes": 588.9,
-     "points": 359,
-     "rebounds": 71,
+     "games": 19,
+     "started": 19,
+     "minutes": 616.2,
+     "points": 383,
+     "rebounds": 73,
      "assists": 47,
      "steals": 19,
      "blocks": 9,
      "turnovers": 43,
-     "fgMade": 123,
-     "fgAttempted": 248,
-     "threeMade": 49,
-     "threeAttempted": 122,
-     "ftMade": 64,
-     "ftAttempted": 77
+     "fgMade": 131,
+     "fgAttempted": 260,
+     "threeMade": 54,
+     "threeAttempted": 131,
+     "ftMade": 67,
+     "ftAttempted": 80
     }
    },
    "lastFull": {
@@ -260,6 +260,79 @@
      "threeAttempted": 161,
      "ftMade": 72,
      "ftAttempted": 83
+    }
+   }
+  },
+  {
+   "id": "achiupr01",
+   "name": "Precious Achiuwa",
+   "number": "9",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 8\"",
+    "weight": 243,
+    "birthDate": "1999-09-19",
+    "experience": 6,
+    "college": "Memphis",
+    "birthPlace": "Queens, NY"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png",
+   "current": {
+    "regular": {
+     "games": 23,
+     "started": 12,
+     "minutes": 536.6,
+     "points": 232,
+     "rebounds": 135,
+     "assists": 26,
+     "steals": 23,
+     "blocks": 18,
+     "turnovers": 25,
+     "fgMade": 91,
+     "fgAttempted": 174,
+     "threeMade": 7,
+     "threeAttempted": 20,
+     "ftMade": 43,
+     "ftAttempted": 68
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 73,
+     "started": 57,
+     "minutes": 1746.1,
+     "points": 736,
+     "rebounds": 492,
+     "assists": 101,
+     "steals": 65,
+     "blocks": 50,
+     "turnovers": 65,
+     "fgMade": 316,
+     "fgAttempted": 598,
+     "threeMade": 27,
+     "threeAttempted": 97,
+     "ftMade": 77,
+     "ftAttempted": 139
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 19,
+     "started": 6,
+     "minutes": 385.6,
+     "points": 151,
+     "rebounds": 104,
+     "assists": 17,
+     "steals": 13,
+     "blocks": 9,
+     "turnovers": 8,
+     "fgMade": 65,
+     "fgAttempted": 114,
+     "threeMade": 4,
+     "threeAttempted": 16,
+     "ftMade": 17,
+     "ftAttempted": 37
     }
    }
   },
@@ -337,79 +410,6 @@
    }
   },
   {
-   "id": "achiupr01",
-   "name": "Precious Achiuwa",
-   "number": "9",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 8\"",
-    "weight": 243,
-    "birthDate": "1999-09-19",
-    "experience": 6,
-    "college": "Memphis",
-    "birthPlace": "Queens, NY"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png",
-   "current": {
-    "regular": {
-     "games": 22,
-     "started": 11,
-     "minutes": 500,
-     "points": 211,
-     "rebounds": 124,
-     "assists": 24,
-     "steals": 21,
-     "blocks": 16,
-     "turnovers": 24,
-     "fgMade": 84,
-     "fgAttempted": 166,
-     "threeMade": 6,
-     "threeAttempted": 19,
-     "ftMade": 37,
-     "ftAttempted": 59
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 73,
-     "started": 57,
-     "minutes": 1746.1,
-     "points": 736,
-     "rebounds": 492,
-     "assists": 101,
-     "steals": 65,
-     "blocks": 50,
-     "turnovers": 65,
-     "fgMade": 316,
-     "fgAttempted": 598,
-     "threeMade": 27,
-     "threeAttempted": 97,
-     "ftMade": 77,
-     "ftAttempted": 139
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 19,
-     "started": 6,
-     "minutes": 385.6,
-     "points": 151,
-     "rebounds": 104,
-     "assists": 17,
-     "steals": 13,
-     "blocks": 9,
-     "turnovers": 8,
-     "fgMade": 65,
-     "fgAttempted": 114,
-     "threeMade": 4,
-     "threeAttempted": 16,
-     "ftMade": 17,
-     "ftAttempted": 37
-    }
-   }
-  },
-  {
    "id": "sharpem01",
    "name": "Emanuel Sharp",
    "number": "34",
@@ -426,19 +426,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106058.png",
    "current": {
     "regular": {
-     "games": 25,
+     "games": 26,
      "started": 3,
-     "minutes": 432.5,
-     "points": 135,
-     "rebounds": 31,
+     "minutes": 445.8,
+     "points": 138,
+     "rebounds": 35,
      "assists": 21,
      "steals": 21,
      "blocks": 6,
      "turnovers": 17,
-     "fgMade": 48,
-     "fgAttempted": 121,
-     "threeMade": 29,
-     "threeAttempted": 85,
+     "fgMade": 49,
+     "fgAttempted": 124,
+     "threeMade": 30,
+     "threeAttempted": 88,
      "ftMade": 10,
      "ftAttempted": 11
     }
@@ -463,19 +463,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 3,
-     "minutes": 349.9,
-     "points": 76,
-     "rebounds": 59,
-     "assists": 30,
-     "steals": 27,
+     "minutes": 370.2,
+     "points": 84,
+     "rebounds": 63,
+     "assists": 31,
+     "steals": 29,
      "blocks": 13,
      "turnovers": 5,
-     "fgMade": 27,
-     "fgAttempted": 73,
+     "fgMade": 31,
+     "fgAttempted": 79,
      "threeMade": 18,
-     "threeAttempted": 50,
+     "threeAttempted": 52,
      "ftMade": 4,
      "ftAttempted": 6
     }
@@ -518,21 +518,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066262.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 1,
-     "minutes": 339.3,
-     "points": 163,
-     "rebounds": 26,
-     "assists": 65,
+     "minutes": 350.3,
+     "points": 170,
+     "rebounds": 28,
+     "assists": 68,
      "steals": 12,
      "blocks": 3,
-     "turnovers": 34,
-     "fgMade": 54,
-     "fgAttempted": 139,
-     "threeMade": 22,
-     "threeAttempted": 71,
-     "ftMade": 33,
-     "ftAttempted": 36
+     "turnovers": 37,
+     "fgMade": 56,
+     "fgAttempted": 142,
+     "threeMade": 23,
+     "threeAttempted": 73,
+     "ftMade": 35,
+     "ftAttempted": 38
     }
    },
    "lastFull": {
@@ -664,19 +664,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png",
    "current": {
     "regular": {
-     "games": 8,
+     "games": 9,
      "started": 0,
-     "minutes": 107.2,
+     "minutes": 117.8,
      "points": 38,
      "rebounds": 6,
-     "assists": 12,
-     "steals": 5,
+     "assists": 14,
+     "steals": 6,
      "blocks": 1,
-     "turnovers": 11,
+     "turnovers": 12,
      "fgMade": 13,
-     "fgAttempted": 42,
+     "fgAttempted": 45,
      "threeMade": 8,
-     "threeAttempted": 26,
+     "threeAttempted": 28,
      "ftMade": 4,
      "ftAttempted": 5
     }
@@ -754,17 +754,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
    "current": {
     "regular": {
-     "games": 5,
+     "games": 6,
      "started": 0,
-     "minutes": 91.3,
-     "points": 47,
-     "rebounds": 22,
-     "assists": 14,
+     "minutes": 101.9,
+     "points": 53,
+     "rebounds": 26,
+     "assists": 16,
      "steals": 1,
      "blocks": 1,
      "turnovers": 9,
-     "fgMade": 20,
-     "fgAttempted": 31,
+     "fgMade": 23,
+     "fgAttempted": 36,
      "threeMade": 2,
      "threeAttempted": 2,
      "ftMade": 5,
