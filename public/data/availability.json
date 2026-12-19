@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:23:56.095Z",
+ "updatedAt": "2026-12-19T01:23:56.471Z",
  "teams": {
   "ATL": [
    {
@@ -164,6 +164,13 @@
     "returnDate": "2026-12-23"
    },
    {
+    "name": "Trevon Brazile",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-21"
+   },
+   {
     "name": "Derrick Jones Jr.",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -213,6 +220,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Jalen Duren",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-20"
    }
   ],
   "GSW": [
@@ -287,7 +301,7 @@
     "name": "Tyrese Haliburton",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Leg (soreness)",
+    "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
    }
   ],
@@ -328,13 +342,6 @@
     "gameTimeDecision": false,
     "reason": "Illness",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf",
-    "returnDate": "2026-12-18"
    }
   ],
   "MEM": [
@@ -360,6 +367,13 @@
     "returnDate": "2026-12-21"
    },
    {
+    "name": "Quinten Post",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-20"
+   },
+   {
     "name": "Richie Saunders",
     "status": "Out",
     "gameTimeDecision": false,
@@ -379,13 +393,6 @@
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Quinten Post",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-18"
    }
   ],
   "MIA": [
@@ -410,7 +417,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Jaime Jaquez Jr.",
@@ -566,6 +573,13 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
+   },
+   {
+    "name": "Ajay Mitchell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-18"
    }
   ],
   "ORL": [

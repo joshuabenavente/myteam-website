@@ -554,7 +554,11 @@
    "startUtc": "2026-12-19T00:30:00Z",
    "home": false,
    "opponent": "DET",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WOIO/RESN/DAZN-CLE",

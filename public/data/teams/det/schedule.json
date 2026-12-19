@@ -541,7 +541,11 @@
    "startUtc": "2026-12-19T00:30:00Z",
    "home": true,
    "opponent": "CLE",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV20 Detroit/DAZN-DET",
