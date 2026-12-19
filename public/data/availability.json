@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:23:50.058Z",
+ "updatedAt": "2026-12-19T22:23:43.440Z",
  "teams": {
   "ATL": [
    {
@@ -7,7 +7,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Achilles (tendinitis)",
-    "returnDate": "2026-12-20"
+    "returnDate": "2027-01-10"
    },
    {
     "name": "Asa Newell",
@@ -47,13 +47,6 @@
   ],
   "BOS": [
    {
-    "name": "Baylor Scheierman",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-20"
-   },
-   {
     "name": "Neemias Queta",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -77,13 +70,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Brandon Miller",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Head",
-    "returnDate": "2026-12-19"
    }
   ],
   "CHI": [
@@ -449,7 +435,7 @@
     "name": "Davion Mitchell",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Hamstring",
+    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-20"
    }
   ],
@@ -737,13 +723,6 @@
     "returnDate": "2027-01-02"
    },
    {
-    "name": "Jrue Holiday",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (strain)",
-    "returnDate": "2026-12-19"
-   },
-   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -756,13 +735,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Yang Hansen",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-19"
    }
   ],
   "SAC": [
@@ -813,6 +785,13 @@
     "returnDate": "2027-02-26"
    },
    {
+    "name": "Scottie Barnes",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-22"
+   },
+   {
     "name": "Trayce Jackson-Davis",
     "status": "Out",
     "gameTimeDecision": false,
@@ -827,6 +806,13 @@
     "returnDate": "2026-12-20"
    },
    {
+    "name": "Jamal Shead",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-20"
+   },
+   {
     "name": "Jamison Battle",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -838,13 +824,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hamstring",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Scottie Barnes",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
     "returnDate": "2026-12-20"
    }
   ],
@@ -891,6 +870,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Tre Johnson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (bruise)",
     "returnDate": "2026-12-20"
    }
   ]
