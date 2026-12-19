@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:23:47.447Z",
+ "updatedAt": "2026-12-19T00:23:56.095Z",
  "teams": {
   "ATL": [
    {
@@ -47,18 +47,11 @@
   ],
   "BOS": [
    {
-    "name": "Payton Pritchard",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-18"
-   },
-   {
     "name": "Baylor Scheierman",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    }
   ],
   "BKN": [
@@ -103,10 +96,10 @@
    },
    {
     "name": "Noa Essengue",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Neck",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-19"
    }
   ],
   "CLE": [
@@ -124,6 +117,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (surgery)",
+    "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Jett Howard",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (sprain)",
     "returnDate": "2026-12-22"
    },
    {
@@ -153,13 +153,6 @@
     "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-19"
-   },
-   {
-    "name": "Jett Howard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Knee (sprain)",
-    "returnDate": "2026-12-22"
    }
   ],
   "DEN": [
@@ -220,13 +213,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Isaiah Joe",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-18"
    }
   ],
   "GSW": [
@@ -264,22 +250,15 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow (inflammation)",
-    "returnDate": "2026-12-18"
    }
   ],
   "HOU": [
    {
     "name": "Steven Adams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    }
   ],
   "IND": [
@@ -309,7 +288,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Leg (soreness)",
-    "returnDate": "2027-01-02"
+    "returnDate": "2027-01-09"
    }
   ],
   "LAC": [
@@ -419,13 +398,20 @@
    },
    {
     "name": "Davion Mitchell",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-20"
    }
   ],
   "MIL": [
+   {
+    "name": "Caris LeVert",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-18"
+   },
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
@@ -448,18 +434,11 @@
     "returnDate": "2026-12-20"
    },
    {
-    "name": "Caris LeVert",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-18"
-   },
-   {
     "name": "Tyler Herro",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot (soreness)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    }
   ],
   "MIN": [
@@ -667,9 +646,9 @@
    {
     "name": "Luke Kennard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (sprain)",
-    "returnDate": "2026-12-18"
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Mark Williams",
