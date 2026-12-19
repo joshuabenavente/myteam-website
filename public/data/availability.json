@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:23:43.440Z",
+ "updatedAt": "2026-12-19T23:23:45.878Z",
  "teams": {
   "ATL": [
    {
@@ -257,15 +257,29 @@
     "gameTimeDecision": true,
     "reason": "Abdomen",
     "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Gui Santos",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Pelvis (bruise)",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Stephen Curry",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Elbow",
+    "returnDate": "2026-12-20"
    }
   ],
   "HOU": [
    {
     "name": "Steven Adams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-12-20"
+    "returnDate": "2026-12-23"
    }
   ],
   "IND": [
@@ -443,9 +457,9 @@
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-20"
+    "returnDate": "2026-12-21"
    },
    {
     "name": "Myles Turner",
@@ -466,13 +480,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Tyler Herro",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
     "returnDate": "2026-12-20"
    }
   ],
@@ -534,6 +541,13 @@
     "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Trendon Watford",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-20"
    }
   ],
   "NYK": [
@@ -575,6 +589,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "Alex Caruso",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-22"
+   },
+   {
     "name": "Cason Wallace",
     "status": "Out",
     "gameTimeDecision": false,
@@ -603,17 +624,10 @@
     "returnDate": "2027-01-31"
    },
    {
-    "name": "Alex Caruso",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-20"
-   },
-   {
     "name": "Jaylin Williams",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back",
+    "reason": "Back (spasms)",
     "returnDate": "2026-12-20"
    }
   ],
@@ -652,13 +666,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-19"
    }
   ],
   "PHI": [
@@ -747,10 +754,10 @@
    },
    {
     "name": "Keegan Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-20"
+    "returnDate": "2026-12-21"
    }
   ],
   "SAS": [

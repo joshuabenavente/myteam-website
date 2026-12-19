@@ -515,7 +515,11 @@
    "startUtc": "2026-12-19T23:00:00Z",
    "home": true,
    "opponent": "POR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV 64/DAZN-CHA",
