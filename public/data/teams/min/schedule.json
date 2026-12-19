@@ -588,7 +588,11 @@
    "startUtc": "2026-12-19T01:00:00Z",
    "home": true,
    "opponent": "LAL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KARE 11/DAZN-MIN",

@@ -530,7 +530,11 @@
    "startUtc": "2026-12-19T01:00:00Z",
    "home": true,
    "opponent": "LAC",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "WPLG Local 10/Local10+ Platinum",

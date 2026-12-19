@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T01:23:56.471Z",
+ "updatedAt": "2026-12-19T02:28:56.709Z",
  "teams": {
   "ATL": [
    {
@@ -52,6 +52,13 @@
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Neemias Queta",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-18"
    }
   ],
   "BKN": [
@@ -84,6 +91,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-21"
+   },
+   {
+    "name": "Brandon Miller",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Concussion",
+    "returnDate": "2026-12-18"
    }
   ],
   "CHI": [
@@ -333,6 +347,20 @@
     "gameTimeDecision": false,
     "reason": "Not Injury Related",
     "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Brandon Ingram",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Face",
+    "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Isaiah Jackson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Head (bruise)",
+    "returnDate": "2026-12-20"
    }
   ],
   "LAL": [
@@ -341,6 +369,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Illness",
+    "returnDate": "2026-12-19"
+   },
+   {
+    "name": "Matisse Thybulle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (bruise)",
     "returnDate": "2026-12-19"
    }
   ],
@@ -580,6 +615,13 @@
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-18"
+   },
+   {
+    "name": "Jaylin Williams",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-18"
    }
   ],
   "ORL": [
@@ -648,6 +690,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-20"
+   },
+   {
+    "name": "Dillon Brooks",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Leg",
     "returnDate": "2026-12-20"
    },
    {
@@ -746,6 +795,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Dylan Harper",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hand",
+    "returnDate": "2026-12-18"
    }
   ],
   "TOR": [
@@ -776,6 +832,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-20"
    },
    {
     "name": "Kevin McCullar Jr.",
