@@ -74,13 +74,13 @@
    "abbr": "TOR",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 11,
+   "wins": 12,
    "losses": 16,
    "divisionRank": 4,
-   "conferenceRank": 9,
-   "divisionGamesBehind": 8.5,
+   "conferenceRank": 8,
+   "divisionGamesBehind": 8,
    "home": {
-    "wins": 6,
+    "wins": 7,
     "losses": 8
    },
    "road": {
@@ -91,19 +91,19 @@
     "wins": 5,
     "losses": 5
    },
-   "streak": "W1"
+   "streak": "W2"
   },
   "BKN": {
    "abbr": "BKN",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 9,
+   "wins": 10,
    "losses": 18,
    "divisionRank": 5,
-   "conferenceRank": 13,
-   "divisionGamesBehind": 10.5,
+   "conferenceRank": 12,
+   "divisionGamesBehind": 10,
    "home": {
-    "wins": 2,
+    "wins": 3,
     "losses": 10
    },
    "road": {
@@ -111,10 +111,10 @@
     "losses": 8
    },
    "lastTen": {
-    "wins": 5,
-    "losses": 5
+    "wins": 6,
+    "losses": 4
    },
-   "streak": "L2"
+   "streak": "W1"
   },
   "DET": {
    "abbr": "DET",
@@ -146,7 +146,7 @@
    "wins": 12,
    "losses": 16,
    "divisionRank": 2,
-   "conferenceRank": 8,
+   "conferenceRank": 9,
    "divisionGamesBehind": 4.5,
    "home": {
     "wins": 6,
@@ -305,23 +305,23 @@
    "conference": "East",
    "division": "Southeast",
    "wins": 10,
-   "losses": 18,
+   "losses": 19,
    "divisionRank": 4,
-   "conferenceRank": 12,
-   "divisionGamesBehind": 8.5,
+   "conferenceRank": 13,
+   "divisionGamesBehind": 9,
    "home": {
     "wins": 5,
     "losses": 8
    },
    "road": {
     "wins": 5,
-    "losses": 10
+    "losses": 11
    },
    "lastTen": {
     "wins": 3,
     "losses": 7
    },
-   "streak": "W1"
+   "streak": "L1"
   },
   "CHA": {
    "abbr": "CHA",
@@ -604,23 +604,23 @@
    "conference": "West",
    "division": "Southwest",
    "wins": 21,
-   "losses": 7,
+   "losses": 8,
    "divisionRank": 2,
    "conferenceRank": 3,
-   "divisionGamesBehind": 1.5,
+   "divisionGamesBehind": 2,
    "home": {
     "wins": 14,
     "losses": 2
    },
    "road": {
     "wins": 7,
-    "losses": 5
+    "losses": 6
    },
    "lastTen": {
-    "wins": 8,
-    "losses": 2
+    "wins": 7,
+    "losses": 3
    },
-   "streak": "W2"
+   "streak": "L1"
   },
   "MEM": {
    "abbr": "MEM",
