@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:24:09.262Z",
+ "updatedAt": "2026-12-20T16:25:01.197Z",
  "teams": {
   "ATL": [
    {
@@ -67,7 +67,7 @@
    {
     "name": "Kon Knueppel",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-21"
    }
@@ -82,15 +82,15 @@
    },
    {
     "name": "Jalen Smith",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf (soreness)",
     "returnDate": "2026-12-21"
    },
    {
     "name": "Noa Essengue",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Pelvis (bruise)",
     "returnDate": "2026-12-21"
    }
@@ -108,22 +108,15 @@
    {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (surgery)",
     "returnDate": "2026-12-22"
    },
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
     "returnDate": "2026-12-22"
    },
    {
@@ -136,23 +129,30 @@
    {
     "name": "Sergio de Larrea",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (strain)",
     "returnDate": "2026-12-22"
    },
    {
     "name": "Tarik Biberovic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
+    "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Kyrie Irving",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
     "returnDate": "2026-12-22"
    }
   ],
   "DEN": [
    {
     "name": "Trevon Brazile",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-21"
    }
@@ -337,30 +337,30 @@
   ],
   "LAL": [
    {
-    "name": "Adou Thiero",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Face",
-    "returnDate": "2026-12-21"
-   },
-   {
     "name": "Bronny James",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-21"
    },
    {
+    "name": "Adou Thiero",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Face",
+    "returnDate": "2026-12-21"
+   },
+   {
     "name": "Luka Doncic",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Calf (bruise)",
     "returnDate": "2026-12-21"
    },
    {
     "name": "Matisse Thybulle",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee (bruise)",
     "returnDate": "2026-12-21"
    }
@@ -369,9 +369,9 @@
    {
     "name": "Cameron Boozer",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-20"
+    "returnDate": "2026-12-21"
    },
    {
     "name": "GG Jackson",
@@ -619,13 +619,6 @@
     "returnDate": "2026-12-23"
    },
    {
-    "name": "Goga Bitadze",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-21"
-   },
-   {
     "name": "Izaiyah Nelson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -652,6 +645,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Goga Bitadze",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder",
+    "returnDate": "2026-12-21"
    }
   ],
   "PHI": [
