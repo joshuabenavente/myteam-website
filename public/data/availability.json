@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:23:40.360Z",
+ "updatedAt": "2026-12-20T19:23:55.132Z",
  "teams": {
   "ATL": [
    {
@@ -166,6 +166,13 @@
     "returnDate": "2026-12-27"
    },
    {
+    "name": "Jalen Duren",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-22"
+   },
+   {
     "name": "Javonte Green",
     "status": "Out",
     "gameTimeDecision": true,
@@ -185,16 +192,16 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Jalen Duren",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-20"
    }
   ],
   "GSW": [
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen",
+    "returnDate": "2026-12-22"
+   },
    {
     "name": "Jimmy Butler III",
     "status": "Out",
@@ -221,13 +228,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Abdomen",
     "returnDate": "2026-12-20"
    },
    {
@@ -776,6 +776,13 @@
   ],
   "TOR": [
    {
+    "name": "Jakob Poeltl",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-22"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -787,7 +794,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-22"
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Trayce Jackson-Davis",
@@ -797,25 +804,9 @@
     "returnDate": "2026-12-22"
    },
    {
-    "name": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Oblique (strain)",
-    "returnDate": "2026-12-20"
-   },
-   {
     "name": "Jamal Shead",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Jamison Battle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-20"
+    "gameTimeDecision": false
    },
    {
     "name": "Kevin McCullar Jr.",
