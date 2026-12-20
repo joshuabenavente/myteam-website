@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:23:46.904Z",
+ "updatedAt": "2026-12-20T18:23:40.360Z",
  "teams": {
   "ATL": [
    {
@@ -416,23 +416,14 @@
     "returnDate": "2026-12-21"
    }
   ],
-  "MIA": [
-   {
-    "name": "Andrew Wiggins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Davion Mitchell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (soreness)",
-    "returnDate": "2026-12-20"
-   }
-  ],
   "MIL": [
+   {
+    "name": "Caris LeVert",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-21"
+   },
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
@@ -448,18 +439,11 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Caris LeVert",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-20"
-   },
-   {
     "name": "Nate Ament",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-20"
+    "returnDate": "2026-12-21"
    }
   ],
   "MIN": [
