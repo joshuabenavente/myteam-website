@@ -569,7 +569,11 @@
    "startUtc": "2026-12-20T21:00:00Z",
    "home": true,
    "opponent": "PHX",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "DAZN-MEM",

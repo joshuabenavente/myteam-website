@@ -687,19 +687,14 @@
   {
    "id": "0022600577",
    "type": "regular",
-   "startUtc": "2027-01-13T04:00:00Z",
+   "startUtc": "2027-01-13T03:00:00Z",
    "home": false,
    "opponent": "GSW",
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "NBC",
-     "scope": "national",
-     "kind": "tv"
-    },
-    {
-     "name": "Peacock",
-     "scope": "national",
+     "name": "NBCSCA/PCK-SAC",
+     "scope": "local",
      "kind": "tv"
     }
    ]

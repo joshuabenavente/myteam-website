@@ -716,11 +716,21 @@
   {
    "id": "0022600576",
    "type": "regular",
-   "startUtc": "2027-01-13T03:00:00Z",
+   "startUtc": "2027-01-13T04:00:00Z",
    "home": false,
    "opponent": "POR",
    "status": "scheduled",
    "broadcasts": [
+    {
+     "name": "NBC",
+     "scope": "national",
+     "kind": "tv"
+    },
+    {
+     "name": "Peacock",
+     "scope": "national",
+     "kind": "tv"
+    },
     {
      "name": "MagicTV 27/DAZN-ORL",
      "scope": "local",
