@@ -558,7 +558,11 @@
    "startUtc": "2026-12-20T20:00:00Z",
    "home": false,
    "opponent": "BKN",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MNMT/Monumental+",
