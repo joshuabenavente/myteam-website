@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:23:55.714Z",
+ "updatedAt": "2026-12-20T01:24:06.523Z",
  "teams": {
   "ATL": [
    {
@@ -93,18 +93,6 @@
     "gameTimeDecision": false,
     "reason": "Pelvis (bruise)",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Josh Giddey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
-   },
-   {
-    "name": "Patrick Williams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-19"
    }
   ],
   "CLE": [
@@ -294,6 +282,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
+   },
+   {
+    "name": "Braden Smith",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (strain)",
+    "returnDate": "2026-12-20"
    }
   ],
   "LAC": [
@@ -342,6 +337,13 @@
   ],
   "LAL": [
    {
+    "name": "Adou Thiero",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Face",
+    "returnDate": "2026-12-21"
+   },
+   {
     "name": "Bronny James",
     "status": "Out",
     "gameTimeDecision": false,
@@ -356,18 +358,11 @@
     "returnDate": "2026-12-21"
    },
    {
-    "name": "Adou Thiero",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Face",
-    "returnDate": "2026-12-19"
-   },
-   {
     "name": "Matisse Thybulle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Knee (bruise)",
-    "returnDate": "2026-12-19"
+    "returnDate": "2026-12-21"
    }
   ],
   "MEM": [
