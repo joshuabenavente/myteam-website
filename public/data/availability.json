@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T22:23:46.348Z",
+ "updatedAt": "2026-12-21T23:23:54.367Z",
  "teams": {
   "ATL": [
    {
@@ -114,20 +114,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Nic Claxton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Noa Essengue",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Pelvis (bruise)",
-    "returnDate": "2026-12-21"
    }
   ],
   "CLE": [
@@ -208,18 +194,18 @@
     "returnDate": "2026-12-27"
    },
    {
+    "name": "Jalen Duren",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Taurean Prince",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Jalen Duren",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-22"
    }
   ],
   "GSW": [
@@ -423,15 +409,6 @@
     "returnDate": "2026-12-21"
    }
   ],
-  "MIA": [
-   {
-    "name": "Andrew Wiggins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-21"
-   }
-  ],
   "MIL": [
    {
     "name": "Caris LeVert",
@@ -582,6 +559,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "Alex Caruso",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Cason Wallace",
     "status": "Out",
     "gameTimeDecision": false,
@@ -608,13 +592,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
-   },
-   {
-    "name": "Alex Caruso",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-22"
    },
    {
     "name": "Jaylin Williams",
@@ -689,13 +666,6 @@
     "gameTimeDecision": false,
     "reason": "Personal",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Dominick Barlow",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-21"
    }
   ],
   "PHX": [
@@ -749,13 +719,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Jrue Holiday",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (soreness)",
-    "returnDate": "2026-12-21"
    }
   ],
   "SAC": [
