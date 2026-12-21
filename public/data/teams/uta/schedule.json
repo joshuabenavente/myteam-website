@@ -712,7 +712,11 @@
    "startUtc": "2026-12-20T23:00:00Z",
    "home": false,
    "opponent": "CLE",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KJZZ",
