@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:23:40.155Z",
+ "updatedAt": "2026-12-21T17:23:44.849Z",
  "teams": {
   "ATL": [
    {
@@ -67,9 +67,9 @@
    {
     "name": "Kon Knueppel",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-29"
    }
   ],
   "CHI": [
@@ -127,6 +127,13 @@
     "returnDate": "2026-12-22"
    },
    {
+    "name": "Kyrie Irving",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "P.J. Washington",
     "status": "Out",
     "gameTimeDecision": false,
@@ -145,13 +152,6 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Kyrie Irving",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
     "returnDate": "2026-12-22"
    }
   ],
@@ -572,9 +572,9 @@
    {
     "name": "Franz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Goga Bitadze",
@@ -607,9 +607,9 @@
    {
     "name": "Paolo Banchero",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-29"
    }
   ],
   "PHI": [
