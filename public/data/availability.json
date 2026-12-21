@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:23:52.569Z",
+ "updatedAt": "2026-12-21T21:23:52.319Z",
  "teams": {
   "ATL": [
    {
@@ -284,6 +284,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Braden Smith",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -298,21 +305,21 @@
     "returnDate": "2027-01-09"
    },
    {
-    "name": "Braden Smith",
+    "name": "Johnny Furphy",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Shoulder (strain)",
+    "reason": "Knee",
+    "returnDate": "2026-12-21"
+   },
+   {
+    "name": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
     "returnDate": "2026-12-21"
    }
   ],
   "LAC": [
-   {
-    "name": "Aaron Gordon",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-21"
-   },
    {
     "name": "Bradley Beal",
     "status": "Out",
@@ -321,34 +328,34 @@
     "returnDate": "2026-12-31"
    },
    {
+    "name": "Darius Garland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Isaiah Jackson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Toe",
-    "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Isaiah Jackson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-21"
    }
   ],
   "LAL": [
    {
     "name": "Adou Thiero",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Face",
-    "returnDate": "2026-12-21"
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Face (bruise)",
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Matisse Thybulle",
