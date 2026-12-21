@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T01:23:52.388Z",
+ "updatedAt": "2026-12-21T02:23:44.739Z",
  "teams": {
   "ATL": [
    {
@@ -249,13 +249,6 @@
     "returnDate": "2027-01-02"
    },
    {
-    "name": "Johnny Furphy",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-20"
-   },
-   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -305,41 +298,15 @@
     "gameTimeDecision": false,
     "reason": "Toe",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Brandon Ingram",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Head (bruise)",
-    "returnDate": "2026-12-20"
-   },
-   {
-    "name": "Isaiah Jackson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Head (bruise)",
-    "returnDate": "2026-12-20"
    }
   ],
   "LAL": [
-   {
-    "name": "Bronny James",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-21"
-   },
    {
     "name": "Adou Thiero",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Face",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
    },
    {
     "name": "Matisse Thybulle",
@@ -726,6 +693,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Jrue Holiday",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (soreness)",
+    "returnDate": "2026-12-21"
    }
   ],
   "SAC": [
