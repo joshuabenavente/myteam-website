@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-21T07:22:39.277Z",
+ "updatedAt": "2026-12-21T13:23:00.709Z",
  "teamGamesPlayed": {
   "regular": 28,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
    "current": {
     "regular": {
-     "games": 26,
-     "started": 26,
-     "minutes": 921.6,
-     "points": 409,
-     "rebounds": 66,
-     "assists": 231,
-     "steals": 31,
+     "games": 27,
+     "started": 27,
+     "minutes": 953.4,
+     "points": 418,
+     "rebounds": 69,
+     "assists": 240,
+     "steals": 32,
      "blocks": 14,
-     "turnovers": 71,
-     "fgMade": 152,
-     "fgAttempted": 306,
+     "turnovers": 73,
+     "fgMade": 156,
+     "fgAttempted": 317,
      "threeMade": 55,
-     "threeAttempted": 134,
-     "ftMade": 50,
-     "ftAttempted": 69
+     "threeAttempted": 139,
+     "ftMade": 51,
+     "ftAttempted": 70
     }
    },
    "lastFull": {
@@ -97,21 +97,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
    "current": {
     "regular": {
-     "games": 27,
-     "started": 27,
-     "minutes": 902,
-     "points": 528,
-     "rebounds": 229,
-     "assists": 94,
-     "steals": 44,
-     "blocks": 18,
-     "turnovers": 41,
-     "fgMade": 180,
-     "fgAttempted": 346,
-     "threeMade": 28,
-     "threeAttempted": 91,
-     "ftMade": 140,
-     "ftAttempted": 186
+     "games": 28,
+     "started": 28,
+     "minutes": 936.3,
+     "points": 558,
+     "rebounds": 244,
+     "assists": 96,
+     "steals": 47,
+     "blocks": 19,
+     "turnovers": 44,
+     "fgMade": 189,
+     "fgAttempted": 364,
+     "threeMade": 30,
+     "threeAttempted": 96,
+     "ftMade": 150,
+     "ftAttempted": 200
     }
    },
    "lastFull": {
@@ -169,21 +169,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
    "current": {
     "regular": {
-     "games": 25,
-     "started": 24,
-     "minutes": 807.3,
-     "points": 683,
-     "rebounds": 325,
-     "assists": 134,
-     "steals": 24,
-     "blocks": 30,
-     "turnovers": 79,
-     "fgMade": 268,
-     "fgAttempted": 441,
-     "threeMade": 12,
-     "threeAttempted": 47,
-     "ftMade": 135,
-     "ftAttempted": 229
+     "games": 26,
+     "started": 25,
+     "minutes": 840.1,
+     "points": 716,
+     "rebounds": 335,
+     "assists": 140,
+     "steals": 27,
+     "blocks": 36,
+     "turnovers": 82,
+     "fgMade": 278,
+     "fgAttempted": 459,
+     "threeMade": 13,
+     "threeAttempted": 51,
+     "ftMade": 147,
+     "ftAttempted": 243
     }
    },
    "lastFull": {
@@ -226,6 +226,79 @@
    }
   },
   {
+   "id": "larsspe01",
+   "name": "Pelle Larsson",
+   "number": "9",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 215,
+    "birthDate": "2001-02-23",
+    "experience": 2,
+    "college": "Arizona",
+    "birthPlace": "Nacka, Sweden"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png",
+   "current": {
+    "regular": {
+     "games": 24,
+     "started": 15,
+     "minutes": 669.2,
+     "points": 259,
+     "rebounds": 74,
+     "assists": 74,
+     "steals": 26,
+     "blocks": 3,
+     "turnovers": 46,
+     "fgMade": 83,
+     "fgAttempted": 169,
+     "threeMade": 28,
+     "threeAttempted": 74,
+     "ftMade": 65,
+     "ftAttempted": 72
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 70,
+     "started": 54,
+     "minutes": 1849.7,
+     "points": 800,
+     "rebounds": 244,
+     "assists": 236,
+     "steals": 49,
+     "blocks": 16,
+     "turnovers": 101,
+     "fgMade": 277,
+     "fgAttempted": 559,
+     "threeMade": 62,
+     "threeAttempted": 192,
+     "ftMade": 184,
+     "ftAttempted": 231
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 24,
+     "started": 16,
+     "minutes": 525.3,
+     "points": 209,
+     "rebounds": 60,
+     "assists": 76,
+     "steals": 13,
+     "blocks": 5,
+     "turnovers": 25,
+     "fgMade": 71,
+     "fgAttempted": 160,
+     "threeMade": 25,
+     "threeAttempted": 74,
+     "ftMade": 42,
+     "ftAttempted": 54
+    }
+   }
+  },
+  {
    "id": "thompkl01",
    "name": "Klay Thompson",
    "number": "11",
@@ -242,19 +315,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
    "current": {
     "regular": {
-     "games": 26,
-     "started": 26,
-     "minutes": 640.4,
-     "points": 370,
-     "rebounds": 52,
-     "assists": 58,
-     "steals": 9,
+     "games": 27,
+     "started": 27,
+     "minutes": 666.9,
+     "points": 381,
+     "rebounds": 54,
+     "assists": 59,
+     "steals": 10,
      "blocks": 19,
      "turnovers": 22,
-     "fgMade": 124,
-     "fgAttempted": 299,
-     "threeMade": 94,
-     "threeAttempted": 235,
+     "fgMade": 128,
+     "fgAttempted": 307,
+     "threeMade": 97,
+     "threeAttempted": 241,
      "ftMade": 28,
      "ftAttempted": 33
     }
@@ -295,79 +368,6 @@
      "threeAttempted": 199,
      "ftMade": 13,
      "ftAttempted": 16
-    }
-   }
-  },
-  {
-   "id": "larsspe01",
-   "name": "Pelle Larsson",
-   "number": "9",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 5\"",
-    "weight": 215,
-    "birthDate": "2001-02-23",
-    "experience": 2,
-    "college": "Arizona",
-    "birthPlace": "Nacka, Sweden"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png",
-   "current": {
-    "regular": {
-     "games": 23,
-     "started": 14,
-     "minutes": 638.8,
-     "points": 251,
-     "rebounds": 70,
-     "assists": 74,
-     "steals": 26,
-     "blocks": 3,
-     "turnovers": 45,
-     "fgMade": 81,
-     "fgAttempted": 165,
-     "threeMade": 27,
-     "threeAttempted": 72,
-     "ftMade": 62,
-     "ftAttempted": 68
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 70,
-     "started": 54,
-     "minutes": 1849.7,
-     "points": 800,
-     "rebounds": 244,
-     "assists": 236,
-     "steals": 49,
-     "blocks": 16,
-     "turnovers": 101,
-     "fgMade": 277,
-     "fgAttempted": 559,
-     "threeMade": 62,
-     "threeAttempted": 192,
-     "ftMade": 184,
-     "ftAttempted": 231
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 24,
-     "started": 16,
-     "minutes": 525.3,
-     "points": 209,
-     "rebounds": 60,
-     "assists": 76,
-     "steals": 13,
-     "blocks": 5,
-     "turnovers": 25,
-     "fgMade": 71,
-     "fgAttempted": 160,
-     "threeMade": 25,
-     "threeAttempted": 74,
-     "ftMade": 42,
-     "ftAttempted": 54
     }
    }
   },
@@ -461,19 +461,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png",
    "current": {
     "regular": {
-     "games": 25,
+     "games": 26,
      "started": 0,
-     "minutes": 502.3,
-     "points": 218,
+     "minutes": 526.2,
+     "points": 221,
      "rebounds": 47,
      "assists": 37,
      "steals": 21,
      "blocks": 3,
      "turnovers": 26,
-     "fgMade": 67,
-     "fgAttempted": 163,
-     "threeMade": 49,
-     "threeAttempted": 123,
+     "fgMade": 68,
+     "fgAttempted": 172,
+     "threeMade": 50,
+     "threeAttempted": 130,
      "ftMade": 35,
      "ftAttempted": 42
     }
@@ -498,21 +498,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png",
    "current": {
     "regular": {
-     "games": 27,
+     "games": 28,
      "started": 3,
-     "minutes": 496.9,
-     "points": 198,
-     "rebounds": 146,
-     "assists": 30,
+     "minutes": 515.9,
+     "points": 204,
+     "rebounds": 155,
+     "assists": 31,
      "steals": 18,
      "blocks": 10,
      "turnovers": 23,
-     "fgMade": 74,
-     "fgAttempted": 195,
-     "threeMade": 36,
-     "threeAttempted": 110,
-     "ftMade": 14,
-     "ftAttempted": 17
+     "fgMade": 76,
+     "fgAttempted": 202,
+     "threeMade": 37,
+     "threeAttempted": 115,
+     "ftMade": 15,
+     "ftAttempted": 18
     }
    },
    "lastFull": {
@@ -569,21 +569,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png",
    "current": {
     "regular": {
-     "games": 18,
+     "games": 19,
      "started": 0,
-     "minutes": 251.6,
-     "points": 91,
-     "rebounds": 49,
-     "assists": 37,
+     "minutes": 277.1,
+     "points": 106,
+     "rebounds": 53,
+     "assists": 42,
      "steals": 5,
      "blocks": 8,
-     "turnovers": 15,
-     "fgMade": 29,
-     "fgAttempted": 67,
-     "threeMade": 18,
-     "threeAttempted": 43,
+     "turnovers": 16,
+     "fgMade": 35,
+     "fgAttempted": 75,
+     "threeMade": 21,
+     "threeAttempted": 47,
      "ftMade": 15,
-     "ftAttempted": 21
+     "ftAttempted": 22
     }
    },
    "lastFull": {
@@ -622,6 +622,96 @@
      "threeAttempted": 60,
      "ftMade": 28,
      "ftAttempted": 39
+    }
+   }
+  },
+  {
+   "id": "hardati02",
+   "name": "Tim Hardaway Jr.",
+   "number": "10",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 205,
+    "birthDate": "1992-03-16",
+    "experience": 13,
+    "college": "Michigan",
+    "birthPlace": "Alameda, CA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png",
+   "current": {
+    "regular": {
+     "games": 15,
+     "started": 1,
+     "minutes": 214.8,
+     "points": 71,
+     "rebounds": 23,
+     "assists": 11,
+     "steals": 4,
+     "blocks": 4,
+     "turnovers": 8,
+     "fgMade": 22,
+     "fgAttempted": 83,
+     "threeMade": 12,
+     "threeAttempted": 57,
+     "ftMade": 15,
+     "ftAttempted": 19
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 80,
+     "started": 6,
+     "minutes": 2127.3,
+     "points": 1079,
+     "rebounds": 206,
+     "assists": 108,
+     "steals": 42,
+     "blocks": 10,
+     "turnovers": 43,
+     "fgMade": 348,
+     "fgAttempted": 779,
+     "threeMade": 224,
+     "threeAttempted": 550,
+     "ftMade": 159,
+     "ftAttempted": 196
+    },
+    "playoffs": {
+     "games": 6,
+     "started": 0,
+     "minutes": 139.9,
+     "points": 65,
+     "rebounds": 20,
+     "assists": 5,
+     "steals": 4,
+     "blocks": 2,
+     "turnovers": 4,
+     "fgMade": 19,
+     "fgAttempted": 45,
+     "threeMade": 8,
+     "threeAttempted": 23,
+     "ftMade": 19,
+     "ftAttempted": 24
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 28,
+     "started": 2,
+     "minutes": 718.4,
+     "points": 346,
+     "rebounds": 60,
+     "assists": 40,
+     "steals": 15,
+     "blocks": 2,
+     "turnovers": 12,
+     "fgMade": 117,
+     "fgAttempted": 254,
+     "threeMade": 70,
+     "threeAttempted": 169,
+     "ftMade": 42,
+     "ftAttempted": 47
     }
    }
   },
@@ -695,96 +785,6 @@
      "threeAttempted": 5,
      "ftMade": 0,
      "ftAttempted": 0
-    }
-   }
-  },
-  {
-   "id": "hardati02",
-   "name": "Tim Hardaway Jr.",
-   "number": "10",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 5\"",
-    "weight": 205,
-    "birthDate": "1992-03-16",
-    "experience": 13,
-    "college": "Michigan",
-    "birthPlace": "Alameda, CA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png",
-   "current": {
-    "regular": {
-     "games": 14,
-     "started": 1,
-     "minutes": 198.9,
-     "points": 67,
-     "rebounds": 21,
-     "assists": 10,
-     "steals": 3,
-     "blocks": 4,
-     "turnovers": 7,
-     "fgMade": 21,
-     "fgAttempted": 76,
-     "threeMade": 12,
-     "threeAttempted": 53,
-     "ftMade": 13,
-     "ftAttempted": 17
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 80,
-     "started": 6,
-     "minutes": 2127.3,
-     "points": 1079,
-     "rebounds": 206,
-     "assists": 108,
-     "steals": 42,
-     "blocks": 10,
-     "turnovers": 43,
-     "fgMade": 348,
-     "fgAttempted": 779,
-     "threeMade": 224,
-     "threeAttempted": 550,
-     "ftMade": 159,
-     "ftAttempted": 196
-    },
-    "playoffs": {
-     "games": 6,
-     "started": 0,
-     "minutes": 139.9,
-     "points": 65,
-     "rebounds": 20,
-     "assists": 5,
-     "steals": 4,
-     "blocks": 2,
-     "turnovers": 4,
-     "fgMade": 19,
-     "fgAttempted": 45,
-     "threeMade": 8,
-     "threeAttempted": 23,
-     "ftMade": 19,
-     "ftAttempted": 24
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 28,
-     "started": 2,
-     "minutes": 718.4,
-     "points": 346,
-     "rebounds": 60,
-     "assists": 40,
-     "steals": 15,
-     "blocks": 2,
-     "turnovers": 12,
-     "fgMade": 117,
-     "fgAttempted": 254,
-     "threeMade": 70,
-     "threeAttempted": 169,
-     "ftMade": 42,
-     "ftAttempted": 47
     }
    }
   },
