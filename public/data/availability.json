@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:24:00.621Z",
+ "updatedAt": "2026-12-21T19:23:58.874Z",
  "teams": {
   "ATL": [
    {
@@ -56,6 +56,13 @@
   ],
   "BKN": [
    {
+    "name": "Mikel Brown Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Nolan Traore",
     "status": "Out",
     "gameTimeDecision": false,
@@ -68,6 +75,20 @@
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Day'Ron Sharpe",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Egor Demin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (bruise)",
+    "returnDate": "2026-12-21"
    }
   ],
   "CHA": [
@@ -355,16 +376,16 @@
    {
     "name": "Karim Lopez",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Quinten Post",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Richie Saunders",
@@ -379,6 +400,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-03"
+   },
+   {
+    "name": "Isaiah Stewart",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (soreness)",
+    "returnDate": "2026-12-21"
    },
    {
     "name": "Lawson Lovering",
@@ -443,6 +471,13 @@
     "returnDate": "2026-12-28"
    },
    {
+    "name": "Bones Hyland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Donte DiVincenzo",
     "status": "Out",
     "gameTimeDecision": false,
@@ -462,13 +497,6 @@
     "gameTimeDecision": true,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Bones Hyland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-21"
    }
   ],
   "NOP": [
@@ -485,6 +513,13 @@
     "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-21"
    },
    {
     "name": "Trendon Watford",
@@ -683,6 +718,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
+    "returnDate": "2026-12-21"
+   },
+   {
+    "name": "Jordan Goodwin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Leg",
     "returnDate": "2026-12-21"
    }
   ],
