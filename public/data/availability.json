@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:23:58.874Z",
+ "updatedAt": "2026-12-21T20:23:52.569Z",
  "teams": {
   "ATL": [
    {
@@ -427,11 +427,25 @@
   ],
   "MIL": [
    {
+    "name": "Caris LeVert",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin",
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Myles Turner",
@@ -441,25 +455,11 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Nate Ament",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Caris LeVert",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-21"
-   },
-   {
     "name": "Tyler Herro",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    }
   ],
   "MIN": [
@@ -700,11 +700,18 @@
     "returnDate": "2026-12-21"
    },
    {
+    "name": "Dillon Brooks",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (strain)",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Koa Peat",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Mark Williams",
@@ -712,20 +719,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Dillon Brooks",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Jordan Goodwin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Leg",
-    "returnDate": "2026-12-21"
    }
   ],
   "POR": [
@@ -808,7 +801,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Rest",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    }
   ],
   "TOR": [
