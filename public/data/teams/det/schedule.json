@@ -560,7 +560,11 @@
    "startUtc": "2026-12-21T01:00:00Z",
    "home": false,
    "opponent": "BOS",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV20 Detroit/DAZN-DET",
