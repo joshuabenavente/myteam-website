@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:23:48.166Z",
+ "updatedAt": "2026-12-22T21:23:48.505Z",
  "teams": {
   "ATL": [
    {
@@ -171,9 +171,9 @@
    {
     "name": "Tarik Biberovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-22"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Naji Marshall",
@@ -224,11 +224,25 @@
   ],
   "GSW": [
    {
+    "name": "Al Horford",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "De'Anthony Melton",
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen",
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Jimmy Butler III",
@@ -252,17 +266,17 @@
     "returnDate": "2027-01-15"
    },
    {
-    "name": "Al Horford",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-22"
+    "name": "Stephen Curry",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Elbow",
+    "returnDate": "2026-12-23"
    },
    {
-    "name": "Draymond Green",
+    "name": "Charles Bassey",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Abdomen",
+    "reason": "Illness",
     "returnDate": "2026-12-22"
    },
    {
@@ -270,13 +284,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-22"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow",
     "returnDate": "2026-12-22"
    }
   ],
@@ -287,6 +294,20 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Marcus Smart",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Tari Eason",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Toe",
+    "returnDate": "2026-12-23"
    }
   ],
   "IND": [
@@ -760,25 +781,11 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "Devin Vassell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Maliq Brown",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-23"
    }
   ],
   "TOR": [
