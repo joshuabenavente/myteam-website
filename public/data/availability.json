@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T22:23:42.854Z",
+ "updatedAt": "2026-12-22T23:23:50.048Z",
  "teams": {
   "ATL": [
    {
@@ -68,20 +68,6 @@
     "gameTimeDecision": true,
     "reason": "Hip",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Mikel Brown Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Trey Murphy III",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-23"
    }
   ],
   "CHA": [
@@ -106,7 +92,7 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Hand",
-    "returnDate": "2027-01-02"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Jalen Smith",
@@ -418,9 +404,9 @@
    {
     "name": "Quinten Post",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Richie Saunders",
@@ -437,10 +423,17 @@
     "returnDate": "2027-01-03"
    },
    {
-    "name": "Jaylen Wells",
+    "name": "Cedric Coward",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Neck",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Jaylen Wells",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Neck (soreness)",
     "returnDate": "2026-12-23"
    },
    {
@@ -455,23 +448,16 @@
    {
     "name": "Caris LeVert",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Kyle Kuzma",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Groin",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Myles Turner",
@@ -485,6 +471,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Back (spasms)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Nate Ament",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
     "returnDate": "2026-12-23"
    }
   ],
@@ -516,6 +509,13 @@
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-23"
    }
   ],
   "NOP": [
@@ -529,9 +529,9 @@
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-23"
    }
   ],
   "NYK": [
@@ -552,9 +552,9 @@
    {
     "name": "Miles McBride",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-25"
    },
    {
     "name": "Mohamed Diawara",
@@ -617,9 +617,9 @@
    {
     "name": "Jaylin Williams",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-22"
+    "returnDate": "2026-12-23"
    }
   ],
   "ORL": [
@@ -811,6 +811,13 @@
   ],
   "TOR": [
    {
+    "name": "Jakob Poeltl",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -830,13 +837,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Oblique (strain)",
-    "returnDate": "2026-12-22"
    }
   ],
   "UTA": [
@@ -876,13 +876,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Tre Johnson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (bruise)",
-    "returnDate": "2026-12-22"
    }
   ]
  }
