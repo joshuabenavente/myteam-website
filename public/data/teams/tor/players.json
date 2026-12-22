@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-22T05:21:18.346Z",
+ "updatedAt": "2026-12-22T11:21:12.364Z",
  "teamGamesPlayed": {
   "regular": 28,
   "playoffs": 0
@@ -1203,59 +1203,23 @@
    "lastToDate": {}
   },
   {
-   "id": "mcculke01",
-   "name": "Kevin McCullar Jr.",
-   "position": "SF",
+   "id": "keyty01",
+   "name": "Tyreke Key",
+   "position": "PG",
    "twoWay": true,
    "bio": {
-    "height": "6' 6\"",
-    "weight": 210,
-    "birthDate": "2001-03-15",
-    "experience": 2,
-    "college": "Kansas",
-    "birthPlace": "San Antonio, TX"
+    "height": "6' 2\"",
+    "weight": 207,
+    "birthDate": "1998-10-29",
+    "experience": 0,
+    "college": "Tennessee",
+    "birthPlace": "Celina, TN"
    },
-   "number": "9",
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4411057.png",
+   "number": "11",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279143.png",
    "current": {},
-   "lastFull": {
-    "regular": {
-     "games": 21,
-     "started": 0,
-     "minutes": 155.1,
-     "points": 50,
-     "rebounds": 28,
-     "assists": 20,
-     "steals": 9,
-     "blocks": 0,
-     "turnovers": 12,
-     "fgMade": 20,
-     "fgAttempted": 47,
-     "threeMade": 8,
-     "threeAttempted": 24,
-     "ftMade": 2,
-     "ftAttempted": 5
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 2,
-     "started": 0,
-     "minutes": 1.2,
-     "points": 3,
-     "rebounds": 1,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 1,
-     "fgAttempted": 1,
-     "threeMade": 1,
-     "threeAttempted": 1,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   }
+   "lastFull": {},
+   "lastToDate": {}
   }
  ]
 }
