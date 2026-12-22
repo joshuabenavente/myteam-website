@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:23:48.505Z",
+ "updatedAt": "2026-12-22T22:23:42.854Z",
  "teams": {
   "ATL": [
    {
@@ -91,6 +91,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Moussa Diabate",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Concussion",
+    "returnDate": "2026-12-26"
    }
   ],
   "CHI": [
@@ -123,6 +130,13 @@
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2027-01-06"
+   },
+   {
+    "name": "Jaylon Tyson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Peyton Watson",
@@ -529,6 +543,13 @@
     "returnDate": "2026-12-25"
    },
    {
+    "name": "Landry Shamet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Calf",
+    "returnDate": "2026-12-25"
+   },
+   {
     "name": "Miles McBride",
     "status": "Out",
     "gameTimeDecision": true,
@@ -547,13 +568,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Wrist (soreness)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Landry Shamet",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf",
     "returnDate": "2026-12-23"
    }
   ],
@@ -666,6 +680,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "LeBron James",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-25"
    },
    {
     "name": "Rayan Rupert",
