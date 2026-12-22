@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:23:44.236Z",
+ "updatedAt": "2026-12-22T08:23:48.550Z",
  "teams": {
   "ATL": [
    {
@@ -360,13 +360,6 @@
     "returnDate": "2027-01-18"
    },
    {
-    "name": "Jaylen Wells",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Neck",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Karim Lopez",
     "status": "Out",
     "gameTimeDecision": false,
@@ -393,6 +386,13 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-03"
+   },
+   {
+    "name": "Jaylen Wells",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Neck",
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Lawson Lovering",
