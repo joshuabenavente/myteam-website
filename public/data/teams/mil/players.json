@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-22T06:22:22.986Z",
+ "updatedAt": "2026-12-22T12:22:32.692Z",
  "teamGamesPlayed": {
   "regular": 31,
   "playoffs": 0
@@ -97,21 +97,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5082206.png",
    "current": {
     "regular": {
-     "games": 30,
-     "started": 13,
-     "minutes": 732.6,
-     "points": 362,
-     "rebounds": 168,
-     "assists": 87,
+     "games": 31,
+     "started": 14,
+     "minutes": 765.4,
+     "points": 380,
+     "rebounds": 173,
+     "assists": 88,
      "steals": 34,
      "blocks": 4,
-     "turnovers": 42,
-     "fgMade": 129,
-     "fgAttempted": 289,
-     "threeMade": 34,
-     "threeAttempted": 111,
-     "ftMade": 70,
-     "ftAttempted": 92
+     "turnovers": 44,
+     "fgMade": 135,
+     "fgAttempted": 303,
+     "threeMade": 37,
+     "threeAttempted": 118,
+     "ftMade": 73,
+     "ftAttempted": 95
     }
    },
    "lastFull": {},
@@ -134,21 +134,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
    "current": {
     "regular": {
-     "games": 28,
-     "started": 21,
-     "minutes": 716.3,
-     "points": 346,
-     "rebounds": 119,
-     "assists": 120,
-     "steals": 34,
+     "games": 29,
+     "started": 22,
+     "minutes": 749.3,
+     "points": 366,
+     "rebounds": 122,
+     "assists": 126,
+     "steals": 37,
      "blocks": 9,
-     "turnovers": 67,
-     "fgMade": 132,
-     "fgAttempted": 313,
-     "threeMade": 51,
-     "threeAttempted": 138,
-     "ftMade": 31,
-     "ftAttempted": 40
+     "turnovers": 70,
+     "fgMade": 140,
+     "fgAttempted": 330,
+     "threeMade": 53,
+     "threeAttempted": 145,
+     "ftMade": 33,
+     "ftAttempted": 42
     }
    },
    "lastFull": {
@@ -187,6 +187,79 @@
      "threeAttempted": 177,
      "ftMade": 49,
      "ftAttempted": 65
+    }
+   }
+  },
+  {
+   "id": "wareke01",
+   "name": "Kel'el Ware",
+   "number": "9",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "7' 0\"",
+    "weight": 250,
+    "birthDate": "2004-04-20",
+    "experience": 2,
+    "college": "Indiana",
+    "birthPlace": "North Little Rock, AR"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
+   "current": {
+    "regular": {
+     "games": 31,
+     "started": 12,
+     "minutes": 713.6,
+     "points": 353,
+     "rebounds": 241,
+     "assists": 41,
+     "steals": 24,
+     "blocks": 36,
+     "turnovers": 38,
+     "fgMade": 140,
+     "fgAttempted": 291,
+     "threeMade": 29,
+     "threeAttempted": 94,
+     "ftMade": 44,
+     "ftAttempted": 59
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 77,
+     "started": 34,
+     "minutes": 1704.2,
+     "points": 851,
+     "rebounds": 694,
+     "assists": 56,
+     "steals": 59,
+     "blocks": 84,
+     "turnovers": 62,
+     "fgMade": 344,
+     "fgAttempted": 649,
+     "threeMade": 92,
+     "threeAttempted": 233,
+     "ftMade": 71,
+     "ftAttempted": 96
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 31,
+     "started": 21,
+     "minutes": 768.1,
+     "points": 383,
+     "rebounds": 333,
+     "assists": 17,
+     "steals": 28,
+     "blocks": 41,
+     "turnovers": 34,
+     "fgMade": 148,
+     "fgAttempted": 266,
+     "threeMade": 39,
+     "threeAttempted": 82,
+     "ftMade": 48,
+     "ftAttempted": 59
     }
    }
   },
@@ -260,79 +333,6 @@
      "threeAttempted": 76,
      "ftMade": 72,
      "ftAttempted": 97
-    }
-   }
-  },
-  {
-   "id": "wareke01",
-   "name": "Kel'el Ware",
-   "number": "9",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "7' 0\"",
-    "weight": 250,
-    "birthDate": "2004-04-20",
-    "experience": 2,
-    "college": "Indiana",
-    "birthPlace": "North Little Rock, AR"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
-   "current": {
-    "regular": {
-     "games": 30,
-     "started": 11,
-     "minutes": 688.2,
-     "points": 341,
-     "rebounds": 231,
-     "assists": 39,
-     "steals": 22,
-     "blocks": 36,
-     "turnovers": 37,
-     "fgMade": 135,
-     "fgAttempted": 282,
-     "threeMade": 28,
-     "threeAttempted": 91,
-     "ftMade": 43,
-     "ftAttempted": 54
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 77,
-     "started": 34,
-     "minutes": 1704.2,
-     "points": 851,
-     "rebounds": 694,
-     "assists": 56,
-     "steals": 59,
-     "blocks": 84,
-     "turnovers": 62,
-     "fgMade": 344,
-     "fgAttempted": 649,
-     "threeMade": 92,
-     "threeAttempted": 233,
-     "ftMade": 71,
-     "ftAttempted": 96
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 31,
-     "started": 21,
-     "minutes": 768.1,
-     "points": 383,
-     "rebounds": 333,
-     "assists": 17,
-     "steals": 28,
-     "blocks": 41,
-     "turnovers": 34,
-     "fgMade": 148,
-     "fgAttempted": 266,
-     "threeMade": 39,
-     "threeAttempted": 82,
-     "ftMade": 48,
-     "ftAttempted": 59
     }
    }
   },
@@ -499,21 +499,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
    "current": {
     "regular": {
-     "games": 25,
+     "games": 26,
      "started": 5,
-     "minutes": 476.6,
-     "points": 176,
-     "rebounds": 79,
-     "assists": 15,
+     "minutes": 495.3,
+     "points": 180,
+     "rebounds": 80,
+     "assists": 19,
      "steals": 10,
      "blocks": 6,
      "turnovers": 25,
      "fgMade": 59,
-     "fgAttempted": 139,
+     "fgAttempted": 143,
      "threeMade": 21,
-     "threeAttempted": 66,
-     "ftMade": 37,
-     "ftAttempted": 48
+     "threeAttempted": 68,
+     "ftMade": 41,
+     "ftAttempted": 52
     }
    },
    "lastFull": {},
@@ -536,19 +536,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397475.png",
    "current": {
     "regular": {
-     "games": 29,
-     "started": 1,
-     "minutes": 459.7,
-     "points": 181,
-     "rebounds": 46,
-     "assists": 36,
+     "games": 30,
+     "started": 2,
+     "minutes": 491,
+     "points": 196,
+     "rebounds": 50,
+     "assists": 37,
      "steals": 4,
      "blocks": 3,
      "turnovers": 16,
-     "fgMade": 59,
-     "fgAttempted": 138,
-     "threeMade": 52,
-     "threeAttempted": 124,
+     "fgMade": 64,
+     "fgAttempted": 152,
+     "threeMade": 57,
+     "threeAttempted": 137,
      "ftMade": 11,
      "ftAttempted": 11
     }
@@ -589,6 +589,78 @@
      "threeAttempted": 190,
      "ftMade": 21,
      "ftAttempted": 26
+    }
+   }
+  },
+  {
+   "id": "diengou01",
+   "name": "Ousmane Dieng",
+   "number": "21",
+   "position": "PF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 9\"",
+    "weight": 185,
+    "birthDate": "2003-05-21",
+    "experience": 4,
+    "birthPlace": "Lot-et-Garonne, France"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997526.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 2,
+     "minutes": 371,
+     "points": 130,
+     "rebounds": 58,
+     "assists": 65,
+     "steals": 11,
+     "blocks": 7,
+     "turnovers": 21,
+     "fgMade": 48,
+     "fgAttempted": 108,
+     "threeMade": 19,
+     "threeAttempted": 55,
+     "ftMade": 15,
+     "ftAttempted": 25
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 57,
+     "started": 20,
+     "minutes": 1099.8,
+     "points": 431,
+     "rebounds": 180,
+     "assists": 136,
+     "steals": 25,
+     "blocks": 17,
+     "turnovers": 75,
+     "fgMade": 168,
+     "fgAttempted": 398,
+     "threeMade": 63,
+     "threeAttempted": 185,
+     "ftMade": 32,
+     "ftAttempted": 45
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 17,
+     "started": 0,
+     "minutes": 213.4,
+     "points": 74,
+     "rebounds": 30,
+     "assists": 15,
+     "steals": 1,
+     "blocks": 5,
+     "turnovers": 6,
+     "fgMade": 27,
+     "fgAttempted": 61,
+     "threeMade": 14,
+     "threeAttempted": 32,
+     "ftMade": 6,
+     "ftAttempted": 6
     }
    }
   },
@@ -666,78 +738,6 @@
    }
   },
   {
-   "id": "diengou01",
-   "name": "Ousmane Dieng",
-   "number": "21",
-   "position": "PF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 9\"",
-    "weight": 185,
-    "birthDate": "2003-05-21",
-    "experience": 4,
-    "birthPlace": "Lot-et-Garonne, France"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997526.png",
-   "current": {
-    "regular": {
-     "games": 20,
-     "started": 2,
-     "minutes": 343.8,
-     "points": 118,
-     "rebounds": 54,
-     "assists": 59,
-     "steals": 10,
-     "blocks": 7,
-     "turnovers": 17,
-     "fgMade": 43,
-     "fgAttempted": 98,
-     "threeMade": 19,
-     "threeAttempted": 52,
-     "ftMade": 13,
-     "ftAttempted": 23
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 57,
-     "started": 20,
-     "minutes": 1099.8,
-     "points": 431,
-     "rebounds": 180,
-     "assists": 136,
-     "steals": 25,
-     "blocks": 17,
-     "turnovers": 75,
-     "fgMade": 168,
-     "fgAttempted": 398,
-     "threeMade": 63,
-     "threeAttempted": 185,
-     "ftMade": 32,
-     "ftAttempted": 45
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 17,
-     "started": 0,
-     "minutes": 213.4,
-     "points": 74,
-     "rebounds": 30,
-     "assists": 15,
-     "steals": 1,
-     "blocks": 5,
-     "turnovers": 6,
-     "fgMade": 27,
-     "fgAttempted": 61,
-     "threeMade": 14,
-     "threeAttempted": 32,
-     "ftMade": 6,
-     "ftAttempted": 6
-    }
-   }
-  },
-  {
    "id": "nancepe01",
    "name": "Pete Nance",
    "number": "35",
@@ -754,21 +754,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png",
    "current": {
     "regular": {
-     "games": 13,
-     "started": 3,
-     "minutes": 262.6,
-     "points": 77,
-     "rebounds": 35,
-     "assists": 20,
+     "games": 14,
+     "started": 4,
+     "minutes": 292.2,
+     "points": 82,
+     "rebounds": 38,
+     "assists": 22,
      "steals": 4,
      "blocks": 4,
-     "turnovers": 8,
-     "fgMade": 27,
-     "fgAttempted": 59,
+     "turnovers": 10,
+     "fgMade": 29,
+     "fgAttempted": 65,
      "threeMade": 15,
-     "threeAttempted": 40,
-     "ftMade": 8,
-     "ftAttempted": 9
+     "threeAttempted": 44,
+     "ftMade": 9,
+     "ftAttempted": 10
     }
    },
    "lastFull": {
@@ -827,21 +827,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
    "current": {
     "regular": {
-     "games": 13,
+     "games": 14,
      "started": 1,
-     "minutes": 182.2,
-     "points": 95,
-     "rebounds": 10,
-     "assists": 7,
-     "steals": 10,
+     "minutes": 200.7,
+     "points": 104,
+     "rebounds": 11,
+     "assists": 8,
+     "steals": 11,
      "blocks": 0,
-     "turnovers": 5,
-     "fgMade": 32,
-     "fgAttempted": 79,
-     "threeMade": 21,
-     "threeAttempted": 52,
-     "ftMade": 10,
-     "ftAttempted": 14
+     "turnovers": 6,
+     "fgMade": 35,
+     "fgAttempted": 90,
+     "threeMade": 22,
+     "threeAttempted": 57,
+     "ftMade": 12,
+     "ftAttempted": 16
     }
    },
    "lastFull": {
@@ -900,17 +900,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277922.png",
    "current": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 2,
-     "minutes": 154.3,
-     "points": 19,
-     "rebounds": 31,
+     "minutes": 174.1,
+     "points": 25,
+     "rebounds": 39,
      "assists": 9,
-     "steals": 3,
+     "steals": 5,
      "blocks": 1,
-     "turnovers": 9,
-     "fgMade": 7,
-     "fgAttempted": 18,
+     "turnovers": 10,
+     "fgMade": 10,
+     "fgAttempted": 21,
      "threeMade": 0,
      "threeAttempted": 1,
      "ftMade": 5,
@@ -1063,9 +1063,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png",
    "current": {
     "regular": {
-     "games": 3,
+     "games": 4,
      "started": 0,
-     "minutes": 26.1,
+     "minutes": 27.4,
      "points": 18,
      "rebounds": 4,
      "assists": 2,
@@ -1116,11 +1116,11 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214989.png",
    "current": {
     "regular": {
-     "games": 3,
+     "games": 4,
      "started": 0,
-     "minutes": 13.4,
+     "minutes": 14.7,
      "points": 2,
-     "rebounds": 3,
+     "rebounds": 4,
      "assists": 1,
      "steals": 0,
      "blocks": 0,
@@ -1139,6 +1139,7 @@
   {
    "id": "joneska03",
    "name": "Kam Jones",
+   "number": "19",
    "position": "SG",
    "twoWay": true,
    "bio": {
@@ -1149,9 +1150,26 @@
     "college": "Marquette",
     "birthPlace": "Memphis, TN"
    },
-   "number": "19",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4697268.png",
-   "current": {},
+   "current": {
+    "regular": {
+     "games": 1,
+     "started": 0,
+     "minutes": 1.3,
+     "points": 2,
+     "rebounds": 0,
+     "assists": 1,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 1,
+     "fgAttempted": 1,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   },
    "lastFull": {
     "regular": {
      "games": 37,
