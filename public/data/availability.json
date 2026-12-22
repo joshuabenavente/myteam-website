@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:23:54.367Z",
+ "updatedAt": "2026-12-22T00:23:42.617Z",
  "teams": {
   "ATL": [
    {
@@ -82,13 +82,6 @@
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Egor Demin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (bruise)",
-    "returnDate": "2026-12-21"
    }
   ],
   "CHA": [
@@ -126,10 +119,10 @@
    },
    {
     "name": "Peyton Watson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back (soreness)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    }
   ],
   "DAL": [
@@ -355,9 +348,7 @@
    {
     "name": "Cameron Boozer",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-21"
+    "gameTimeDecision": false
    },
    {
     "name": "GG Jackson",
@@ -474,13 +465,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2026-12-25"
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Wrist (bruise)",
-    "returnDate": "2026-12-21"
    }
   ],
   "NOP": [
@@ -672,9 +656,9 @@
    {
     "name": "Collin Gillespie",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-21"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Dillon Brooks",
