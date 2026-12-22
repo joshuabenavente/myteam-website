@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:23:42.617Z",
+ "updatedAt": "2026-12-22T01:23:57.794Z",
  "teams": {
   "ATL": [
    {
@@ -136,9 +136,9 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-22"
+    "returnDate": "2026-12-23"
    },
    {
     "name": "Kyrie Irving",
@@ -166,6 +166,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
+    "returnDate": "2026-12-22"
+   },
+   {
+    "name": "Naji Marshall",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (stinger)",
     "returnDate": "2026-12-22"
    }
   ],
@@ -346,11 +353,6 @@
   ],
   "MEM": [
    {
-    "name": "Cameron Boozer",
-    "status": "Out",
-    "gameTimeDecision": false
-   },
-   {
     "name": "GG Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -384,13 +386,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-03"
-   },
-   {
-    "name": "Isaiah Stewart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2026-12-21"
    },
    {
     "name": "Lawson Lovering",
@@ -481,20 +476,6 @@
     "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Michael Porter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-21"
-   },
-   {
-    "name": "Trendon Watford",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-21"
    }
   ],
   "NYK": [
