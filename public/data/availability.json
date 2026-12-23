@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:23:50.674Z",
+ "updatedAt": "2026-12-23T15:23:51.709Z",
  "teams": {
   "ATL": [
    {
@@ -143,7 +143,7 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (sprain)",
     "returnDate": "2026-12-23"
    },
@@ -164,7 +164,7 @@
    {
     "name": "Tarik Biberovic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-23"
    }
@@ -189,7 +189,7 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
     "returnDate": "2026-12-23"
    },
@@ -203,23 +203,16 @@
   ],
   "GSW": [
    {
-    "name": "Al Horford",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
     "returnDate": "2026-12-23"
    },
    {
     "name": "Draymond Green",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Abdomen",
     "returnDate": "2026-12-23"
    },
@@ -245,9 +238,16 @@
     "returnDate": "2027-01-15"
    },
    {
+    "name": "Al Horford",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "Stephen Curry",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Elbow",
     "returnDate": "2026-12-23"
    }
@@ -561,7 +561,7 @@
    {
     "name": "Alex Caruso",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-23"
    },
@@ -587,18 +587,18 @@
     "returnDate": "2027-03-02"
    },
    {
-    "name": "Jaylin Williams",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Thomas Sorber",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
+   },
+   {
+    "name": "Jaylin Williams",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (spasms)",
+    "returnDate": "2026-12-23"
    }
   ],
   "ORL": [
@@ -811,13 +811,6 @@
   ],
   "TOR": [
    {
-    "name": "Jakob Poeltl",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Oblique (strain)",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -837,6 +830,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-28"
+   },
+   {
+    "name": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-23"
    }
   ],
   "UTA": [

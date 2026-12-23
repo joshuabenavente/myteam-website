@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-23T09:23:54.902Z",
+ "updatedAt": "2026-12-23T15:23:51.555Z",
  "teamGamesPlayed": {
   "regular": 28,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
    "current": {
     "regular": {
-     "games": 26,
-     "started": 26,
-     "minutes": 910.1,
-     "points": 692,
-     "rebounds": 178,
-     "assists": 200,
-     "steals": 57,
-     "blocks": 26,
-     "turnovers": 91,
-     "fgMade": 233,
-     "fgAttempted": 478,
-     "threeMade": 39,
-     "threeAttempted": 130,
-     "ftMade": 187,
-     "ftAttempted": 213
+     "games": 27,
+     "started": 27,
+     "minutes": 947.3,
+     "points": 721,
+     "rebounds": 186,
+     "assists": 207,
+     "steals": 58,
+     "blocks": 28,
+     "turnovers": 95,
+     "fgMade": 242,
+     "fgAttempted": 495,
+     "threeMade": 42,
+     "threeAttempted": 137,
+     "ftMade": 195,
+     "ftAttempted": 222
     }
    },
    "lastFull": {
@@ -77,6 +77,168 @@
      "threeAttempted": 92,
      "ftMade": 98,
      "ftAttempted": 120
+    }
+   }
+  },
+  {
+   "id": "risacza01",
+   "name": "Zaccharie Risacher",
+   "number": "10",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 8\"",
+    "weight": 200,
+    "birthDate": "2005-04-08",
+    "experience": 2,
+    "birthPlace": "Malaga, Spain"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png",
+   "current": {
+    "regular": {
+     "games": 28,
+     "started": 12,
+     "minutes": 682.5,
+     "points": 270,
+     "rebounds": 121,
+     "assists": 33,
+     "steals": 29,
+     "blocks": 24,
+     "turnovers": 24,
+     "fgMade": 110,
+     "fgAttempted": 224,
+     "threeMade": 29,
+     "threeAttempted": 96,
+     "ftMade": 21,
+     "ftAttempted": 32
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 67,
+     "started": 46,
+     "minutes": 1503.5,
+     "points": 641,
+     "rebounds": 257,
+     "assists": 76,
+     "steals": 59,
+     "blocks": 36,
+     "turnovers": 58,
+     "fgMade": 244,
+     "fgAttempted": 536,
+     "threeMade": 95,
+     "threeAttempted": 258,
+     "ftMade": 58,
+     "ftAttempted": 90
+    },
+    "playoffs": {
+     "games": 3,
+     "started": 0,
+     "minutes": 22.7,
+     "points": 11,
+     "rebounds": 9,
+     "assists": 0,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 5,
+     "fgAttempted": 14,
+     "threeMade": 1,
+     "threeAttempted": 5,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 25,
+     "started": 25,
+     "minutes": 612,
+     "points": 274,
+     "rebounds": 68,
+     "assists": 38,
+     "steals": 27,
+     "blocks": 13,
+     "turnovers": 20,
+     "fgMade": 109,
+     "fgAttempted": 238,
+     "threeMade": 32,
+     "threeAttempted": 107,
+     "ftMade": 24,
+     "ftAttempted": 34
+    }
+   }
+  },
+  {
+   "id": "gaffoda01",
+   "name": "Daniel Gafford",
+   "number": "21",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 10\"",
+    "weight": 265,
+    "birthDate": "1998-10-01",
+    "experience": 7,
+    "college": "Arkansas",
+    "birthPlace": "El Dorado, AR"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+   "current": {
+    "regular": {
+     "games": 28,
+     "started": 28,
+     "minutes": 676.7,
+     "points": 293,
+     "rebounds": 178,
+     "assists": 58,
+     "steals": 28,
+     "blocks": 41,
+     "turnovers": 39,
+     "fgMade": 118,
+     "fgAttempted": 171,
+     "threeMade": 10,
+     "threeAttempted": 12,
+     "ftMade": 47,
+     "ftAttempted": 76
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 55,
+     "started": 44,
+     "minutes": 1195.1,
+     "points": 524,
+     "rebounds": 378,
+     "assists": 58,
+     "steals": 42,
+     "blocks": 69,
+     "turnovers": 63,
+     "fgMade": 207,
+     "fgAttempted": 316,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 110,
+     "ftAttempted": 161
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 17,
+     "started": 13,
+     "minutes": 372.2,
+     "points": 145,
+     "rebounds": 104,
+     "assists": 22,
+     "steals": 15,
+     "blocks": 25,
+     "turnovers": 27,
+     "fgMade": 54,
+     "fgAttempted": 88,
+     "threeMade": 0,
+     "threeAttempted": 0,
+     "ftMade": 37,
+     "ftAttempted": 47
     }
    }
   },
@@ -154,168 +316,6 @@
    }
   },
   {
-   "id": "risacza01",
-   "name": "Zaccharie Risacher",
-   "number": "10",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 8\"",
-    "weight": 200,
-    "birthDate": "2005-04-08",
-    "experience": 2,
-    "birthPlace": "Malaga, Spain"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png",
-   "current": {
-    "regular": {
-     "games": 27,
-     "started": 11,
-     "minutes": 653,
-     "points": 250,
-     "rebounds": 119,
-     "assists": 31,
-     "steals": 28,
-     "blocks": 21,
-     "turnovers": 24,
-     "fgMade": 102,
-     "fgAttempted": 210,
-     "threeMade": 27,
-     "threeAttempted": 91,
-     "ftMade": 19,
-     "ftAttempted": 30
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 67,
-     "started": 46,
-     "minutes": 1503.5,
-     "points": 641,
-     "rebounds": 257,
-     "assists": 76,
-     "steals": 59,
-     "blocks": 36,
-     "turnovers": 58,
-     "fgMade": 244,
-     "fgAttempted": 536,
-     "threeMade": 95,
-     "threeAttempted": 258,
-     "ftMade": 58,
-     "ftAttempted": 90
-    },
-    "playoffs": {
-     "games": 3,
-     "started": 0,
-     "minutes": 22.7,
-     "points": 11,
-     "rebounds": 9,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 5,
-     "fgAttempted": 14,
-     "threeMade": 1,
-     "threeAttempted": 5,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 25,
-     "started": 25,
-     "minutes": 612,
-     "points": 274,
-     "rebounds": 68,
-     "assists": 38,
-     "steals": 27,
-     "blocks": 13,
-     "turnovers": 20,
-     "fgMade": 109,
-     "fgAttempted": 238,
-     "threeMade": 32,
-     "threeAttempted": 107,
-     "ftMade": 24,
-     "ftAttempted": 34
-    }
-   }
-  },
-  {
-   "id": "gaffoda01",
-   "name": "Daniel Gafford",
-   "number": "21",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 10\"",
-    "weight": 265,
-    "birthDate": "1998-10-01",
-    "experience": 7,
-    "college": "Arkansas",
-    "birthPlace": "El Dorado, AR"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
-   "current": {
-    "regular": {
-     "games": 27,
-     "started": 27,
-     "minutes": 644,
-     "points": 280,
-     "rebounds": 165,
-     "assists": 52,
-     "steals": 27,
-     "blocks": 40,
-     "turnovers": 36,
-     "fgMade": 113,
-     "fgAttempted": 165,
-     "threeMade": 9,
-     "threeAttempted": 11,
-     "ftMade": 45,
-     "ftAttempted": 73
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 55,
-     "started": 44,
-     "minutes": 1195.1,
-     "points": 524,
-     "rebounds": 378,
-     "assists": 58,
-     "steals": 42,
-     "blocks": 69,
-     "turnovers": 63,
-     "fgMade": 207,
-     "fgAttempted": 316,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 110,
-     "ftAttempted": 161
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 17,
-     "started": 13,
-     "minutes": 372.2,
-     "points": 145,
-     "rebounds": 104,
-     "assists": 22,
-     "steals": 15,
-     "blocks": 25,
-     "turnovers": 27,
-     "fgMade": 54,
-     "fgAttempted": 88,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 37,
-     "ftAttempted": 47
-    }
-   }
-  },
-  {
    "id": "irvinky01",
    "name": "Kyrie Irving",
    "number": "11",
@@ -369,19 +369,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png",
    "current": {
     "regular": {
-     "games": 24,
+     "games": 25,
      "started": 2,
-     "minutes": 552.9,
-     "points": 251,
+     "minutes": 565.1,
+     "points": 254,
      "rebounds": 61,
-     "assists": 70,
-     "steals": 38,
+     "assists": 71,
+     "steals": 39,
      "blocks": 2,
-     "turnovers": 37,
-     "fgMade": 93,
-     "fgAttempted": 207,
-     "threeMade": 22,
-     "threeAttempted": 77,
+     "turnovers": 39,
+     "fgMade": 94,
+     "fgAttempted": 208,
+     "threeMade": 23,
+     "threeAttempted": 78,
      "ftMade": 43,
      "ftAttempted": 56
     }
@@ -442,21 +442,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
    "current": {
     "regular": {
-     "games": 26,
-     "started": 3,
-     "minutes": 486.1,
-     "points": 176,
-     "rebounds": 128,
-     "assists": 41,
+     "games": 27,
+     "started": 4,
+     "minutes": 517.6,
+     "points": 192,
+     "rebounds": 141,
+     "assists": 43,
      "steals": 18,
-     "blocks": 9,
+     "blocks": 10,
      "turnovers": 30,
-     "fgMade": 70,
-     "fgAttempted": 160,
+     "fgMade": 77,
+     "fgAttempted": 170,
      "threeMade": 5,
      "threeAttempted": 28,
-     "ftMade": 31,
-     "ftAttempted": 41
+     "ftMade": 33,
+     "ftAttempted": 45
     }
    },
    "lastFull": {},
@@ -479,19 +479,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png",
    "current": {
     "regular": {
-     "games": 20,
-     "started": 17,
-     "minutes": 460.5,
-     "points": 129,
-     "rebounds": 68,
-     "assists": 57,
-     "steals": 25,
-     "blocks": 4,
-     "turnovers": 14,
-     "fgMade": 49,
-     "fgAttempted": 108,
-     "threeMade": 24,
-     "threeAttempted": 60,
+     "games": 21,
+     "started": 18,
+     "minutes": 486.3,
+     "points": 145,
+     "rebounds": 69,
+     "assists": 61,
+     "steals": 26,
+     "blocks": 5,
+     "turnovers": 16,
+     "fgMade": 55,
+     "fgAttempted": 122,
+     "threeMade": 28,
+     "threeAttempted": 68,
      "ftMade": 7,
      "ftAttempted": 8
     }
@@ -552,19 +552,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png",
    "current": {
     "regular": {
-     "games": 26,
+     "games": 27,
      "started": 0,
-     "minutes": 428.9,
-     "points": 197,
-     "rebounds": 55,
-     "assists": 73,
+     "minutes": 445.6,
+     "points": 200,
+     "rebounds": 56,
+     "assists": 78,
      "steals": 14,
      "blocks": 4,
-     "turnovers": 37,
-     "fgMade": 65,
-     "fgAttempted": 144,
-     "threeMade": 34,
-     "threeAttempted": 86,
+     "turnovers": 39,
+     "fgMade": 66,
+     "fgAttempted": 149,
+     "threeMade": 35,
+     "threeAttempted": 90,
      "ftMade": 33,
      "ftAttempted": 39
     }
@@ -625,19 +625,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432582.png",
    "current": {
     "regular": {
-     "games": 24,
+     "games": 25,
      "started": 8,
-     "minutes": 384.3,
-     "points": 139,
-     "rebounds": 55,
-     "assists": 19,
+     "minutes": 414.4,
+     "points": 161,
+     "rebounds": 57,
+     "assists": 22,
      "steals": 9,
      "blocks": 9,
-     "turnovers": 20,
-     "fgMade": 48,
-     "fgAttempted": 119,
-     "threeMade": 30,
-     "threeAttempted": 87,
+     "turnovers": 21,
+     "fgMade": 56,
+     "fgAttempted": 133,
+     "threeMade": 36,
+     "threeAttempted": 98,
      "ftMade": 13,
      "ftAttempted": 14
     }
@@ -698,21 +698,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png",
    "current": {
     "regular": {
-     "games": 18,
+     "games": 19,
      "started": 1,
-     "minutes": 296.8,
-     "points": 133,
-     "rebounds": 64,
-     "assists": 23,
-     "steals": 9,
-     "blocks": 3,
+     "minutes": 315.8,
+     "points": 139,
+     "rebounds": 67,
+     "assists": 26,
+     "steals": 10,
+     "blocks": 4,
      "turnovers": 18,
-     "fgMade": 50,
-     "fgAttempted": 99,
+     "fgMade": 52,
+     "fgAttempted": 105,
      "threeMade": 17,
-     "threeAttempted": 46,
-     "ftMade": 16,
-     "ftAttempted": 20
+     "threeAttempted": 50,
+     "ftMade": 18,
+     "ftAttempted": 24
     }
    },
    "lastFull": {
@@ -861,15 +861,15 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701208.png",
    "current": {
     "regular": {
-     "games": 16,
+     "games": 17,
      "started": 0,
-     "minutes": 75.6,
+     "minutes": 81.1,
      "points": 20,
-     "rebounds": 24,
+     "rebounds": 29,
      "assists": 2,
      "steals": 1,
-     "blocks": 3,
-     "turnovers": 2,
+     "blocks": 4,
+     "turnovers": 4,
      "fgMade": 7,
      "fgAttempted": 15,
      "threeMade": 0,
