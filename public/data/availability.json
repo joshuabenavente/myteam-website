@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:23:55.240Z",
+ "updatedAt": "2026-12-23T20:23:51.124Z",
  "teams": {
   "ATL": [
    {
@@ -21,7 +21,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Henri Veesaar",
@@ -35,7 +35,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Mouhamed Gueye",
@@ -326,6 +326,13 @@
     "returnDate": "2026-12-23"
    },
    {
+    "name": "Kelly Oubre Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-23"
+   },
+   {
     "name": "T.J. McConnell",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -487,7 +494,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-25"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Terrence Shannon Jr.",
@@ -510,7 +517,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Karlo Matkovic",
@@ -554,7 +561,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-25"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Jalen Brunson",
@@ -575,9 +582,9 @@
    {
     "name": "Alex Caruso",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-25"
    },
    {
     "name": "Cason Wallace",
@@ -601,18 +608,18 @@
     "returnDate": "2027-03-02"
    },
    {
+    "name": "Jaylin Williams",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-25"
+   },
+   {
     "name": "Thomas Sorber",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
-   },
-   {
-    "name": "Jaylin Williams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-23"
    }
   ],
   "ORL": [
@@ -880,14 +887,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Josh Green",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-30"
    }
   ],
   "WAS": [
