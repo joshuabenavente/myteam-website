@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:23:54.885Z",
+ "updatedAt": "2026-12-23T19:23:55.240Z",
  "teams": {
   "ATL": [
    {
@@ -196,9 +196,9 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Taurean Prince",
@@ -455,9 +455,9 @@
    {
     "name": "Tyler Herro",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Back (spasms)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Nate Ament",
@@ -742,6 +742,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Ja Morant",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Nose (bruise)",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -754,13 +761,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Ja Morant",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Nose (bruise)",
-    "returnDate": "2026-12-23"
    },
    {
     "name": "Robert Williams III",
@@ -864,6 +864,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Oblique (strain)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
     "returnDate": "2026-12-23"
    }
   ],
