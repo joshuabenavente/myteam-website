@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T22:23:40.733Z",
+ "updatedAt": "2026-12-23T23:23:44.048Z",
  "teams": {
   "ATL": [
    {
@@ -130,13 +130,6 @@
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2027-01-06"
-   },
-   {
-    "name": "Peyton Watson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-23"
    }
   ],
   "DAL": [
@@ -273,20 +266,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Marcus Smart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Tari Eason",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Toe",
-    "returnDate": "2026-12-23"
    }
   ],
   "IND": [
@@ -569,13 +548,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Jalen Brunson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (soreness)",
-    "returnDate": "2026-12-23"
    }
   ],
   "OKC": [
@@ -701,13 +673,6 @@
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2026-12-25"
-   },
-   {
-    "name": "Rayan Rupert",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-23"
    }
   ],
   "PHX": [
@@ -779,9 +744,7 @@
    {
     "name": "Robert Williams III",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-23"
+    "gameTimeDecision": false
    }
   ],
   "SAC": [
@@ -892,6 +855,13 @@
   ],
   "WAS": [
    {
+    "name": "Anthony Davis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Jamir Watkins",
     "status": "Out",
     "gameTimeDecision": false,
@@ -911,13 +881,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Anthony Davis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-23"
    }
   ]
  }
