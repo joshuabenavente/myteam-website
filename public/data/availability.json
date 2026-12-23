@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:23:51.124Z",
+ "updatedAt": "2026-12-23T21:23:46.803Z",
  "teams": {
   "ATL": [
    {
@@ -150,9 +150,9 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Kyrie Irving",
@@ -173,6 +173,13 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Naji Marshall",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder",
     "returnDate": "2026-12-23"
    }
   ],
@@ -212,9 +219,9 @@
    {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-25"
    },
    {
     "name": "Draymond Green",
@@ -245,10 +252,10 @@
     "returnDate": "2027-01-15"
    },
    {
-    "name": "Al Horford",
+    "name": "Charles Bassey",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back",
+    "reason": "Illness",
     "returnDate": "2026-12-23"
    },
    {
@@ -793,25 +800,11 @@
     "returnDate": "2026-12-27"
    },
    {
-    "name": "Daeqwon Plowden",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (soreness)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Domantas Sabonis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh (soreness)",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Leaky Black",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-27"
    }
   ],
   "SAS": [
