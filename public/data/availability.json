@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T00:23:49.621Z",
+ "updatedAt": "2026-12-23T01:24:15.534Z",
  "teams": {
   "ATL": [
    {
@@ -186,10 +186,10 @@
   "DEN": [
    {
     "name": "Trevon Brazile",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-25"
    }
   ],
   "DET": [
@@ -213,13 +213,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "John Collins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-22"
    }
   ],
   "GSW": [
@@ -370,6 +363,13 @@
     "returnDate": "2026-12-31"
    },
    {
+    "name": "Isaiah Jackson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
@@ -377,18 +377,11 @@
     "returnDate": "2027-03-02"
    },
    {
-    "name": "Darius Garland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Isaiah Jackson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-23"
+    "name": "Keaton Wagler",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2026-12-26"
    }
   ],
   "LAL": [
@@ -719,11 +712,18 @@
     "returnDate": "2026-12-23"
    },
    {
+    "name": "Dillon Brooks",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (strain)",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Koa Peat",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-23"
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Mark Williams",
@@ -731,13 +731,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Dillon Brooks",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (strain)",
-    "returnDate": "2026-12-23"
    }
   ],
   "POR": [
@@ -788,8 +781,29 @@
    {
     "name": "Keegan Murray",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Daeqwon Plowden",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder (soreness)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Domantas Sabonis",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thigh (soreness)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Leaky Black",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
     "returnDate": "2026-12-23"
    }
   ],
