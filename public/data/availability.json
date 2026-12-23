@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:23:51.709Z",
+ "updatedAt": "2026-12-23T17:23:48.700Z",
  "teams": {
   "ATL": [
    {
@@ -47,6 +47,13 @@
   ],
   "BOS": [
    {
+    "name": "Amari Williams",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Teeth (surgery)",
+    "returnDate": "2026-12-25"
+   },
+   {
     "name": "Neemias Queta",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -61,13 +68,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-27"
-   },
-   {
-    "name": "Day'Ron Sharpe",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip",
-    "returnDate": "2026-12-23"
    }
   ],
   "CHA": [
@@ -90,9 +90,9 @@
    {
     "name": "Caleb Wilson",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hand",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Jalen Smith",
@@ -105,7 +105,14 @@
     "name": "Noa Essengue",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Hip",
+    "reason": "Hip (bruise)",
+    "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Patrick Williams",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-23"
    }
   ],
@@ -483,17 +490,17 @@
     "returnDate": "2026-12-25"
    },
    {
+    "name": "Terrence Shannon Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-25"
+   },
+   {
     "name": "Bones Hyland",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Terrence Shannon Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Wrist (bruise)",
     "returnDate": "2026-12-23"
    }
   ],

@@ -636,7 +636,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -651,7 +651,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -666,7 +666,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -681,7 +681,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -696,7 +696,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -711,7 +711,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -726,7 +726,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -741,7 +741,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -756,7 +756,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -779,6 +779,11 @@
      "name": "Peacock",
      "scope": "national",
      "kind": "tv"
+    },
+    {
+     "name": "TV 64/DAZN-CHA",
+     "scope": "local",
+     "kind": "tv"
     }
    ]
   },
@@ -791,7 +796,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -806,7 +811,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -821,7 +826,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -836,7 +841,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -856,7 +861,7 @@
      "kind": "tv"
     },
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -872,7 +877,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -887,7 +892,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -905,6 +910,11 @@
      "name": "Prime Video",
      "scope": "national",
      "kind": "tv"
+    },
+    {
+     "name": "TV 64/DAZN-CHA",
+     "scope": "local",
+     "kind": "tv"
     }
    ]
   },
@@ -917,7 +927,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -932,7 +942,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -947,7 +957,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -962,7 +972,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -979,6 +989,11 @@
     {
      "name": "Prime Video",
      "scope": "national",
+     "kind": "tv"
+    },
+    {
+     "name": "TV 64/DAZN-CHA",
+     "scope": "local",
      "kind": "tv"
     }
    ]
@@ -1000,6 +1015,11 @@
      "name": "Peacock",
      "scope": "national",
      "kind": "tv"
+    },
+    {
+     "name": "TV 64/DAZN-CHA",
+     "scope": "local",
+     "kind": "tv"
     }
    ]
   },
@@ -1012,7 +1032,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1027,7 +1047,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1042,7 +1062,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1057,7 +1077,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1072,7 +1092,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1087,7 +1107,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1110,6 +1130,11 @@
      "name": "NBC Sports Network",
      "scope": "national",
      "kind": "tv"
+    },
+    {
+     "name": "TV 64/DAZN-CHA",
+     "scope": "local",
+     "kind": "tv"
     }
    ]
   },
@@ -1122,7 +1147,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1137,7 +1162,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1152,7 +1177,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1167,7 +1192,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1182,7 +1207,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1197,7 +1222,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1212,7 +1237,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1227,7 +1252,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1247,7 +1272,7 @@
      "kind": "tv"
     },
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1262,7 +1287,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1277,7 +1302,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1292,7 +1317,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1307,7 +1332,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1322,7 +1347,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1337,7 +1362,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1352,7 +1377,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1367,7 +1392,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "TV 64/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
@@ -1382,7 +1407,7 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "DAZN-CHA",
+     "name": "WSOC 9/DAZN-CHA",
      "scope": "local",
      "kind": "tv"
     }
