@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:23:48.700Z",
+ "updatedAt": "2026-12-23T18:23:54.885Z",
  "teams": {
   "ATL": [
    {
@@ -118,18 +118,18 @@
   ],
   "CLE": [
    {
+    "name": "Jaylon Tyson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-31"
+   },
+   {
     "name": "Nae'Qwan Tomlin",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2027-01-06"
-   },
-   {
-    "name": "Jaylon Tyson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-23"
    },
    {
     "name": "Peyton Watson",
@@ -515,9 +515,16 @@
    {
     "name": "Karlo Matkovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Achilles (soreness)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Zion Williamson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-26"
    }
   ],
   "NYK": [
@@ -631,6 +638,13 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Jase Richardson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Concussion",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Jonathan Isaac",
     "status": "Out",
     "gameTimeDecision": false,
@@ -710,6 +724,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
+   },
+   {
+    "name": "Miles Bridges",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-23"
    }
   ],
   "POR": [
@@ -883,6 +904,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Anthony Davis",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-23"
    }
   ]
  }
