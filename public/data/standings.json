@@ -189,24 +189,24 @@
    "abbr": "IND",
    "conference": "East",
    "division": "Central",
-   "wins": 12,
+   "wins": 13,
    "losses": 17,
    "divisionRank": 4,
    "conferenceRank": 10,
-   "divisionGamesBehind": 4.5,
+   "divisionGamesBehind": 4,
    "home": {
     "wins": 6,
     "losses": 8
    },
    "road": {
-    "wins": 6,
+    "wins": 7,
     "losses": 9
    },
    "lastTen": {
-    "wins": 6,
-    "losses": 4
+    "wins": 7,
+    "losses": 3
    },
-   "streak": "L1"
+   "streak": "W1"
   },
   "MIL": {
    "abbr": "MIL",
@@ -512,13 +512,13 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 15,
-   "losses": 14,
+   "losses": 15,
    "divisionRank": 3,
    "conferenceRank": 11,
-   "divisionGamesBehind": 8,
+   "divisionGamesBehind": 8.5,
    "home": {
     "wins": 7,
-    "losses": 8
+    "losses": 9
    },
    "road": {
     "wins": 8,
@@ -528,7 +528,7 @@
     "wins": 6,
     "losses": 4
    },
-   "streak": "W5"
+   "streak": "L1"
   },
   "LAC": {
    "abbr": "LAC",
