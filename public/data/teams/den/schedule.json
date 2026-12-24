@@ -576,7 +576,11 @@
    "startUtc": "2026-12-24T03:00:00Z",
    "home": false,
    "opponent": "LAL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "Prime Video",
