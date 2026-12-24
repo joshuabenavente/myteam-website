@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:23:44.048Z",
+ "updatedAt": "2026-12-24T00:23:54.933Z",
  "teams": {
   "ATL": [
    {
@@ -52,13 +52,6 @@
     "gameTimeDecision": false,
     "reason": "Teeth (surgery)",
     "returnDate": "2026-12-25"
-   },
-   {
-    "name": "Neemias Queta",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (bruise)",
-    "returnDate": "2026-12-23"
    }
   ],
   "BKN": [
@@ -103,17 +96,17 @@
    },
    {
     "name": "Noa Essengue",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hip (bruise)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Patrick Williams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hamstring (soreness)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    }
   ],
   "CLE": [
@@ -167,6 +160,13 @@
     "gameTimeDecision": true,
     "reason": "Heel (inflammation)",
     "returnDate": "2026-12-23"
+   },
+   {
+    "name": "Tobi Lawal",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Naji Marshall",
@@ -402,20 +402,6 @@
     "returnDate": "2027-01-03"
    },
    {
-    "name": "Cedric Coward",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Neck",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Jaylen Wells",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Neck (soreness)",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Lawson Lovering",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -446,18 +432,18 @@
     "returnDate": "2027-01-12"
    },
    {
+    "name": "Nate Ament",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Tyler Herro",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Back (spasms)",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Nate Ament",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-23"
    }
   ],
   "MIN": [
@@ -488,13 +474,6 @@
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-25"
-   },
-   {
-    "name": "Bones Hyland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
    }
   ],
   "NOP": [
@@ -740,11 +719,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Robert Williams III",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
    }
   ],
   "SAC": [
@@ -802,6 +776,20 @@
   ],
   "TOR": [
    {
+    "name": "Jakob Poeltl",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Oblique (strain)",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -821,20 +809,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Oblique (strain)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Jamison Battle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-23"
    }
   ],
   "UTA": [
