@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:23:45.262Z",
+ "updatedAt": "2026-12-24T23:23:42.620Z",
  "teams": {
   "ATL": [
    {
@@ -427,6 +427,20 @@
     "returnDate": "2027-01-18"
    },
    {
+    "name": "Bones Hyland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Donte DiVincenzo",
+    "status": "Out",
+    "gameTimeDecision": true,
+    "reason": "Achilles (surgery)",
+    "returnDate": "2026-12-25"
+   },
+   {
     "name": "Joan Beringer",
     "status": "Out",
     "gameTimeDecision": false,
@@ -435,9 +449,16 @@
    },
    {
     "name": "Terrence Shannon Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Jonathan Kuminga",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Wrist (bruise)",
+    "reason": "Foot",
     "returnDate": "2026-12-25"
    }
   ],
