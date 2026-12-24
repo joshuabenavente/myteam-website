@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:24:12.318Z",
+ "updatedAt": "2026-12-24T02:23:45.034Z",
  "teams": {
   "ATL": [
    {
@@ -76,6 +76,20 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Concussion",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Coby White",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Grayson Allen",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
     "returnDate": "2026-12-26"
    }
   ],
@@ -328,13 +342,6 @@
     "returnDate": "2026-12-26"
    }
   ],
-  "LAL": [
-   {
-    "name": "Adou Thiero",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
-   }
-  ],
   "MEM": [
    {
     "name": "GG Jackson",
@@ -548,6 +555,13 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
+   },
+   {
+    "name": "Bennett Stirtz",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Face",
+    "returnDate": "2026-12-23"
    }
   ],
   "ORL": [

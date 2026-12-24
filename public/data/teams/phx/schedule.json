@@ -712,7 +712,11 @@
    "startUtc": "2026-12-24T02:00:00Z",
    "home": true,
    "opponent": "IND",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "3TV / AZFS",
