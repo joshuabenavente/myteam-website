@@ -607,7 +607,11 @@
    "startUtc": "2026-12-24T01:00:00Z",
    "home": true,
    "opponent": "TOR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "ABC24/DAZN-MEM",

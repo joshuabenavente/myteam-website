@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T00:23:54.933Z",
+ "updatedAt": "2026-12-24T01:24:12.318Z",
  "teams": {
   "ATL": [
    {
@@ -277,6 +277,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Braden Smith",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "Quenton Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -289,41 +296,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
-   },
-   {
-    "name": "Braden Smith",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Ivica Zubac",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Johnny Furphy",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Kelly Oubre Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-23"
    }
   ],
   "LAC": [
@@ -360,9 +332,7 @@
    {
     "name": "Adou Thiero",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Face (bruise)",
-    "returnDate": "2026-12-23"
+    "gameTimeDecision": false
    }
   ],
   "MEM": [
@@ -658,23 +628,23 @@
    {
     "name": "Collin Gillespie",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Dillon Brooks",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (strain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Koa Peat",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Mark Williams",
@@ -682,13 +652,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-02-03"
-   },
-   {
-    "name": "Miles Bridges",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-23"
    }
   ],
   "POR": [
@@ -734,7 +697,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Leaky Black",

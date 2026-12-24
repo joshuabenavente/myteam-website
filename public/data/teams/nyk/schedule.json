@@ -622,7 +622,11 @@
    "startUtc": "2026-12-24T00:30:00Z",
    "home": true,
    "opponent": "UTA",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MSG / DAZN",

@@ -652,7 +652,11 @@
    "startUtc": "2026-12-24T00:30:00Z",
    "home": false,
    "opponent": "BKN",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "Fox News 29 San Antonio/DAZN-SAS",
