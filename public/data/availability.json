@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:23:45.034Z",
+ "updatedAt": "2026-12-24T03:23:52.447Z",
  "teams": {
   "ATL": [
    {
@@ -162,6 +162,13 @@
     "returnDate": "2026-12-26"
    },
    {
+    "name": "Naji Marshall",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Shoulder (stinger)",
+    "returnDate": "2026-12-26"
+   },
+   {
     "name": "P.J. Washington",
     "status": "Out",
     "gameTimeDecision": false,
@@ -171,9 +178,9 @@
    {
     "name": "Tarik Biberovic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-23"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Tobi Lawal",
@@ -181,13 +188,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Naji Marshall",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-23"
    }
   ],
   "DEN": [
@@ -231,13 +231,6 @@
     "returnDate": "2026-12-25"
    },
    {
-    "name": "Draymond Green",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Abdomen",
-    "returnDate": "2026-12-23"
-   },
-   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -257,20 +250,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Charles Bassey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-23"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow",
-    "returnDate": "2026-12-23"
    }
   ],
   "HOU": [
@@ -555,13 +534,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
-   },
-   {
-    "name": "Bennett Stirtz",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Face",
-    "returnDate": "2026-12-23"
    }
   ],
   "ORL": [
