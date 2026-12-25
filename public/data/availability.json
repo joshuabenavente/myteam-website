@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:23:54.134Z",
+ "updatedAt": "2026-12-25T22:23:41.800Z",
  "teams": {
   "ATL": [
    {
@@ -792,7 +792,7 @@
    {
     "name": "Trayce Jackson-Davis",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-28"
    },
@@ -840,13 +840,20 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Anthony Davis",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back (soreness)",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Kyshawn George",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin (soreness)",
     "returnDate": "2026-12-26"
    }
   ]
