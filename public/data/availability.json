@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:23:45.916Z",
+ "updatedAt": "2026-12-25T01:23:56.738Z",
  "teams": {
   "ATL": [
    {
@@ -199,11 +199,18 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Spencer Jones",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Trevon Brazile",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-25"
+    "returnDate": "2026-12-27"
    }
   ],
   "DET": [
@@ -233,8 +240,15 @@
    {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": true,
+    "reason": "Abdomen",
     "returnDate": "2026-12-25"
    },
    {
@@ -257,6 +271,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
+   },
+   {
+    "name": "Stephen Curry",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Elbow",
+    "returnDate": "2026-12-25"
    }
   ],
   "HOU": [
@@ -338,10 +359,10 @@
   "LAL": [
    {
     "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Quadriceps (bruise)",
-    "returnDate": "2026-12-25"
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Quadriceps",
+    "returnDate": "2026-12-27"
    }
   ],
   "MEM": [
@@ -631,6 +652,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Adem Bona",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (soreness)",
+    "returnDate": "2026-12-25"
    },
    {
     "name": "LeBron James",
