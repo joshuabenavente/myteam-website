@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:23:40.662Z",
+ "updatedAt": "2026-12-25T17:23:43.924Z",
  "teams": {
   "ATL": [
    {
@@ -328,13 +328,6 @@
     "returnDate": "2026-12-31"
    },
    {
-    "name": "Isaiah Jackson",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-26"
-   },
-   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
@@ -346,6 +339,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle",
+    "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Isaiah Jackson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
     "returnDate": "2026-12-26"
    },
    {
