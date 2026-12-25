@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:23:41.800Z",
+ "updatedAt": "2026-12-25T23:23:50.888Z",
  "teams": {
   "ATL": [
    {
@@ -65,6 +65,13 @@
   ],
   "CHA": [
    {
+    "name": "Coby White",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Kon Knueppel",
     "status": "Out",
     "gameTimeDecision": false,
@@ -72,24 +79,17 @@
     "returnDate": "2026-12-29"
    },
    {
-    "name": "Coby White",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin",
-    "returnDate": "2026-12-26"
+    "name": "Moussa Diabate",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Concussion",
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Grayson Allen",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Moussa Diabate",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Concussion",
+    "reason": "Knee (inflammation)",
     "returnDate": "2026-12-26"
    }
   ],
@@ -104,9 +104,9 @@
    {
     "name": "Jalen Smith",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Noa Essengue",
@@ -231,9 +231,9 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-27"
    },
    {
     "name": "Taurean Prince",
@@ -501,9 +501,9 @@
    {
     "name": "Bennedict Mathurin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (plantar fasciitis)",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-26"
    },
    {
     "name": "Karlo Matkovic",
@@ -705,13 +705,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Ja Morant",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Nose (bruise)",
-    "returnDate": "2026-12-26"
    }
   ],
   "SAC": [
