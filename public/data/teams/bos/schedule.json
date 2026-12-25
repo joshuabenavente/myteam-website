@@ -633,7 +633,11 @@
    "startUtc": "2026-12-25T19:30:00Z",
    "home": true,
    "opponent": "MIA",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "ABC",
