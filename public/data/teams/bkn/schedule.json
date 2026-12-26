@@ -586,7 +586,11 @@
    "startUtc": "2026-12-26T23:00:00Z",
    "home": true,
    "opponent": "NOP",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "YES / DAZN",

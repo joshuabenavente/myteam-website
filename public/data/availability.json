@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:24:05.671Z",
+ "updatedAt": "2026-12-26T23:23:43.578Z",
  "teams": {
   "ATL": [
    {
@@ -65,20 +65,6 @@
   ],
   "CHA": [
    {
-    "name": "Coby White",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Grayson Allen",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Kon Knueppel",
     "status": "Out",
     "gameTimeDecision": false,
@@ -86,9 +72,23 @@
     "returnDate": "2026-12-29"
    },
    {
+    "name": "Coby White",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Grayson Allen",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (inflammation)",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Moussa Diabate",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Concussion",
     "returnDate": "2026-12-27"
    }
@@ -167,20 +167,6 @@
     "gameTimeDecision": false,
     "reason": "Finger (sprain)",
     "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Tarik Biberovic",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Heel (inflammation)",
-    "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Naji Marshall",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder (stinger)",
-    "returnDate": "2026-12-26"
    },
    {
     "name": "Tobi Lawal",
@@ -399,9 +385,16 @@
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen (soreness)",
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Myles Turner",
@@ -411,17 +404,17 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Tyler Herro",
+    "name": "Ousmane Dieng",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Back (spasms)",
-    "returnDate": "2026-12-27"
+    "gameTimeDecision": false,
+    "reason": "Finger (fracture)",
+    "returnDate": "2026-12-29"
    },
    {
-    "name": "Nate Ament",
+    "name": "Kel'el Ware",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back",
+    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -707,6 +700,13 @@
     "gameTimeDecision": true,
     "reason": "Lower Leg",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Victor Wembanyama",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-27"
    }
   ],
   "TOR": [
@@ -716,6 +716,13 @@
     "gameTimeDecision": true,
     "reason": "Oblique (strain)",
     "returnDate": "2026-12-26"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Kawhi Leonard",
@@ -737,13 +744,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Jamison Battle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-26"
    }
   ],
   "UTA": [
@@ -771,13 +771,6 @@
   ],
   "WAS": [
    {
-    "name": "Anthony Davis",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Jamir Watkins",
     "status": "Out",
     "gameTimeDecision": false,
@@ -792,17 +785,24 @@
     "returnDate": "2027-02-25"
    },
    {
-    "name": "Kyshawn George",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Tristan Vukcevic",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Anthony Davis",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Kyshawn George",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin (soreness)",
     "returnDate": "2026-12-27"
    }
   ]
