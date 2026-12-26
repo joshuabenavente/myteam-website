@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T01:24:04.276Z",
+ "updatedAt": "2026-12-26T02:24:07.671Z",
  "teams": {
   "ATL": [
    {
@@ -252,13 +252,6 @@
     "returnDate": "2026-12-27"
    },
    {
-    "name": "Draymond Green",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Abdomen",
-    "returnDate": "2026-12-25"
-   },
-   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -278,13 +271,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow",
-    "returnDate": "2026-12-25"
    }
   ],
   "HOU": [
@@ -335,32 +321,25 @@
     "returnDate": "2026-12-31"
    },
    {
+    "name": "Darius Garland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Isaiah Jackson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Darius Garland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Isaiah Jackson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-26"
-   },
-   {
-    "name": "Keaton Wagler",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-26"
    }
   ],
   "LAL": [
