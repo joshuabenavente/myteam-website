@@ -615,7 +615,11 @@
    "startUtc": "2026-12-26T18:00:00Z",
    "home": true,
    "opponent": "POR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MNMT/Monumental+",
