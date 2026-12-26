@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:24:07.671Z",
+ "updatedAt": "2026-12-26T03:23:51.626Z",
  "teams": {
   "ATL": [
    {
@@ -307,9 +307,7 @@
    {
     "name": "Braden Smith",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-26"
+    "gameTimeDecision": false
    }
   ],
   "LAC": [
@@ -448,6 +446,13 @@
     "returnDate": "2026-12-27"
    },
    {
+    "name": "Jaylen Clark",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (soreness)",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Joan Beringer",
     "status": "Out",
     "gameTimeDecision": false,
@@ -489,21 +494,21 @@
    {
     "name": "Landry Shamet",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf",
     "returnDate": "2026-12-27"
    },
    {
     "name": "Miles McBride",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Groin",
     "returnDate": "2026-12-27"
    },
    {
     "name": "Mohamed Diawara",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (strain)",
     "returnDate": "2026-12-27"
    }
