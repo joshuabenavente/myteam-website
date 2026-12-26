@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T03:23:51.626Z",
+ "updatedAt": "2026-12-26T04:23:41.436Z",
  "teams": {
   "ATL": [
    {
@@ -252,6 +252,11 @@
     "returnDate": "2026-12-27"
    },
    {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false
+   },
+   {
     "name": "Jimmy Butler III",
     "status": "Out",
     "gameTimeDecision": false,
@@ -303,11 +308,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
-   },
-   {
-    "name": "Braden Smith",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
    }
   ],
   "LAC": [
@@ -439,37 +439,37 @@
     "returnDate": "2027-01-18"
    },
    {
-    "name": "Bones Hyland",
+    "name": "Joan Beringer",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
+    "reason": "Knee (sprain)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Bones Hyland",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
    },
    {
     "name": "Jaylen Clark",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-27"
    },
    {
-    "name": "Joan Beringer",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (sprain)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Jonathan Kuminga",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot",
     "returnDate": "2026-12-27"
    },
    {
     "name": "Terrence Shannon Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-27"
    }
