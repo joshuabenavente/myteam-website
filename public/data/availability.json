@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:23:48.357Z",
+ "updatedAt": "2026-12-27T18:23:45.665Z",
  "teams": {
   "ATL": [
    {
@@ -79,17 +79,17 @@
     "returnDate": "2026-12-29"
    },
    {
+    "name": "Moussa Diabate",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Concussion",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Grayson Allen",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Moussa Diabate",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Concussion",
     "returnDate": "2026-12-27"
    }
   ],
@@ -725,9 +725,9 @@
    {
     "name": "Victor Wembanyama",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-29"
    }
   ],
   "TOR": [
@@ -777,10 +777,10 @@
    },
    {
     "name": "Jusuf Nurkic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-30"
    }
   ],
   "WAS": [
@@ -799,24 +799,24 @@
     "returnDate": "2027-02-25"
    },
    {
+    "name": "Kyshawn George",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2026-12-30"
+   },
+   {
     "name": "Tristan Vukcevic",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2027-01-05"
    },
    {
-    "name": "Anthony Davis",
+    "name": "Will Riley",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Kyshawn George",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
+    "reason": "Head",
     "returnDate": "2026-12-27"
    }
   ]
