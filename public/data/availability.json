@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:23:46.732Z",
+ "updatedAt": "2026-12-27T06:23:59.966Z",
  "teams": {
   "ATL": [
    {
@@ -103,8 +103,8 @@
    },
    {
     "name": "Patrick Williams",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-29"
    }
@@ -143,21 +143,21 @@
    {
     "name": "Kyrie Irving",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2026-12-29"
    },
    {
     "name": "P.J. Washington",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Finger (sprain)",
     "returnDate": "2026-12-29"
    },
    {
     "name": "Tobi Lawal",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Ankle (pinched nerve)",
     "returnDate": "2026-12-29"
    }
@@ -203,15 +203,8 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "John Collins",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle",
     "returnDate": "2026-12-27"
    },
    {
@@ -219,6 +212,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "John Collins",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
     "returnDate": "2026-12-27"
    }
   ],
@@ -300,13 +300,6 @@
     "returnDate": "2026-12-31"
    },
    {
-    "name": "Darius Garland",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Isaiah Jackson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -319,6 +312,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Darius Garland",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-27"
    }
   ],
   "LAL": [
@@ -355,7 +355,7 @@
    {
     "name": "Quinten Post",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
    },
@@ -587,25 +587,11 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "Jase Richardson",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Concussion",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Jonathan Isaac",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Kevin Porter Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hip (soreness)",
-    "returnDate": "2026-12-27"
    },
    {
     "name": "Noah Penda",
@@ -620,6 +606,20 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Jase Richardson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Concussion",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (soreness)",
+    "returnDate": "2026-12-27"
    }
   ],
   "PHI": [
@@ -746,13 +746,6 @@
   ],
   "TOR": [
    {
-    "name": "Jamison Battle",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle",
-    "returnDate": "2026-12-28"
-   },
-   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -771,6 +764,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-28"
+   },
+   {
+    "name": "Jamison Battle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
     "returnDate": "2026-12-28"
    }
   ],

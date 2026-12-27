@@ -353,7 +353,7 @@
    "wins": 21,
    "losses": 11,
    "divisionRank": 1,
-   "conferenceRank": 4,
+   "conferenceRank": 5,
    "divisionGamesBehind": 0,
    "home": {
     "wins": 10,
@@ -535,23 +535,23 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 6,
-   "losses": 23,
+   "losses": 24,
    "divisionRank": 4,
    "conferenceRank": 14,
-   "divisionGamesBehind": 16,
+   "divisionGamesBehind": 16.5,
    "home": {
     "wins": 5,
-    "losses": 9
+    "losses": 10
    },
    "road": {
     "wins": 1,
     "losses": 14
    },
    "lastTen": {
-    "wins": 2,
-    "losses": 8
+    "wins": 1,
+    "losses": 9
    },
-   "streak": "W1"
+   "streak": "L1"
   },
   "SAC": {
    "abbr": "SAC",
@@ -626,24 +626,24 @@
    "abbr": "MEM",
    "conference": "West",
    "division": "Southwest",
-   "wins": 21,
+   "wins": 22,
    "losses": 11,
    "divisionRank": 3,
-   "conferenceRank": 5,
-   "divisionGamesBehind": 5.5,
+   "conferenceRank": 4,
+   "divisionGamesBehind": 5,
    "home": {
     "wins": 9,
     "losses": 8
    },
    "road": {
-    "wins": 12,
+    "wins": 13,
     "losses": 3
    },
    "lastTen": {
-    "wins": 6,
-    "losses": 4
+    "wins": 7,
+    "losses": 3
    },
-   "streak": "W2"
+   "streak": "W3"
   },
   "DAL": {
    "abbr": "DAL",
