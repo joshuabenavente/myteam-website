@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:23:45.665Z",
+ "updatedAt": "2026-12-27T19:23:55.470Z",
  "teams": {
   "ATL": [
    {
@@ -21,6 +21,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Corey Kispert",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
     "returnDate": "2026-12-29"
    },
    {
@@ -86,11 +93,11 @@
     "returnDate": "2026-12-29"
    },
    {
-    "name": "Grayson Allen",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-27"
+    "name": "Naz Reid",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (tendinitis)",
+    "returnDate": "2026-12-29"
    }
   ],
   "CHI": [
@@ -203,22 +210,29 @@
    {
     "name": "Jalen Duren",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-30"
+   },
+   {
+    "name": "John Collins",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Taurean Prince",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2027-01-05"
    },
    {
-    "name": "John Collins",
+    "name": "Tolu Smith",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle",
+    "reason": "Knee (sprain)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -256,15 +270,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Elbow",
-    "returnDate": "2026-12-27"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "Jabari Smith Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -656,6 +661,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Robert Williams III",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Shaedon Sharpe",
     "status": "Out",
     "gameTimeDecision": false,
@@ -716,18 +728,25 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Victor Wembanyama",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Jordan McLaughlin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Maliq Brown",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
     "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
    }
   ],
   "TOR": [
