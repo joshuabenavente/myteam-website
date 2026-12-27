@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:23:55.470Z",
+ "updatedAt": "2026-12-27T20:23:50.420Z",
  "teams": {
   "ATL": [
    {
@@ -275,11 +275,25 @@
   ],
   "IND": [
    {
+    "name": "Aaron Nesmith",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Ben Sheppard",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Pascal Siakam",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Personal",
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Quenton Jackson",
@@ -294,6 +308,20 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
+   },
+   {
+    "name": "Johnny Furphy",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-27"
    }
   ],
   "LAC": [
@@ -626,7 +654,7 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-27"
    }
   ],
   "PHX": [
