@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:23:43.688Z",
+ "updatedAt": "2026-12-27T01:23:55.110Z",
  "teams": {
   "ATL": [
    {
@@ -99,7 +99,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-04"
    },
    {
     "name": "Patrick Williams",
@@ -156,10 +156,10 @@
    },
    {
     "name": "Tobi Lawal",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle (pinched nerve)",
-    "returnDate": "2026-12-26"
+    "returnDate": "2026-12-29"
    }
   ],
   "DEN": [
@@ -219,9 +219,9 @@
    {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Jimmy Butler III",
@@ -243,6 +243,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
+   },
+   {
+    "name": "Stephen Curry",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Elbow",
+    "returnDate": "2026-12-27"
    }
   ],
   "HOU": [
@@ -308,6 +315,13 @@
    }
   ],
   "LAL": [
+   {
+    "name": "Cameron Carr",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (bruise)",
+    "returnDate": "2026-12-27"
+   },
    {
     "name": "Luka Doncic",
     "status": "Day-To-Day",
@@ -413,6 +427,13 @@
     "returnDate": "2027-01-18"
    },
    {
+    "name": "Jaylen Clark",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (soreness)",
+    "returnDate": "2026-12-28"
+   },
+   {
     "name": "Joan Beringer",
     "status": "Out",
     "gameTimeDecision": true,
@@ -424,13 +445,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Jaylen Clark",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (soreness)",
     "returnDate": "2026-12-27"
    },
    {
@@ -585,6 +599,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (soreness)",
+    "returnDate": "2026-12-26"
    }
   ],
   "PHI": [
@@ -598,7 +619,7 @@
    {
     "name": "Joel Embiid",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
    }
