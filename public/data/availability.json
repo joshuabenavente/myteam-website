@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:23:59.966Z",
+ "updatedAt": "2026-12-27T15:23:48.112Z",
  "teams": {
   "ATL": [
    {
@@ -65,17 +65,17 @@
   ],
   "CHA": [
    {
+    "name": "Coby White",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Kon Knueppel",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Coby White",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
     "returnDate": "2026-12-29"
    },
    {
@@ -129,7 +129,7 @@
    {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot (surgery)",
     "returnDate": "2026-12-29"
    },
@@ -173,9 +173,9 @@
    {
     "name": "Spencer Jones",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-28"
    },
    {
     "name": "Trevon Brazile",
@@ -210,7 +210,7 @@
    {
     "name": "Taurean Prince",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (surgery)",
     "returnDate": "2026-12-27"
    },
@@ -791,8 +791,8 @@
    },
    {
     "name": "Jusuf Nurkic",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Foot",
     "returnDate": "2026-12-27"
    }
@@ -815,7 +815,7 @@
    {
     "name": "Tristan Vukcevic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2026-12-27"
    },
