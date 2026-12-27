@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-27T05:22:29.130Z",
+ "updatedAt": "2026-12-27T11:22:26.923Z",
  "teamGamesPlayed": {
   "regular": 31,
   "playoffs": 0
@@ -22,21 +22,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
    "current": {
     "regular": {
-     "games": 30,
-     "started": 30,
-     "minutes": 841,
-     "points": 469,
-     "rebounds": 142,
-     "assists": 59,
-     "steals": 13,
-     "blocks": 32,
-     "turnovers": 64,
-     "fgMade": 154,
-     "fgAttempted": 337,
-     "threeMade": 64,
-     "threeAttempted": 170,
-     "ftMade": 97,
-     "ftAttempted": 108
+     "games": 31,
+     "started": 31,
+     "minutes": 867.6,
+     "points": 484,
+     "rebounds": 150,
+     "assists": 65,
+     "steals": 14,
+     "blocks": 33,
+     "turnovers": 69,
+     "fgMade": 159,
+     "fgAttempted": 344,
+     "threeMade": 65,
+     "threeAttempted": 173,
+     "ftMade": 101,
+     "ftAttempted": 113
     }
    },
    "lastFull": {
@@ -93,21 +93,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
    "current": {
     "regular": {
-     "games": 28,
-     "started": 28,
-     "minutes": 799.7,
-     "points": 290,
-     "rebounds": 186,
-     "assists": 248,
+     "games": 29,
+     "started": 29,
+     "minutes": 832.1,
+     "points": 301,
+     "rebounds": 193,
+     "assists": 257,
      "steals": 14,
      "blocks": 14,
-     "turnovers": 85,
-     "fgMade": 115,
-     "fgAttempted": 278,
+     "turnovers": 89,
+     "fgMade": 120,
+     "fgAttempted": 290,
      "threeMade": 32,
-     "threeAttempted": 112,
-     "ftMade": 28,
-     "ftAttempted": 42
+     "threeAttempted": 115,
+     "ftMade": 29,
+     "ftAttempted": 46
     }
    },
    "lastFull": {
@@ -166,19 +166,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png",
    "current": {
     "regular": {
-     "games": 30,
-     "started": 22,
-     "minutes": 758.2,
-     "points": 240,
-     "rebounds": 84,
-     "assists": 54,
-     "steals": 25,
+     "games": 31,
+     "started": 23,
+     "minutes": 785.1,
+     "points": 243,
+     "rebounds": 85,
+     "assists": 55,
+     "steals": 26,
      "blocks": 10,
      "turnovers": 23,
-     "fgMade": 80,
-     "fgAttempted": 176,
-     "threeMade": 32,
-     "threeAttempted": 96,
+     "fgMade": 81,
+     "fgAttempted": 178,
+     "threeMade": 33,
+     "threeAttempted": 98,
      "ftMade": 48,
      "ftAttempted": 68
     }
@@ -219,6 +219,152 @@
      "threeAttempted": 67,
      "ftMade": 20,
      "ftAttempted": 28
+    }
+   }
+  },
+  {
+   "id": "jonestr01",
+   "name": "Tre Jones",
+   "number": "30",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 1\"",
+    "weight": 185,
+    "birthDate": "2000-01-08",
+    "experience": 6,
+    "college": "Duke",
+    "birthPlace": "Apple Valley, MN"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png",
+   "current": {
+    "regular": {
+     "games": 31,
+     "started": 2,
+     "minutes": 635,
+     "points": 391,
+     "rebounds": 77,
+     "assists": 142,
+     "steals": 29,
+     "blocks": 6,
+     "turnovers": 44,
+     "fgMade": 140,
+     "fgAttempted": 274,
+     "threeMade": 9,
+     "threeAttempted": 41,
+     "ftMade": 102,
+     "ftAttempted": 118
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 65,
+     "started": 41,
+     "minutes": 1752.9,
+     "points": 914,
+     "rebounds": 204,
+     "assists": 350,
+     "steals": 76,
+     "blocks": 11,
+     "turnovers": 92,
+     "fgMade": 341,
+     "fgAttempted": 617,
+     "threeMade": 41,
+     "threeAttempted": 130,
+     "ftMade": 191,
+     "ftAttempted": 227
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 25,
+     "started": 11,
+     "minutes": 674.3,
+     "points": 305,
+     "rebounds": 74,
+     "assists": 125,
+     "steals": 38,
+     "blocks": 6,
+     "turnovers": 34,
+     "fgMade": 102,
+     "fgAttempted": 197,
+     "threeMade": 11,
+     "threeAttempted": 40,
+     "ftMade": 90,
+     "ftAttempted": 107
+    }
+   }
+  },
+  {
+   "id": "powelno01",
+   "name": "Norman Powell",
+   "number": "24",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 4\"",
+    "weight": 215,
+    "birthDate": "1993-05-25",
+    "experience": 11,
+    "college": "UCLA",
+    "birthPlace": "San Diego, CA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 21,
+     "minutes": 616.9,
+     "points": 446,
+     "rebounds": 51,
+     "assists": 45,
+     "steals": 24,
+     "blocks": 4,
+     "turnovers": 42,
+     "fgMade": 143,
+     "fgAttempted": 322,
+     "threeMade": 50,
+     "threeAttempted": 135,
+     "ftMade": 110,
+     "ftAttempted": 138
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 58,
+     "started": 52,
+     "minutes": 1717.6,
+     "points": 1261,
+     "rebounds": 203,
+     "assists": 143,
+     "steals": 64,
+     "blocks": 14,
+     "turnovers": 111,
+     "fgMade": 421,
+     "fgAttempted": 895,
+     "threeMade": 156,
+     "threeAttempted": 410,
+     "ftMade": 263,
+     "ftAttempted": 318
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 26,
+     "started": 26,
+     "minutes": 818.3,
+     "points": 618,
+     "rebounds": 105,
+     "assists": 71,
+     "steals": 34,
+     "blocks": 6,
+     "turnovers": 50,
+     "fgMade": 205,
+     "fgAttempted": 426,
+     "threeMade": 74,
+     "threeAttempted": 185,
+     "ftMade": 134,
+     "ftAttempted": 157
     }
    }
   },
@@ -296,152 +442,6 @@
    }
   },
   {
-   "id": "jonestr01",
-   "name": "Tre Jones",
-   "number": "30",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 1\"",
-    "weight": 185,
-    "birthDate": "2000-01-08",
-    "experience": 6,
-    "college": "Duke",
-    "birthPlace": "Apple Valley, MN"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png",
-   "current": {
-    "regular": {
-     "games": 30,
-     "started": 2,
-     "minutes": 610.6,
-     "points": 376,
-     "rebounds": 72,
-     "assists": 138,
-     "steals": 29,
-     "blocks": 6,
-     "turnovers": 44,
-     "fgMade": 135,
-     "fgAttempted": 264,
-     "threeMade": 9,
-     "threeAttempted": 40,
-     "ftMade": 97,
-     "ftAttempted": 113
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 65,
-     "started": 41,
-     "minutes": 1752.9,
-     "points": 914,
-     "rebounds": 204,
-     "assists": 350,
-     "steals": 76,
-     "blocks": 11,
-     "turnovers": 92,
-     "fgMade": 341,
-     "fgAttempted": 617,
-     "threeMade": 41,
-     "threeAttempted": 130,
-     "ftMade": 191,
-     "ftAttempted": 227
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 25,
-     "started": 11,
-     "minutes": 674.3,
-     "points": 305,
-     "rebounds": 74,
-     "assists": 125,
-     "steals": 38,
-     "blocks": 6,
-     "turnovers": 34,
-     "fgMade": 102,
-     "fgAttempted": 197,
-     "threeMade": 11,
-     "threeAttempted": 40,
-     "ftMade": 90,
-     "ftAttempted": 107
-    }
-   }
-  },
-  {
-   "id": "powelno01",
-   "name": "Norman Powell",
-   "number": "24",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 4\"",
-    "weight": 215,
-    "birthDate": "1993-05-25",
-    "experience": 11,
-    "college": "UCLA",
-    "birthPlace": "San Diego, CA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
-   "current": {
-    "regular": {
-     "games": 20,
-     "started": 20,
-     "minutes": 585.4,
-     "points": 425,
-     "rebounds": 50,
-     "assists": 45,
-     "steals": 23,
-     "blocks": 3,
-     "turnovers": 41,
-     "fgMade": 134,
-     "fgAttempted": 305,
-     "threeMade": 49,
-     "threeAttempted": 131,
-     "ftMade": 108,
-     "ftAttempted": 135
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 58,
-     "started": 52,
-     "minutes": 1717.6,
-     "points": 1261,
-     "rebounds": 203,
-     "assists": 143,
-     "steals": 64,
-     "blocks": 14,
-     "turnovers": 111,
-     "fgMade": 421,
-     "fgAttempted": 895,
-     "threeMade": 156,
-     "threeAttempted": 410,
-     "ftMade": 263,
-     "ftAttempted": 318
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 26,
-     "started": 26,
-     "minutes": 818.3,
-     "points": 618,
-     "rebounds": 105,
-     "assists": 71,
-     "steals": 34,
-     "blocks": 6,
-     "turnovers": 50,
-     "fgMade": 205,
-     "fgAttempted": 426,
-     "threeMade": 74,
-     "threeAttempted": 185,
-     "ftMade": 134,
-     "ftAttempted": 157
-    }
-   }
-  },
-  {
    "id": "hieldbu01",
    "name": "Buddy Hield",
    "number": "7",
@@ -458,19 +458,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png",
    "current": {
     "regular": {
-     "games": 28,
+     "games": 29,
      "started": 8,
-     "minutes": 539.2,
-     "points": 298,
-     "rebounds": 91,
-     "assists": 59,
+     "minutes": 556,
+     "points": 306,
+     "rebounds": 92,
+     "assists": 60,
      "steals": 23,
      "blocks": 7,
-     "turnovers": 31,
-     "fgMade": 107,
-     "fgAttempted": 215,
-     "threeMade": 72,
-     "threeAttempted": 154,
+     "turnovers": 32,
+     "fgMade": 110,
+     "fgAttempted": 225,
+     "threeMade": 74,
+     "threeAttempted": 161,
      "ftMade": 12,
      "ftAttempted": 15
     }
@@ -528,6 +528,79 @@
      "threeAttempted": 129,
      "ftMade": 17,
      "ftAttempted": 18
+    }
+   }
+  },
+  {
+   "id": "claxtni01",
+   "name": "Nic Claxton",
+   "number": "9",
+   "position": "C",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 11\"",
+    "weight": 215,
+    "birthDate": "1999-04-17",
+    "experience": 7,
+    "college": "Georgia",
+    "birthPlace": "Greenville, SC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278067.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 6,
+     "minutes": 462.1,
+     "points": 188,
+     "rebounds": 113,
+     "assists": 29,
+     "steals": 10,
+     "blocks": 18,
+     "turnovers": 17,
+     "fgMade": 75,
+     "fgAttempted": 115,
+     "threeMade": 0,
+     "threeAttempted": 1,
+     "ftMade": 38,
+     "ftAttempted": 55
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 69,
+     "started": 68,
+     "minutes": 1921.3,
+     "points": 810,
+     "rebounds": 478,
+     "assists": 253,
+     "steals": 45,
+     "blocks": 77,
+     "turnovers": 96,
+     "fgMade": 333,
+     "fgAttempted": 583,
+     "threeMade": 3,
+     "threeAttempted": 19,
+     "ftMade": 141,
+     "ftAttempted": 229
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 31,
+     "started": 31,
+     "minutes": 934.7,
+     "points": 420,
+     "rebounds": 242,
+     "assists": 131,
+     "steals": 24,
+     "blocks": 40,
+     "turnovers": 46,
+     "fgMade": 166,
+     "fgAttempted": 285,
+     "threeMade": 1,
+     "threeAttempted": 11,
+     "ftMade": 87,
+     "ftAttempted": 129
     }
    }
   },
@@ -605,79 +678,6 @@
    }
   },
   {
-   "id": "claxtni01",
-   "name": "Nic Claxton",
-   "number": "9",
-   "position": "C",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 11\"",
-    "weight": 215,
-    "birthDate": "1999-04-17",
-    "experience": 7,
-    "college": "Georgia",
-    "birthPlace": "Greenville, SC"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278067.png",
-   "current": {
-    "regular": {
-     "games": 20,
-     "started": 5,
-     "minutes": 427.1,
-     "points": 170,
-     "rebounds": 98,
-     "assists": 28,
-     "steals": 10,
-     "blocks": 18,
-     "turnovers": 16,
-     "fgMade": 68,
-     "fgAttempted": 108,
-     "threeMade": 0,
-     "threeAttempted": 1,
-     "ftMade": 34,
-     "ftAttempted": 45
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 69,
-     "started": 68,
-     "minutes": 1921.3,
-     "points": 810,
-     "rebounds": 478,
-     "assists": 253,
-     "steals": 45,
-     "blocks": 77,
-     "turnovers": 96,
-     "fgMade": 333,
-     "fgAttempted": 583,
-     "threeMade": 3,
-     "threeAttempted": 19,
-     "ftMade": 141,
-     "ftAttempted": 229
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 31,
-     "started": 31,
-     "minutes": 934.7,
-     "points": 420,
-     "rebounds": 242,
-     "assists": 131,
-     "steals": 24,
-     "blocks": 40,
-     "turnovers": 46,
-     "fgMade": 166,
-     "fgAttempted": 285,
-     "threeMade": 1,
-     "threeAttempted": 11,
-     "ftMade": 87,
-     "ftAttempted": 129
-    }
-   }
-  },
-  {
    "id": "essenno01",
    "name": "Noa Essengue",
    "number": "2",
@@ -693,21 +693,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5242496.png",
    "current": {
     "regular": {
-     "games": 26,
+     "games": 27,
      "started": 0,
-     "minutes": 353,
-     "points": 155,
-     "rebounds": 77,
+     "minutes": 364.8,
+     "points": 162,
+     "rebounds": 79,
      "assists": 16,
      "steals": 16,
      "blocks": 5,
-     "turnovers": 20,
-     "fgMade": 54,
-     "fgAttempted": 124,
+     "turnovers": 21,
+     "fgMade": 57,
+     "fgAttempted": 129,
      "threeMade": 18,
-     "threeAttempted": 58,
-     "ftMade": 29,
-     "ftAttempted": 44
+     "threeAttempted": 60,
+     "ftMade": 30,
+     "ftAttempted": 45
     }
    },
    "lastFull": {
@@ -766,21 +766,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png",
    "current": {
     "regular": {
-     "games": 10,
+     "games": 11,
      "started": 10,
-     "minutes": 308,
-     "points": 189,
-     "rebounds": 62,
-     "assists": 19,
+     "minutes": 330.4,
+     "points": 197,
+     "rebounds": 66,
+     "assists": 21,
      "steals": 18,
-     "blocks": 9,
+     "blocks": 11,
      "turnovers": 27,
-     "fgMade": 68,
-     "fgAttempted": 162,
+     "fgMade": 71,
+     "fgAttempted": 170,
      "threeMade": 23,
-     "threeAttempted": 71,
-     "ftMade": 30,
-     "ftAttempted": 41
+     "threeAttempted": 75,
+     "ftMade": 32,
+     "ftAttempted": 47
     }
    },
    "lastFull": {},
@@ -948,19 +948,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png",
    "current": {
     "regular": {
-     "games": 18,
+     "games": 19,
      "started": 1,
-     "minutes": 209.2,
+     "minutes": 221.5,
      "points": 72,
-     "rebounds": 43,
-     "assists": 19,
+     "rebounds": 48,
+     "assists": 22,
      "steals": 3,
      "blocks": 5,
-     "turnovers": 9,
+     "turnovers": 10,
      "fgMade": 29,
-     "fgAttempted": 67,
+     "fgAttempted": 69,
      "threeMade": 11,
-     "threeAttempted": 29,
+     "threeAttempted": 30,
      "ftMade": 3,
      "ftAttempted": 3
     }
