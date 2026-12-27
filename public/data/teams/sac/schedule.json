@@ -567,7 +567,11 @@
    "startUtc": "2026-12-27T23:00:00Z",
    "home": true,
    "opponent": "UTA",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSCA/PCK-SAC",

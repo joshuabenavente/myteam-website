@@ -392,14 +392,37 @@
    },
    "streak": "W3"
   },
+  "OKC": {
+   "abbr": "OKC",
+   "conference": "West",
+   "division": "Northwest",
+   "wins": 18,
+   "losses": 14,
+   "divisionRank": 3,
+   "conferenceRank": 8,
+   "divisionGamesBehind": 3,
+   "home": {
+    "wins": 8,
+    "losses": 5
+   },
+   "road": {
+    "wins": 10,
+    "losses": 9
+   },
+   "lastTen": {
+    "wins": 7,
+    "losses": 3
+   },
+   "streak": "W3"
+  },
   "POR": {
    "abbr": "POR",
    "conference": "West",
    "division": "Northwest",
    "wins": 17,
    "losses": 14,
-   "divisionRank": 3,
-   "conferenceRank": 8,
+   "divisionRank": 4,
+   "conferenceRank": 9,
    "divisionGamesBehind": 3.5,
    "home": {
     "wins": 7,
@@ -414,29 +437,6 @@
     "losses": 7
    },
    "streak": "L3"
-  },
-  "OKC": {
-   "abbr": "OKC",
-   "conference": "West",
-   "division": "Northwest",
-   "wins": 17,
-   "losses": 14,
-   "divisionRank": 4,
-   "conferenceRank": 9,
-   "divisionGamesBehind": 3.5,
-   "home": {
-    "wins": 8,
-    "losses": 5
-   },
-   "road": {
-    "wins": 9,
-    "losses": 9
-   },
-   "lastTen": {
-    "wins": 6,
-    "losses": 4
-   },
-   "streak": "W2"
   },
   "UTA": {
    "abbr": "UTA",
@@ -604,23 +604,23 @@
    "conference": "West",
    "division": "Southwest",
    "wins": 22,
-   "losses": 8,
+   "losses": 9,
    "divisionRank": 2,
    "conferenceRank": 3,
-   "divisionGamesBehind": 3.5,
+   "divisionGamesBehind": 4,
    "home": {
     "wins": 14,
-    "losses": 2
+    "losses": 3
    },
    "road": {
     "wins": 8,
     "losses": 6
    },
    "lastTen": {
-    "wins": 7,
-    "losses": 3
+    "wins": 6,
+    "losses": 4
    },
-   "streak": "W1"
+   "streak": "L1"
   },
   "MEM": {
    "abbr": "MEM",
