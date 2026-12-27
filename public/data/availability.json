@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T20:23:50.420Z",
+ "updatedAt": "2026-12-27T21:23:53.484Z",
  "teams": {
   "ATL": [
    {
@@ -333,6 +333,20 @@
     "returnDate": "2026-12-31"
    },
    {
+    "name": "Brandon Ingram",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Heel",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Darius Garland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Isaiah Jackson",
     "status": "Out",
     "gameTimeDecision": true,
@@ -345,13 +359,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Darius Garland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
    }
   ],
   "LAL": [
@@ -388,9 +395,9 @@
    {
     "name": "Quinten Post",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Richie Saunders",
@@ -407,10 +414,24 @@
     "returnDate": "2027-01-03"
    },
    {
+    "name": "Kris Murray",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-27"
+   },
+   {
     "name": "Lawson Lovering",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Scotty Pippen Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -655,6 +676,13 @@
     "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-27"
+   },
+   {
+    "name": "LeBron James",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-29"
    }
   ],
   "PHX": [
@@ -749,6 +777,13 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Jordan McLaughlin",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Keldon Johnson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -763,17 +798,17 @@
     "returnDate": "2026-12-29"
    },
    {
-    "name": "Jordan McLaughlin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Maliq Brown",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
+    "returnDate": "2026-12-27"
+   },
+   {
+    "name": "Stephon Castle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Biceps (bruise)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -788,9 +823,9 @@
    {
     "name": "Scottie Barnes",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Trayce Jackson-Davis",
