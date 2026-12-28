@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:23:45.727Z",
+ "updatedAt": "2026-12-28T05:23:54.028Z",
  "teams": {
   "ATL": [
    {
@@ -229,11 +229,25 @@
   ],
   "GSW": [
    {
+    "name": "Al Horford",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-30"
+   },
+   {
     "name": "De'Anthony Melton",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Jimmy Butler III",
@@ -255,6 +269,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
+   },
+   {
+    "name": "Stephen Curry",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-30"
    }
   ],
   "IND": [
