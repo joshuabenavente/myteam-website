@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:23:59.750Z",
+ "updatedAt": "2026-12-28T15:24:02.619Z",
  "teams": {
   "ATL": [
    {
@@ -63,16 +63,9 @@
   ],
   "CHA": [
    {
-    "name": "Coby White",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-29"
-   },
-   {
     "name": "Kon Knueppel",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2026-12-29"
    },
@@ -84,9 +77,16 @@
     "returnDate": "2026-12-29"
    },
    {
+    "name": "Coby White",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Groin (strain)",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Naz Reid",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee (tendinitis)",
     "returnDate": "2026-12-29"
    }
@@ -444,7 +444,7 @@
    {
     "name": "Kyle Kuzma",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Abdomen (soreness)",
     "returnDate": "2026-12-29"
    },
