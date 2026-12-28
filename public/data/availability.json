@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T20:23:45.069Z",
+ "updatedAt": "2026-12-28T21:23:54.095Z",
  "teams": {
   "ATL": [
    {
@@ -171,9 +171,9 @@
    {
     "name": "Trevon Brazile",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-28"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Rui Hachimura",
@@ -430,9 +430,16 @@
    {
     "name": "Jaime Jaquez Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (inflammation)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen (soreness)",
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Myles Turner",
@@ -440,20 +447,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
-   },
-   {
-    "name": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Abdomen (soreness)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Ousmane Dieng",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Finger (fracture)",
-    "returnDate": "2026-12-29"
    }
   ],
   "MIN": [
@@ -469,6 +462,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-31"
+   },
+   {
+    "name": "Jaylen Clark",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-31"
    },
    {
@@ -490,13 +490,6 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
-    "returnDate": "2026-12-31"
-   },
-   {
-    "name": "Jaylen Clark",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-31"
    }
   ],
