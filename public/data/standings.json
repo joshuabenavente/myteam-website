@@ -28,24 +28,24 @@
    "abbr": "PHI",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 20,
+   "wins": 21,
    "losses": 11,
    "divisionRank": 2,
    "conferenceRank": 2,
-   "divisionGamesBehind": 3,
+   "divisionGamesBehind": 2.5,
    "home": {
     "wins": 11,
     "losses": 6
    },
    "road": {
-    "wins": 9,
+    "wins": 10,
     "losses": 5
    },
    "lastTen": {
     "wins": 4,
     "losses": 6
    },
-   "streak": "W1"
+   "streak": "W2"
   },
   "NYK": {
    "abbr": "NYK",
@@ -535,13 +535,13 @@
    "conference": "West",
    "division": "Pacific",
    "wins": 6,
-   "losses": 24,
+   "losses": 25,
    "divisionRank": 4,
    "conferenceRank": 14,
-   "divisionGamesBehind": 17,
+   "divisionGamesBehind": 17.5,
    "home": {
     "wins": 5,
-    "losses": 10
+    "losses": 11
    },
    "road": {
     "wins": 1,
@@ -551,7 +551,7 @@
     "wins": 1,
     "losses": 9
    },
-   "streak": "L1"
+   "streak": "L2"
   },
   "SAC": {
    "abbr": "SAC",
