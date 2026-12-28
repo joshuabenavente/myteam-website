@@ -710,7 +710,11 @@
    "startUtc": "2026-12-28T00:00:00Z",
    "home": true,
    "opponent": "ATL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "DAZN-SAS",

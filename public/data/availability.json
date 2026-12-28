@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T23:23:47.386Z",
+ "updatedAt": "2026-12-28T00:24:08.645Z",
  "teams": {
   "ATL": [
    {
@@ -169,6 +169,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Rui Hachimura",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-28"
+   },
+   {
     "name": "Spencer Jones",
     "status": "Out",
     "gameTimeDecision": false,
@@ -181,13 +188,6 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-27"
    }
   ],
   "DET": [
@@ -280,6 +280,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Johnny Furphy",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "Pascal Siakam",
     "status": "Out",
     "gameTimeDecision": false,
@@ -299,23 +306,16 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
-   },
-   {
-    "name": "Johnny Furphy",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-27"
    }
   ],
   "LAC": [
+   {
+    "name": "Baba Miller",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot (soreness)",
+    "returnDate": "2026-12-29"
+   },
    {
     "name": "Bradley Beal",
     "status": "Out",
@@ -350,28 +350,28 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Baba Miller",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-12-27"
    }
   ],
   "LAL": [
    {
     "name": "Cameron Carr",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hip (bruise)",
-    "returnDate": "2026-12-27"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Luka Doncic",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Quadriceps (bruise)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Austin Reaves",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Quadriceps (bruise)",
+    "reason": "Illness",
     "returnDate": "2026-12-27"
    }
   ],
@@ -539,13 +539,6 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Alex Caruso",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-29"
-   },
-   {
     "name": "Cason Wallace",
     "status": "Out",
     "gameTimeDecision": false,
@@ -560,13 +553,6 @@
     "returnDate": "2027-01-02"
    },
    {
-    "name": "Isaiah Hartenstein",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-29"
-   },
-   {
     "name": "Jalen Williams",
     "status": "Out",
     "gameTimeDecision": false,
@@ -576,15 +562,8 @@
    {
     "name": "Jaylin Williams",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Illness",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Shai Gilgeous-Alexander",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
    },
    {
@@ -593,6 +572,27 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-31"
+   },
+   {
+    "name": "Alex Caruso",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Isaiah Hartenstein",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back (soreness)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-29"
    }
   ],
   "ORL": [
