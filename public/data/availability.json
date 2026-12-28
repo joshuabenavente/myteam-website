@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T21:23:54.095Z",
+ "updatedAt": "2026-12-28T22:23:43.076Z",
  "teams": {
   "ATL": [
    {
@@ -33,9 +33,9 @@
    {
     "name": "Jalen Johnson",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Mouhamed Gueye",
@@ -63,24 +63,24 @@
   ],
   "CHA": [
    {
-    "name": "Kon Knueppel",
+    "name": "Coby White",
     "status": "Out",
     "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
+    "reason": "Groin (strain)",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Kon Knueppel",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Moussa Diabate",
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Concussion",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Coby White",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
     "returnDate": "2026-12-29"
    },
    {
@@ -127,9 +127,9 @@
    {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Jett Howard",
@@ -166,7 +166,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Trevon Brazile",
@@ -347,9 +347,7 @@
    {
     "name": "Brandon Ingram",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Heel",
-    "returnDate": "2026-12-29"
+    "gameTimeDecision": false
    },
    {
     "name": "Darius Garland",
@@ -386,9 +384,9 @@
    {
     "name": "Karim Lopez",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Quinten Post",
@@ -483,7 +481,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Shoulder (sprain)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-27"
    },
    {
     "name": "Terrence Shannon Jr.",
@@ -613,9 +611,9 @@
    {
     "name": "Jonathan Isaac",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Noah Penda",
