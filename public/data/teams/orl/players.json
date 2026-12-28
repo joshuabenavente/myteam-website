@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-28T07:20:11.335Z",
+ "updatedAt": "2026-12-28T13:20:04.229Z",
  "teamGamesPlayed": {
   "regular": 31,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
    "current": {
     "regular": {
-     "games": 29,
-     "started": 29,
-     "minutes": 994.4,
-     "points": 575,
-     "rebounds": 100,
-     "assists": 93,
-     "steals": 28,
+     "games": 30,
+     "started": 30,
+     "minutes": 1023.9,
+     "points": 594,
+     "rebounds": 103,
+     "assists": 96,
+     "steals": 29,
      "blocks": 14,
-     "turnovers": 55,
-     "fgMade": 186,
-     "fgAttempted": 415,
-     "threeMade": 123,
-     "threeAttempted": 279,
-     "ftMade": 80,
-     "ftAttempted": 91
+     "turnovers": 56,
+     "fgMade": 192,
+     "fgAttempted": 426,
+     "threeMade": 126,
+     "threeAttempted": 287,
+     "ftMade": 84,
+     "ftAttempted": 95
     }
    },
    "lastFull": {
@@ -114,21 +114,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
    "current": {
     "regular": {
-     "games": 29,
-     "started": 29,
-     "minutes": 918.4,
-     "points": 342,
-     "rebounds": 251,
-     "assists": 45,
+     "games": 30,
+     "started": 30,
+     "minutes": 946.7,
+     "points": 355,
+     "rebounds": 259,
+     "assists": 51,
      "steals": 23,
-     "blocks": 23,
+     "blocks": 25,
      "turnovers": 42,
-     "fgMade": 125,
-     "fgAttempted": 231,
-     "threeMade": 27,
-     "threeAttempted": 80,
-     "ftMade": 65,
-     "ftAttempted": 91
+     "fgMade": 130,
+     "fgAttempted": 242,
+     "threeMade": 29,
+     "threeAttempted": 84,
+     "ftMade": 66,
+     "ftAttempted": 92
     }
    },
    "lastFull": {
@@ -204,19 +204,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
    "current": {
     "regular": {
-     "games": 28,
-     "started": 9,
-     "minutes": 856.2,
-     "points": 394,
-     "rebounds": 104,
-     "assists": 44,
-     "steals": 16,
+     "games": 29,
+     "started": 10,
+     "minutes": 884.5,
+     "points": 410,
+     "rebounds": 107,
+     "assists": 46,
+     "steals": 17,
      "blocks": 5,
-     "turnovers": 34,
-     "fgMade": 141,
-     "fgAttempted": 305,
-     "threeMade": 93,
-     "threeAttempted": 223,
+     "turnovers": 36,
+     "fgMade": 148,
+     "fgAttempted": 318,
+     "threeMade": 95,
+     "threeAttempted": 230,
      "ftMade": 19,
      "ftAttempted": 26
     }
@@ -274,6 +274,96 @@
      "threeAttempted": 117,
      "ftMade": 23,
      "ftAttempted": 28
+    }
+   }
+  },
+  {
+   "id": "blackan01",
+   "name": "Anthony Black",
+   "number": "0",
+   "position": "PG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 7\"",
+    "weight": 200,
+    "birthDate": "2004-01-20",
+    "experience": 3,
+    "college": "Arkansas",
+    "birthPlace": "Duncanville, TX"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
+   "current": {
+    "regular": {
+     "games": 27,
+     "started": 13,
+     "minutes": 849.6,
+     "points": 369,
+     "rebounds": 138,
+     "assists": 136,
+     "steals": 43,
+     "blocks": 23,
+     "turnovers": 73,
+     "fgMade": 123,
+     "fgAttempted": 291,
+     "threeMade": 42,
+     "threeAttempted": 118,
+     "ftMade": 81,
+     "ftAttempted": 108
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 64,
+     "started": 40,
+     "minutes": 1910.5,
+     "points": 959,
+     "rebounds": 244,
+     "assists": 236,
+     "steals": 91,
+     "blocks": 45,
+     "turnovers": 132,
+     "fgMade": 345,
+     "fgAttempted": 772,
+     "threeMade": 100,
+     "threeAttempted": 300,
+     "ftMade": 169,
+     "ftAttempted": 231
+    },
+    "playoffs": {
+     "games": 7,
+     "started": 0,
+     "minutes": 195.6,
+     "points": 60,
+     "rebounds": 22,
+     "assists": 10,
+     "steals": 15,
+     "blocks": 5,
+     "turnovers": 5,
+     "fgMade": 20,
+     "fgAttempted": 54,
+     "threeMade": 7,
+     "threeAttempted": 22,
+     "ftMade": 13,
+     "ftAttempted": 21
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 31,
+     "started": 11,
+     "minutes": 918.4,
+     "points": 445,
+     "rebounds": 129,
+     "assists": 106,
+     "steals": 40,
+     "blocks": 20,
+     "turnovers": 68,
+     "fgMade": 161,
+     "fgAttempted": 359,
+     "threeMade": 41,
+     "threeAttempted": 124,
+     "ftMade": 82,
+     "ftAttempted": 118
     }
    }
   },
@@ -368,96 +458,6 @@
    }
   },
   {
-   "id": "blackan01",
-   "name": "Anthony Black",
-   "number": "0",
-   "position": "PG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 7\"",
-    "weight": 200,
-    "birthDate": "2004-01-20",
-    "experience": 3,
-    "college": "Arkansas",
-    "birthPlace": "Duncanville, TX"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
-   "current": {
-    "regular": {
-     "games": 26,
-     "started": 13,
-     "minutes": 813.7,
-     "points": 349,
-     "rebounds": 131,
-     "assists": 131,
-     "steals": 42,
-     "blocks": 21,
-     "turnovers": 69,
-     "fgMade": 118,
-     "fgAttempted": 280,
-     "threeMade": 41,
-     "threeAttempted": 112,
-     "ftMade": 72,
-     "ftAttempted": 99
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 64,
-     "started": 40,
-     "minutes": 1910.5,
-     "points": 959,
-     "rebounds": 244,
-     "assists": 236,
-     "steals": 91,
-     "blocks": 45,
-     "turnovers": 132,
-     "fgMade": 345,
-     "fgAttempted": 772,
-     "threeMade": 100,
-     "threeAttempted": 300,
-     "ftMade": 169,
-     "ftAttempted": 231
-    },
-    "playoffs": {
-     "games": 7,
-     "started": 0,
-     "minutes": 195.6,
-     "points": 60,
-     "rebounds": 22,
-     "assists": 10,
-     "steals": 15,
-     "blocks": 5,
-     "turnovers": 5,
-     "fgMade": 20,
-     "fgAttempted": 54,
-     "threeMade": 7,
-     "threeAttempted": 22,
-     "ftMade": 13,
-     "ftAttempted": 21
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 31,
-     "started": 11,
-     "minutes": 918.4,
-     "points": 445,
-     "rebounds": 129,
-     "assists": 106,
-     "steals": 40,
-     "blocks": 20,
-     "turnovers": 68,
-     "fgMade": 161,
-     "fgAttempted": 359,
-     "threeMade": 41,
-     "threeAttempted": 124,
-     "ftMade": 82,
-     "ftAttempted": 118
-    }
-   }
-  },
-  {
    "id": "suggsja01",
    "name": "Jalen Suggs",
    "number": "4",
@@ -474,19 +474,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
    "current": {
     "regular": {
-     "games": 22,
-     "started": 21,
-     "minutes": 638.2,
-     "points": 290,
-     "rebounds": 124,
-     "assists": 113,
-     "steals": 32,
-     "blocks": 7,
-     "turnovers": 69,
-     "fgMade": 99,
-     "fgAttempted": 251,
-     "threeMade": 39,
-     "threeAttempted": 122,
+     "games": 23,
+     "started": 22,
+     "minutes": 669.6,
+     "points": 299,
+     "rebounds": 126,
+     "assists": 116,
+     "steals": 35,
+     "blocks": 8,
+     "turnovers": 72,
+     "fgMade": 103,
+     "fgAttempted": 260,
+     "threeMade": 40,
+     "threeAttempted": 128,
      "ftMade": 53,
      "ftAttempted": 67
     }
@@ -653,19 +653,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
    "current": {
     "regular": {
-     "games": 27,
-     "started": 4,
-     "minutes": 417,
-     "points": 143,
-     "rebounds": 127,
-     "assists": 41,
-     "steals": 6,
-     "blocks": 9,
-     "turnovers": 13,
-     "fgMade": 54,
-     "fgAttempted": 133,
+     "games": 28,
+     "started": 5,
+     "minutes": 443.1,
+     "points": 145,
+     "rebounds": 134,
+     "assists": 45,
+     "steals": 8,
+     "blocks": 10,
+     "turnovers": 15,
+     "fgMade": 55,
+     "fgAttempted": 139,
      "threeMade": 18,
-     "threeAttempted": 61,
+     "threeAttempted": 64,
      "ftMade": 17,
      "ftAttempted": 21
     }
@@ -743,19 +743,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png",
    "current": {
     "regular": {
-     "games": 24,
+     "games": 25,
      "started": 0,
-     "minutes": 321.9,
+     "minutes": 333.2,
      "points": 98,
-     "rebounds": 26,
-     "assists": 36,
+     "rebounds": 27,
+     "assists": 37,
      "steals": 16,
      "blocks": 4,
      "turnovers": 9,
      "fgMade": 33,
-     "fgAttempted": 89,
+     "fgAttempted": 91,
      "threeMade": 26,
-     "threeAttempted": 74,
+     "threeAttempted": 75,
      "ftMade": 6,
      "ftAttempted": 7
     }
@@ -813,6 +813,96 @@
      "threeAttempted": 57,
      "ftMade": 10,
      "ftAttempted": 10
+    }
+   }
+  },
+  {
+   "id": "cainja01",
+   "name": "Jamal Cain",
+   "number": "8",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 7\"",
+    "weight": 191,
+    "birthDate": "1999-03-20",
+    "experience": 4,
+    "college": "Oakland",
+    "birthPlace": "Pontiac, MI"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png",
+   "current": {
+    "regular": {
+     "games": 24,
+     "started": 2,
+     "minutes": 284.4,
+     "points": 92,
+     "rebounds": 56,
+     "assists": 6,
+     "steals": 4,
+     "blocks": 3,
+     "turnovers": 15,
+     "fgMade": 31,
+     "fgAttempted": 75,
+     "threeMade": 14,
+     "threeAttempted": 46,
+     "ftMade": 16,
+     "ftAttempted": 22
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 40,
+     "started": 1,
+     "minutes": 486.5,
+     "points": 215,
+     "rebounds": 78,
+     "assists": 29,
+     "steals": 11,
+     "blocks": 4,
+     "turnovers": 19,
+     "fgMade": 74,
+     "fgAttempted": 152,
+     "threeMade": 28,
+     "threeAttempted": 73,
+     "ftMade": 39,
+     "ftAttempted": 46
+    },
+    "playoffs": {
+     "games": 7,
+     "started": 3,
+     "minutes": 123,
+     "points": 32,
+     "rebounds": 24,
+     "assists": 4,
+     "steals": 2,
+     "blocks": 3,
+     "turnovers": 5,
+     "fgMade": 12,
+     "fgAttempted": 29,
+     "threeMade": 3,
+     "threeAttempted": 12,
+     "ftMade": 5,
+     "ftAttempted": 11
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 8,
+     "started": 0,
+     "minutes": 63.2,
+     "points": 17,
+     "rebounds": 5,
+     "assists": 3,
+     "steals": 4,
+     "blocks": 1,
+     "turnovers": 4,
+     "fgMade": 6,
+     "fgAttempted": 19,
+     "threeMade": 2,
+     "threeAttempted": 9,
+     "ftMade": 3,
+     "ftAttempted": 4
     }
    }
   },
@@ -907,96 +997,6 @@
    }
   },
   {
-   "id": "cainja01",
-   "name": "Jamal Cain",
-   "number": "8",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 7\"",
-    "weight": 191,
-    "birthDate": "1999-03-20",
-    "experience": 4,
-    "college": "Oakland",
-    "birthPlace": "Pontiac, MI"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png",
-   "current": {
-    "regular": {
-     "games": 23,
-     "started": 2,
-     "minutes": 268.1,
-     "points": 88,
-     "rebounds": 55,
-     "assists": 6,
-     "steals": 4,
-     "blocks": 3,
-     "turnovers": 15,
-     "fgMade": 30,
-     "fgAttempted": 73,
-     "threeMade": 14,
-     "threeAttempted": 45,
-     "ftMade": 14,
-     "ftAttempted": 18
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 40,
-     "started": 1,
-     "minutes": 486.5,
-     "points": 215,
-     "rebounds": 78,
-     "assists": 29,
-     "steals": 11,
-     "blocks": 4,
-     "turnovers": 19,
-     "fgMade": 74,
-     "fgAttempted": 152,
-     "threeMade": 28,
-     "threeAttempted": 73,
-     "ftMade": 39,
-     "ftAttempted": 46
-    },
-    "playoffs": {
-     "games": 7,
-     "started": 3,
-     "minutes": 123,
-     "points": 32,
-     "rebounds": 24,
-     "assists": 4,
-     "steals": 2,
-     "blocks": 3,
-     "turnovers": 5,
-     "fgMade": 12,
-     "fgAttempted": 29,
-     "threeMade": 3,
-     "threeAttempted": 12,
-     "ftMade": 5,
-     "ftAttempted": 11
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 8,
-     "started": 0,
-     "minutes": 63.2,
-     "points": 17,
-     "rebounds": 5,
-     "assists": 3,
-     "steals": 4,
-     "blocks": 1,
-     "turnovers": 4,
-     "fgMade": 6,
-     "fgAttempted": 19,
-     "threeMade": 2,
-     "threeAttempted": 9,
-     "ftMade": 3,
-     "ftAttempted": 4
-    }
-   }
-  },
-  {
    "id": "porteke02",
    "name": "Kevin Porter Jr.",
    "number": "7",
@@ -1013,21 +1013,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
    "current": {
     "regular": {
-     "games": 11,
+     "games": 12,
      "started": 0,
-     "minutes": 188.2,
-     "points": 110,
-     "rebounds": 36,
-     "assists": 23,
-     "steals": 9,
+     "minutes": 211.8,
+     "points": 137,
+     "rebounds": 44,
+     "assists": 27,
+     "steals": 10,
      "blocks": 1,
-     "turnovers": 22,
-     "fgMade": 34,
-     "fgAttempted": 80,
-     "threeMade": 9,
-     "threeAttempted": 24,
-     "ftMade": 33,
-     "ftAttempted": 38
+     "turnovers": 23,
+     "fgMade": 44,
+     "fgAttempted": 95,
+     "threeMade": 13,
+     "threeAttempted": 29,
+     "ftMade": 36,
+     "ftAttempted": 41
     }
    },
    "lastFull": {
@@ -1086,19 +1086,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593034.png",
    "current": {
     "regular": {
-     "games": 15,
+     "games": 16,
      "started": 1,
-     "minutes": 125.1,
-     "points": 22,
-     "rebounds": 21,
+     "minutes": 129.8,
+     "points": 25,
+     "rebounds": 22,
      "assists": 9,
      "steals": 3,
      "blocks": 0,
      "turnovers": 4,
-     "fgMade": 9,
-     "fgAttempted": 21,
-     "threeMade": 2,
-     "threeAttempted": 10,
+     "fgMade": 10,
+     "fgAttempted": 22,
+     "threeMade": 3,
+     "threeAttempted": 11,
      "ftMade": 2,
      "ftAttempted": 4
     }
@@ -1231,15 +1231,15 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397204.png",
    "current": {
     "regular": {
-     "games": 8,
+     "games": 9,
      "started": 0,
-     "minutes": 48.8,
+     "minutes": 53.5,
      "points": 20,
      "rebounds": 15,
      "assists": 4,
      "steals": 0,
      "blocks": 2,
-     "turnovers": 1,
+     "turnovers": 2,
      "fgMade": 8,
      "fgAttempted": 12,
      "threeMade": 0,
