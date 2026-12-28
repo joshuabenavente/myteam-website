@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-28T06:22:31.158Z",
+ "updatedAt": "2026-12-28T12:22:51.385Z",
  "teamGamesPlayed": {
   "regular": 33,
   "playoffs": 0
@@ -24,19 +24,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
    "current": {
     "regular": {
-     "games": 26,
-     "started": 26,
-     "minutes": 821.6,
-     "points": 544,
-     "rebounds": 105,
-     "assists": 119,
+     "games": 27,
+     "started": 27,
+     "minutes": 851.9,
+     "points": 557,
+     "rebounds": 112,
+     "assists": 123,
      "steals": 22,
      "blocks": 6,
-     "turnovers": 72,
-     "fgMade": 188,
-     "fgAttempted": 423,
-     "threeMade": 77,
-     "threeAttempted": 192,
+     "turnovers": 75,
+     "fgMade": 193,
+     "fgAttempted": 440,
+     "threeMade": 80,
+     "threeAttempted": 199,
      "ftMade": 91,
      "ftAttempted": 107
     }
@@ -97,21 +97,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5082206.png",
    "current": {
     "regular": {
-     "games": 32,
+     "games": 33,
      "started": 15,
-     "minutes": 801.5,
-     "points": 395,
-     "rebounds": 180,
-     "assists": 90,
-     "steals": 37,
+     "minutes": 825.8,
+     "points": 411,
+     "rebounds": 182,
+     "assists": 91,
+     "steals": 38,
      "blocks": 5,
-     "turnovers": 46,
-     "fgMade": 140,
-     "fgAttempted": 321,
-     "threeMade": 38,
-     "threeAttempted": 124,
-     "ftMade": 77,
-     "ftAttempted": 101
+     "turnovers": 48,
+     "fgMade": 145,
+     "fgAttempted": 330,
+     "threeMade": 40,
+     "threeAttempted": 126,
+     "ftMade": 81,
+     "ftAttempted": 106
     }
    },
    "lastFull": {},
@@ -134,21 +134,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
    "current": {
     "regular": {
-     "games": 30,
-     "started": 23,
-     "minutes": 786.7,
-     "points": 387,
-     "rebounds": 127,
-     "assists": 130,
+     "games": 31,
+     "started": 24,
+     "minutes": 811.5,
+     "points": 393,
+     "rebounds": 130,
+     "assists": 135,
      "steals": 39,
      "blocks": 9,
      "turnovers": 72,
-     "fgMade": 149,
-     "fgAttempted": 354,
+     "fgMade": 150,
+     "fgAttempted": 361,
      "threeMade": 55,
-     "threeAttempted": 154,
-     "ftMade": 34,
-     "ftAttempted": 43
+     "threeAttempted": 157,
+     "ftMade": 38,
+     "ftAttempted": 48
     }
    },
    "lastFull": {
@@ -207,21 +207,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
    "current": {
     "regular": {
-     "games": 32,
-     "started": 13,
-     "minutes": 747,
-     "points": 372,
-     "rebounds": 260,
-     "assists": 43,
+     "games": 33,
+     "started": 14,
+     "minutes": 778.3,
+     "points": 388,
+     "rebounds": 271,
+     "assists": 45,
      "steals": 26,
      "blocks": 38,
-     "turnovers": 39,
-     "fgMade": 148,
-     "fgAttempted": 304,
+     "turnovers": 42,
+     "fgMade": 154,
+     "fgAttempted": 320,
      "threeMade": 30,
-     "threeAttempted": 98,
-     "ftMade": 46,
-     "ftAttempted": 61
+     "threeAttempted": 103,
+     "ftMade": 50,
+     "ftAttempted": 68
     }
    },
    "lastFull": {
@@ -426,19 +426,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397475.png",
    "current": {
     "regular": {
-     "games": 31,
-     "started": 2,
-     "minutes": 522.8,
-     "points": 208,
-     "rebounds": 55,
+     "games": 32,
+     "started": 3,
+     "minutes": 552.3,
+     "points": 214,
+     "rebounds": 56,
      "assists": 39,
-     "steals": 4,
-     "blocks": 3,
-     "turnovers": 17,
-     "fgMade": 67,
-     "fgAttempted": 162,
-     "threeMade": 60,
-     "threeAttempted": 147,
+     "steals": 6,
+     "blocks": 4,
+     "turnovers": 18,
+     "fgMade": 69,
+     "fgAttempted": 169,
+     "threeMade": 62,
+     "threeAttempted": 154,
      "ftMade": 14,
      "ftAttempted": 14
     }
@@ -481,6 +481,43 @@
      "ftAttempted": 26
     }
    }
+  },
+  {
+   "id": "amentna01",
+   "name": "Nate Ament",
+   "number": "15",
+   "position": "SF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 10\"",
+    "weight": 211,
+    "birthDate": "2006-12-10",
+    "experience": 0,
+    "college": "Tennessee",
+    "birthPlace": "Manassas, VA"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
+   "current": {
+    "regular": {
+     "games": 27,
+     "started": 5,
+     "minutes": 513.3,
+     "points": 189,
+     "rebounds": 83,
+     "assists": 19,
+     "steals": 10,
+     "blocks": 6,
+     "turnovers": 25,
+     "fgMade": 61,
+     "fgAttempted": 148,
+     "threeMade": 22,
+     "threeAttempted": 71,
+     "ftMade": 45,
+     "ftAttempted": 56
+    }
+   },
+   "lastFull": {},
+   "lastToDate": {}
   },
   {
    "id": "turnemy01",
@@ -554,43 +591,6 @@
      "ftAttempted": 98
     }
    }
-  },
-  {
-   "id": "amentna01",
-   "name": "Nate Ament",
-   "number": "15",
-   "position": "SF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 10\"",
-    "weight": 211,
-    "birthDate": "2006-12-10",
-    "experience": 0,
-    "college": "Tennessee",
-    "birthPlace": "Manassas, VA"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
-   "current": {
-    "regular": {
-     "games": 26,
-     "started": 5,
-     "minutes": 495.3,
-     "points": 180,
-     "rebounds": 80,
-     "assists": 19,
-     "steals": 10,
-     "blocks": 6,
-     "turnovers": 25,
-     "fgMade": 59,
-     "fgAttempted": 143,
-     "threeMade": 21,
-     "threeAttempted": 68,
-     "ftMade": 41,
-     "ftAttempted": 52
-    }
-   },
-   "lastFull": {},
-   "lastToDate": {}
   },
   {
    "id": "diengou01",
@@ -681,21 +681,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 0,
-     "minutes": 352.5,
-     "points": 166,
-     "rebounds": 53,
-     "assists": 61,
-     "steals": 14,
+     "minutes": 379,
+     "points": 182,
+     "rebounds": 57,
+     "assists": 67,
+     "steals": 19,
      "blocks": 1,
-     "turnovers": 33,
-     "fgMade": 52,
-     "fgAttempted": 120,
-     "threeMade": 18,
-     "threeAttempted": 64,
-     "ftMade": 44,
-     "ftAttempted": 52
+     "turnovers": 35,
+     "fgMade": 58,
+     "fgAttempted": 131,
+     "threeMade": 19,
+     "threeAttempted": 69,
+     "ftMade": 47,
+     "ftAttempted": 55
     }
    },
    "lastFull": {
@@ -754,19 +754,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png",
    "current": {
     "regular": {
-     "games": 15,
-     "started": 5,
-     "minutes": 318.5,
-     "points": 86,
-     "rebounds": 41,
+     "games": 16,
+     "started": 6,
+     "minutes": 335,
+     "points": 89,
+     "rebounds": 42,
      "assists": 23,
      "steals": 5,
      "blocks": 4,
-     "turnovers": 11,
-     "fgMade": 30,
-     "fgAttempted": 71,
-     "threeMade": 16,
-     "threeAttempted": 49,
+     "turnovers": 13,
+     "fgMade": 31,
+     "fgAttempted": 73,
+     "threeMade": 17,
+     "threeAttempted": 51,
      "ftMade": 10,
      "ftAttempted": 12
     }
@@ -825,19 +825,19 @@
    },
    "current": {
     "regular": {
-     "games": 15,
+     "games": 16,
      "started": 1,
-     "minutes": 211.6,
-     "points": 104,
-     "rebounds": 13,
-     "assists": 8,
-     "steals": 12,
+     "minutes": 227.7,
+     "points": 107,
+     "rebounds": 14,
+     "assists": 9,
+     "steals": 13,
      "blocks": 0,
-     "turnovers": 6,
-     "fgMade": 35,
-     "fgAttempted": 97,
-     "threeMade": 22,
-     "threeAttempted": 61,
+     "turnovers": 8,
+     "fgMade": 36,
+     "fgAttempted": 103,
+     "threeMade": 23,
+     "threeAttempted": 67,
      "ftMade": 12,
      "ftAttempted": 16
     }
@@ -898,21 +898,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277922.png",
    "current": {
     "regular": {
-     "games": 18,
+     "games": 19,
      "started": 2,
-     "minutes": 187.8,
-     "points": 27,
-     "rebounds": 40,
-     "assists": 11,
+     "minutes": 204.2,
+     "points": 32,
+     "rebounds": 41,
+     "assists": 12,
      "steals": 5,
      "blocks": 1,
-     "turnovers": 11,
-     "fgMade": 11,
-     "fgAttempted": 22,
+     "turnovers": 13,
+     "fgMade": 13,
+     "fgAttempted": 24,
      "threeMade": 0,
      "threeAttempted": 1,
-     "ftMade": 5,
-     "ftAttempted": 6
+     "ftMade": 6,
+     "ftAttempted": 8
     }
    },
    "lastFull": {
@@ -1045,6 +1045,41 @@
    }
   },
   {
+   "id": "markobo01",
+   "name": "Bogoljub Markovic",
+   "number": "23",
+   "position": "PF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 11\"",
+    "weight": 210,
+    "birthDate": "2005-07-12",
+    "experience": 0
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214989.png",
+   "current": {
+    "regular": {
+     "games": 6,
+     "started": 0,
+     "minutes": 38.7,
+     "points": 4,
+     "rebounds": 9,
+     "assists": 3,
+     "steals": 0,
+     "blocks": 0,
+     "turnovers": 0,
+     "fgMade": 2,
+     "fgAttempted": 4,
+     "threeMade": 0,
+     "threeAttempted": 1,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   },
+   "lastFull": {},
+   "lastToDate": {}
+  },
+  {
    "id": "ryanco01",
    "name": "Cormac Ryan",
    "number": "30",
@@ -1061,19 +1096,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png",
    "current": {
     "regular": {
-     "games": 4,
+     "games": 5,
      "started": 0,
-     "minutes": 27.4,
+     "minutes": 32.9,
      "points": 18,
      "rebounds": 4,
-     "assists": 2,
+     "assists": 4,
      "steals": 2,
      "blocks": 0,
      "turnovers": 2,
      "fgMade": 6,
-     "fgAttempted": 11,
+     "fgAttempted": 12,
      "threeMade": 5,
-     "threeAttempted": 7,
+     "threeAttempted": 8,
      "ftMade": 1,
      "ftAttempted": 2
     }
@@ -1097,41 +1132,6 @@
      "ftAttempted": 26
     }
    },
-   "lastToDate": {}
-  },
-  {
-   "id": "markobo01",
-   "name": "Bogoljub Markovic",
-   "number": "23",
-   "position": "PF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 11\"",
-    "weight": 210,
-    "birthDate": "2005-07-12",
-    "experience": 0
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214989.png",
-   "current": {
-    "regular": {
-     "games": 5,
-     "started": 0,
-     "minutes": 21.7,
-     "points": 2,
-     "rebounds": 5,
-     "assists": 1,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 1,
-     "fgAttempted": 1,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastFull": {},
    "lastToDate": {}
   },
   {
