@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:23:43.076Z",
+ "updatedAt": "2026-12-28T23:23:50.859Z",
  "teams": {
   "ATL": [
    {
@@ -7,7 +7,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Achilles (tendinitis)",
-    "returnDate": "2027-01-10"
+    "returnDate": "2027-01-07"
    },
    {
     "name": "Asa Newell",
@@ -35,14 +35,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-07"
    },
    {
     "name": "Mouhamed Gueye",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
-    "returnDate": "2027-01-07"
+    "returnDate": "2027-01-11"
    },
    {
     "name": "Corey Kispert",
@@ -65,9 +65,9 @@
    {
     "name": "Coby White",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin (strain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Kon Knueppel",
@@ -141,23 +141,23 @@
    {
     "name": "Kyrie Irving",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "P.J. Washington",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Finger (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-04"
    },
    {
     "name": "Tobi Lawal",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle (pinched nerve)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-01"
    }
   ],
   "DEN": [
@@ -294,17 +294,10 @@
     "returnDate": "2027-01-09"
    },
    {
-    "name": "Aaron Nesmith",
+    "name": "Jarace Walker",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Johnny Furphy",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
+    "reason": "Illness",
     "returnDate": "2026-12-29"
    },
    {
@@ -343,11 +336,6 @@
     "gameTimeDecision": true,
     "reason": "Foot (soreness)",
     "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Brandon Ingram",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false
    },
    {
     "name": "Darius Garland",
@@ -560,9 +548,7 @@
    {
     "name": "Alex Caruso",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-29"
+    "gameTimeDecision": false
    },
    {
     "name": "Isaiah Hartenstein",
