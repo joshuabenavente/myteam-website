@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:24:00.072Z",
+ "updatedAt": "2026-12-28T02:24:01.995Z",
  "teams": {
   "ATL": [
    {
@@ -627,13 +627,6 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Joel Embiid",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "LeBron James",
     "status": "Out",
     "gameTimeDecision": false,
@@ -692,6 +685,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Donovan Clingan",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-29"
    }
   ],
   "SAC": [
