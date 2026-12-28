@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:24:08.645Z",
+ "updatedAt": "2026-12-28T01:24:00.072Z",
  "teams": {
   "ATL": [
    {
@@ -255,13 +255,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Stephen Curry",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Elbow",
-    "returnDate": "2026-12-27"
    }
   ],
   "IND": [
@@ -366,13 +359,6 @@
     "gameTimeDecision": false,
     "reason": "Quadriceps (bruise)",
     "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Austin Reaves",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-27"
    }
   ],
   "MEM": [
@@ -388,6 +374,13 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
+    "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Kris Murray",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (soreness)",
     "returnDate": "2026-12-29"
    },
    {
@@ -412,24 +405,10 @@
     "returnDate": "2027-01-03"
    },
    {
-    "name": "Kris Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-27"
-   },
-   {
     "name": "Lawson Lovering",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Toe (sprain)",
-    "returnDate": "2026-12-27"
-   },
-   {
-    "name": "Scotty Pippen Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
     "returnDate": "2026-12-27"
    }
   ],
@@ -505,13 +484,6 @@
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
     "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Jonathan Kuminga",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-27"
    }
   ],
   "NYK": [
@@ -840,6 +812,13 @@
     "gameTimeDecision": false,
     "reason": "Foot",
     "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Josh Okogie",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2026-12-30"
    }
   ],
   "WAS": [
@@ -870,6 +849,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Will Riley",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Head",
+    "returnDate": "2026-12-30"
    }
   ]
  }
