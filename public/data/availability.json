@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:23:55.813Z",
+ "updatedAt": "2026-12-28T20:23:45.069Z",
  "teams": {
   "ATL": [
    {
@@ -100,10 +100,10 @@
     "returnDate": "2027-01-04"
    },
    {
-    "name": "Patrick Williams",
+    "name": "Nic Claxton",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Hamstring (soreness)",
+    "reason": "Foot",
     "returnDate": "2026-12-29"
    }
   ],
@@ -134,9 +134,9 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Kyrie Irving",
@@ -162,18 +162,11 @@
   ],
   "DEN": [
    {
-    "name": "DeMar DeRozan",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Personal",
-    "returnDate": "2027-01-02"
-   },
-   {
     "name": "Spencer Jones",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Trevon Brazile",
@@ -472,46 +465,39 @@
     "returnDate": "2027-01-18"
    },
    {
+    "name": "Bones Hyland",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-31"
+   },
+   {
     "name": "Joan Beringer",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2026-12-28"
+    "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Jonathan Kuminga",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Shoulder (sprain)",
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Terrence Shannon Jr.",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
-    "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Bones Hyland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Donte DiVincenzo",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Achilles",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Jaylen Clark",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-28"
-   },
-   {
-    "name": "Jonathan Kuminga",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-28"
+    "returnDate": "2026-12-31"
    }
   ],
   "NYK": [
@@ -606,9 +592,9 @@
    {
     "name": "Franz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Goga Bitadze",
@@ -648,9 +634,9 @@
    {
     "name": "Paolo Banchero",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2027-01-05"
    }
   ],
   "PHI": [
