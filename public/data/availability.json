@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:23:55.583Z",
+ "updatedAt": "2026-12-29T22:23:48.669Z",
  "teams": {
   "ATL": [
    {
@@ -15,13 +15,6 @@
     "gameTimeDecision": false,
     "reason": "Toe",
     "returnDate": "2027-03-17"
-   },
-   {
-    "name": "CJ McCollum",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Calf (strain)",
-    "returnDate": "2026-12-29"
    },
    {
     "name": "Henri Veesaar",
@@ -43,13 +36,15 @@
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-01-11"
-   },
+   }
+  ],
+  "BOS": [
    {
-    "name": "Corey Kispert",
+    "name": "Devin Carter",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-29"
+    "reason": "Wrist (sprain)",
+    "returnDate": "2026-12-30"
    }
   ],
   "BKN": [
@@ -98,20 +93,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2027-01-04"
-   },
-   {
-    "name": "Nic Claxton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Zach Collins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-29"
    }
   ],
   "CLE": [
@@ -502,6 +483,15 @@
     "returnDate": "2026-12-31"
    }
   ],
+  "NOP": [
+   {
+    "name": "Saddiq Bey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-30"
+   }
+  ],
   "NYK": [
    {
     "name": "Miles McBride",
@@ -777,6 +767,20 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Immanuel Quickley",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Finger",
+    "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Nate Bittle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Lower Leg (inflammation)",
+    "returnDate": "2026-12-30"
    }
   ],
   "UTA": [
