@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:23:54.574Z",
+ "updatedAt": "2026-12-29T16:23:44.612Z",
  "teams": {
   "ATL": [
    {
@@ -105,13 +105,20 @@
     "gameTimeDecision": true,
     "reason": "Foot",
     "returnDate": "2026-12-29"
+   },
+   {
+    "name": "Zach Collins",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-29"
    }
   ],
   "CLE": [
    {
     "name": "Jaylon Tyson",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-31"
    },
@@ -229,24 +236,10 @@
   ],
   "GSW": [
    {
-    "name": "Al Horford",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Rest",
-    "returnDate": "2026-12-30"
-   },
-   {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (soreness)",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Rest",
     "returnDate": "2026-12-30"
    },
    {
@@ -271,9 +264,23 @@
     "returnDate": "2027-01-15"
    },
    {
+    "name": "Al Horford",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2026-12-30"
+   },
+   {
     "name": "Stephen Curry",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Knee (bruise)",
     "returnDate": "2026-12-30"
    },
@@ -460,15 +467,8 @@
    {
     "name": "Bones Hyland",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-31"
-   },
-   {
-    "name": "Jaylen Clark",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-31"
    },
    {
@@ -488,8 +488,15 @@
    {
     "name": "Terrence Shannon Jr.",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Wrist (bruise)",
+    "returnDate": "2026-12-31"
+   },
+   {
+    "name": "Jaylen Clark",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (strain)",
     "returnDate": "2026-12-31"
    }
   ],
@@ -638,14 +645,14 @@
    {
     "name": "Dillon Brooks",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (strain)",
     "returnDate": "2026-12-30"
    },
    {
     "name": "Koa Peat",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-30"
    },
@@ -774,7 +781,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-05"
    }
   ],
   "UTA": [
