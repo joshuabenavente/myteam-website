@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-29T08:22:34.454Z",
+ "updatedAt": "2026-12-29T14:22:59.227Z",
  "teamGamesPlayed": {
   "regular": 33,
   "playoffs": 0
@@ -1082,61 +1082,6 @@
    }
   },
   {
-   "id": "bufkiko01",
-   "name": "Kobe Bufkin",
-   "number": "0",
-   "position": "SG",
-   "twoWay": true,
-   "bio": {
-    "height": "6' 4\"",
-    "weight": 195,
-    "birthDate": "2003-09-21",
-    "experience": 3,
-    "college": "Michigan",
-    "birthPlace": "Grand Rapids, MI"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683736.png",
-   "current": {
-    "regular": {
-     "games": 1,
-     "started": 0,
-     "minutes": 1.5,
-     "points": 0,
-     "rebounds": 0,
-     "assists": 0,
-     "steals": 0,
-     "blocks": 0,
-     "turnovers": 0,
-     "fgMade": 0,
-     "fgAttempted": 0,
-     "threeMade": 0,
-     "threeAttempted": 0,
-     "ftMade": 0,
-     "ftAttempted": 0
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 16,
-     "started": 1,
-     "minutes": 119.8,
-     "points": 46,
-     "rebounds": 13,
-     "assists": 10,
-     "steals": 2,
-     "blocks": 3,
-     "turnovers": 5,
-     "fgMade": 15,
-     "fgAttempted": 50,
-     "threeMade": 5,
-     "threeAttempted": 26,
-     "ftMade": 11,
-     "ftAttempted": 12
-    }
-   },
-   "lastToDate": {}
-  },
-  {
    "id": "ingraha01",
    "name": "Harrison Ingram",
    "number": "00",
@@ -1245,6 +1190,58 @@
    },
    "lastFull": {},
    "lastToDate": {}
+  },
+  {
+   "id": "hepbuch01",
+   "name": "Chucky Hepburn",
+   "position": "PG",
+   "twoWay": true,
+   "bio": {
+    "height": "6' 0\"",
+    "weight": 190,
+    "birthDate": "2003-02-09",
+    "experience": 1,
+    "college": "Wisconsin, Louisville"
+   },
+   "current": {},
+   "lastFull": {
+    "regular": {
+     "games": 2,
+     "started": 0,
+     "minutes": 13.3,
+     "points": 0,
+     "rebounds": 1,
+     "assists": 2,
+     "steals": 1,
+     "blocks": 0,
+     "turnovers": 1,
+     "fgMade": 0,
+     "fgAttempted": 6,
+     "threeMade": 0,
+     "threeAttempted": 5,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 2,
+     "started": 0,
+     "minutes": 13.3,
+     "points": 0,
+     "rebounds": 1,
+     "assists": 2,
+     "steals": 1,
+     "blocks": 0,
+     "turnovers": 1,
+     "fgMade": 0,
+     "fgAttempted": 6,
+     "threeMade": 0,
+     "threeAttempted": 5,
+     "ftMade": 0,
+     "ftAttempted": 0
+    }
+   }
   }
  ]
 }

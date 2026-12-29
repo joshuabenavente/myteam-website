@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-29T08:21:17.282Z",
+ "updatedAt": "2026-12-29T14:21:43.236Z",
  "teamGamesPlayed": {
   "regular": 32,
   "playoffs": 0
@@ -780,6 +780,79 @@
     }
    },
    "lastToDate": {}
+  },
+  {
+   "id": "trentga02",
+   "name": "Gary Trent Jr.",
+   "number": "2",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 5\"",
+    "weight": 204,
+    "birthDate": "1999-01-18",
+    "experience": 8,
+    "college": "Duke",
+    "birthPlace": "Columbus, OH"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+   "current": {
+    "regular": {
+     "games": 16,
+     "started": 1,
+     "minutes": 227.7,
+     "points": 107,
+     "rebounds": 14,
+     "assists": 9,
+     "steals": 13,
+     "blocks": 0,
+     "turnovers": 8,
+     "fgMade": 36,
+     "fgAttempted": 103,
+     "threeMade": 23,
+     "threeAttempted": 67,
+     "ftMade": 12,
+     "ftAttempted": 16
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 65,
+     "started": 21,
+     "minutes": 1378.1,
+     "points": 529,
+     "rebounds": 67,
+     "assists": 79,
+     "steals": 34,
+     "blocks": 3,
+     "turnovers": 41,
+     "fgMade": 183,
+     "fgAttempted": 473,
+     "threeMade": 123,
+     "threeAttempted": 342,
+     "ftMade": 40,
+     "ftAttempted": 52
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 30,
+     "started": 17,
+     "minutes": 803.6,
+     "points": 288,
+     "rebounds": 41,
+     "assists": 49,
+     "steals": 25,
+     "blocks": 2,
+     "turnovers": 22,
+     "fgMade": 99,
+     "fgAttempted": 253,
+     "threeMade": 65,
+     "threeAttempted": 175,
+     "ftMade": 25,
+     "ftAttempted": 31
+    }
+   }
   },
   {
    "id": "pottemi01",
