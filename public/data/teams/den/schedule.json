@@ -638,7 +638,11 @@
    "startUtc": "2026-12-29T03:30:00Z",
    "home": true,
    "opponent": "MIN",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBC",
