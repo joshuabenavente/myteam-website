@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T22:23:48.669Z",
+ "updatedAt": "2026-12-29T23:23:44.130Z",
  "teams": {
   "ATL": [
    {
@@ -70,20 +70,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-07"
-   },
-   {
-    "name": "Moussa Diabate",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Concussion",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Naz Reid",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee (tendinitis)",
-    "returnDate": "2026-12-29"
    }
   ],
   "CHI": [
@@ -289,20 +275,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
-   },
-   {
-    "name": "Jarace Walker",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Pascal Siakam",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2026-12-29"
    }
   ],
   "LAC": [
@@ -314,11 +286,11 @@
     "returnDate": "2026-12-31"
    },
    {
-    "name": "Isaiah Jackson",
+    "name": "Darius Garland",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-29"
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Jordan Miller",
@@ -326,20 +298,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Baba Miller",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot (soreness)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Darius Garland",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
    }
   ],
   "LAL": [
@@ -496,9 +454,9 @@
    {
     "name": "Miles McBride",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-06"
    },
    {
     "name": "Mohamed Diawara",
@@ -506,6 +464,13 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Landry Shamet",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (strain)",
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Tyler Nickel",
