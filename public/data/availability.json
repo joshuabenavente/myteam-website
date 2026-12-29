@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:23:44.701Z",
+ "updatedAt": "2026-12-29T18:23:51.828Z",
  "teams": {
   "ATL": [
    {
@@ -213,18 +213,18 @@
     "returnDate": "2026-12-30"
    },
    {
+    "name": "John Collins",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2027-01-05"
+   },
+   {
     "name": "Taurean Prince",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "John Collins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-30"
    },
    {
     "name": "Tolu Smith",
@@ -454,6 +454,13 @@
     "gameTimeDecision": false,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Ryan Rollins",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2026-12-31"
    }
   ],
   "MIN": [
@@ -627,6 +634,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "Jaylen Brown",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring",
+    "returnDate": "2026-12-30"
+   },
+   {
     "name": "Joel Embiid",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -713,7 +727,7 @@
     "name": "Leaky Black",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Ankle (soreness)",
+    "reason": "Foot (soreness)",
     "returnDate": "2026-12-31"
    }
   ],
