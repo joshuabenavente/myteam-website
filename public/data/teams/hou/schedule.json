@@ -668,6 +668,11 @@
    "status": "scheduled",
    "broadcasts": [
     {
+     "name": "NBA TV",
+     "scope": "national",
+     "kind": "tv"
+    },
+    {
      "name": "SCHN/SCHN+",
      "scope": "local",
      "kind": "tv"

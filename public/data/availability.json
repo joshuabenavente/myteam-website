@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T00:23:48.745Z",
+ "updatedAt": "2026-12-29T01:23:57.663Z",
  "teams": {
   "ATL": [
    {
@@ -267,7 +267,7 @@
     "name": "Stephen Curry",
     "status": "Out",
     "gameTimeDecision": false,
-    "reason": "Knee",
+    "reason": "Knee (bruise)",
     "returnDate": "2026-12-30"
    }
   ],
@@ -606,6 +606,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "Joel Embiid",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (sprain)",
+    "returnDate": "2026-12-29"
+   },
+   {
     "name": "LeBron James",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -664,13 +671,6 @@
     "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Robert Williams III",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Rest",
-    "returnDate": "2026-12-29"
    }
   ],
   "SAC": [
@@ -690,10 +690,10 @@
    },
    {
     "name": "Leaky Black",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-31"
    }
   ],
   "SAS": [

@@ -790,6 +790,11 @@
    "status": "scheduled",
    "broadcasts": [
     {
+     "name": "NBA TV",
+     "scope": "national",
+     "kind": "tv"
+    },
+    {
      "name": "KFAA",
      "scope": "local",
      "kind": "tv"
@@ -1759,11 +1764,6 @@
    "opponent": "MIN",
    "status": "scheduled",
    "broadcasts": [
-    {
-     "name": "NBA TV",
-     "scope": "national",
-     "kind": "tv"
-    },
     {
      "name": "KFAA",
      "scope": "local",

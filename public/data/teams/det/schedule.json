@@ -683,11 +683,6 @@
    "status": "scheduled",
    "broadcasts": [
     {
-     "name": "NBA TV",
-     "scope": "national",
-     "kind": "tv"
-    },
-    {
      "name": "TV20 Detroit/DAZN-DET",
      "scope": "local",
      "kind": "tv"
@@ -1414,6 +1409,11 @@
    "opponent": "MIA",
    "status": "scheduled",
    "broadcasts": [
+    {
+     "name": "NBA TV",
+     "scope": "national",
+     "kind": "tv"
+    },
     {
      "name": "TV20 Detroit/DAZN-DET",
      "scope": "local",
