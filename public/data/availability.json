@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T01:23:57.663Z",
+ "updatedAt": "2026-12-29T02:23:45.040Z",
  "teams": {
   "ATL": [
    {
@@ -162,6 +162,13 @@
   ],
   "DEN": [
    {
+    "name": "Rui Hachimura",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-31"
+   },
+   {
     "name": "Spencer Jones",
     "status": "Out",
     "gameTimeDecision": false,
@@ -174,13 +181,6 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-28"
    }
   ],
   "DET": [
@@ -348,10 +348,10 @@
   "LAL": [
    {
     "name": "Cameron Carr",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hip (bruise)",
-    "returnDate": "2026-12-29"
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Luka Doncic",
@@ -647,9 +647,9 @@
    {
     "name": "Damian Lillard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Calf (soreness)",
-    "returnDate": "2027-01-02"
+    "returnDate": "2026-12-29"
    },
    {
     "name": "Shaedon Sharpe",
@@ -669,7 +669,7 @@
     "name": "Donovan Clingan",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle",
+    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
    }
   ],
