@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:23:51.828Z",
+ "updatedAt": "2026-12-29T19:23:56.327Z",
  "teams": {
   "ATL": [
    {
@@ -250,20 +250,6 @@
     "returnDate": "2027-01-15"
    },
    {
-    "name": "Kristaps Porzingis",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2027-01-06"
-   },
-   {
-    "name": "Moses Moody",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (surgery)",
-    "returnDate": "2027-01-15"
-   },
-   {
     "name": "Al Horford",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -271,10 +257,10 @@
     "returnDate": "2026-12-30"
    },
    {
-    "name": "Draymond Green",
+    "name": "Anthony Davis",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Rest",
+    "reason": "Not Injury Related",
     "returnDate": "2026-12-30"
    },
    {
@@ -518,9 +504,9 @@
    {
     "name": "Mohamed Diawara",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Calf (strain)",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Tyler Nickel",
@@ -597,13 +583,6 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "Jase Richardson",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Concussion",
-    "returnDate": "2026-12-29"
-   },
-   {
     "name": "Jonathan Isaac",
     "status": "Out",
     "gameTimeDecision": false,
@@ -666,9 +645,9 @@
    {
     "name": "Koa Peat",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Mark Williams",
@@ -809,9 +788,9 @@
    {
     "name": "Josh Green",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Josh Okogie",
@@ -844,11 +823,32 @@
     "returnDate": "2027-02-25"
    },
    {
+    "name": "Kristaps Porzingis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2027-01-15"
+   },
+   {
+    "name": "Moses Moody",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (surgery)",
+    "returnDate": "2027-01-15"
+   },
+   {
     "name": "Tristan Vukcevic",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Draymond Green",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Not Injury Related",
+    "returnDate": "2026-12-30"
    },
    {
     "name": "Kyshawn George",
