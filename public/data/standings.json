@@ -74,13 +74,13 @@
    "abbr": "TOR",
    "conference": "East",
    "division": "Atlantic",
-   "wins": 12,
+   "wins": 13,
    "losses": 19,
    "divisionRank": 4,
    "conferenceRank": 12,
-   "divisionGamesBehind": 11,
+   "divisionGamesBehind": 10.5,
    "home": {
-    "wins": 7,
+    "wins": 8,
     "losses": 8
    },
    "road": {
@@ -91,7 +91,7 @@
     "wins": 4,
     "losses": 6
    },
-   "streak": "L3"
+   "streak": "W1"
   },
   "BKN": {
    "abbr": "BKN",
@@ -673,23 +673,23 @@
    "conference": "West",
    "division": "Southwest",
    "wins": 8,
-   "losses": 25,
+   "losses": 26,
    "divisionRank": 5,
    "conferenceRank": 13,
-   "divisionGamesBehind": 19.5,
+   "divisionGamesBehind": 20,
    "home": {
     "wins": 4,
     "losses": 15
    },
    "road": {
     "wins": 4,
-    "losses": 10
+    "losses": 11
    },
    "lastTen": {
     "wins": 1,
     "losses": 9
    },
-   "streak": "L7"
+   "streak": "L8"
   }
  }
 }
