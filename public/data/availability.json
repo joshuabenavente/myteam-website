@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:23:51.331Z",
+ "updatedAt": "2026-12-29T21:23:55.583Z",
  "teams": {
   "ATL": [
    {
@@ -276,6 +276,15 @@
     "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2026-12-30"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "Tari Eason",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thigh",
+    "returnDate": "2026-12-29"
    }
   ],
   "IND": [
@@ -614,8 +623,8 @@
    },
    {
     "name": "Jaylen Brown",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-30"
    },
@@ -658,13 +667,6 @@
    }
   ],
   "POR": [
-   {
-    "name": "Damian Lillard",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Calf (soreness)",
-    "returnDate": "2026-12-29"
-   },
    {
     "name": "Shaedon Sharpe",
     "status": "Out",
