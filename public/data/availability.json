@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:23:43.809Z",
+ "updatedAt": "2026-12-30T18:23:47.780Z",
  "teams": {
   "ATL": [
    {
@@ -41,10 +41,10 @@
   "BOS": [
    {
     "name": "Devin Carter",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Wrist (sprain)",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-01"
    }
   ],
   "BKN": [
@@ -480,13 +480,6 @@
     "returnDate": "2027-01-02"
    },
    {
-    "name": "Landry Shamet",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Calf (strain)",
-    "returnDate": "2026-12-30"
-   },
-   {
     "name": "Tyler Nickel",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -787,6 +780,13 @@
     "returnDate": "2027-01-15"
    },
    {
+    "name": "Kyshawn George",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (soreness)",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Moses Moody",
     "status": "Out",
     "gameTimeDecision": false,
@@ -801,6 +801,13 @@
     "returnDate": "2027-01-05"
    },
    {
+    "name": "Will Riley",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Head",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Draymond Green",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -812,20 +819,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Foot",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Kyshawn George",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (soreness)",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Will Riley",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Head",
     "returnDate": "2026-12-30"
    }
   ]
