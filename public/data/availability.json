@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:23:47.156Z",
+ "updatedAt": "2026-12-30T21:24:02.105Z",
  "teams": {
   "ATL": [
    {
@@ -166,9 +166,9 @@
    {
     "name": "Rui Hachimura",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Illness",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Spencer Jones",
@@ -259,6 +259,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Gary Payton II",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-30"
+   },
+   {
     "name": "Will Richard",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -267,6 +274,20 @@
    }
   ],
   "HOU": [
+   {
+    "name": "Kevin Durant",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Rest",
+    "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Alperen Sengun",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hand",
+    "returnDate": "2026-12-30"
+   },
    {
     "name": "Julian Phillips",
     "status": "Day-To-Day",
