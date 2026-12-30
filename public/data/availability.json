@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:23:44.353Z",
+ "updatedAt": "2026-12-30T23:23:52.146Z",
  "teams": {
   "ATL": [
    {
@@ -79,20 +79,6 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2027-01-04"
-   },
-   {
-    "name": "Nic Claxton",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Zach Collins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-30"
    }
   ],
   "CLE": [
@@ -192,13 +178,6 @@
     "gameTimeDecision": false,
     "reason": "Knee",
     "returnDate": "2027-01-10"
-   },
-   {
-    "name": "Jalen Duren",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-30"
    },
    {
     "name": "John Collins",
@@ -471,9 +450,16 @@
    {
     "name": "Bones Hyland",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Jaylen Clark",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Joan Beringer",
@@ -495,13 +481,6 @@
     "gameTimeDecision": false,
     "reason": "Wrist (bruise)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Jaylen Clark",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring (strain)",
-    "returnDate": "2026-12-31"
    }
   ],
   "NOP": [
@@ -571,13 +550,6 @@
     "gameTimeDecision": false,
     "reason": "Leg (fracture)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Jaylin Williams",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2027-01-06"
    },
    {
     "name": "Thomas Sorber",
@@ -762,6 +734,13 @@
   ],
   "TOR": [
    {
+    "name": "Immanuel Quickley",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Finger",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -781,20 +760,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Immanuel Quickley",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Finger",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Nate Bittle",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Lower Leg (inflammation)",
-    "returnDate": "2026-12-30"
    }
   ],
   "UTA": [
