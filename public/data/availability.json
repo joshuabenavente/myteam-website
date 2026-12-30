@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:23:47.780Z",
+ "updatedAt": "2026-12-30T19:23:52.193Z",
  "teams": {
   "ATL": [
    {
@@ -79,6 +79,20 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2027-01-04"
+   },
+   {
+    "name": "Nic Claxton",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Zach Collins",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-30"
    }
   ],
   "CLE": [
@@ -108,9 +122,9 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (sprain)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-04"
    },
    {
     "name": "Kyrie Irving",
@@ -295,9 +309,9 @@
    {
     "name": "Bradley Beal",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Darius Garland",
@@ -535,9 +549,9 @@
    {
     "name": "Franz Wagner",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Goga Bitadze",
@@ -551,7 +565,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (surgery)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Jonathan Isaac",
@@ -680,14 +694,14 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Keldon Johnson",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Maliq Brown",
@@ -747,7 +761,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-04"
    },
    {
     "name": "Jusuf Nurkic",
@@ -755,9 +769,23 @@
     "gameTimeDecision": false,
     "reason": "Foot",
     "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Jaxson Hayes",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
+    "returnDate": "2026-12-30"
    }
   ],
   "WAS": [
+   {
+    "name": "Draymond Green",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Not Injury Related",
+    "returnDate": "2027-01-05"
+   },
    {
     "name": "Jamir Watkins",
     "status": "Out",
@@ -806,13 +834,6 @@
     "gameTimeDecision": false,
     "reason": "Head",
     "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Draymond Green",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
-    "returnDate": "2026-12-30"
    },
    {
     "name": "Felix Okpara",
