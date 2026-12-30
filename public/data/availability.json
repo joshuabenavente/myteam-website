@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:23:44.130Z",
+ "updatedAt": "2026-12-30T00:23:41.914Z",
  "teams": {
   "ATL": [
    {
@@ -203,6 +203,13 @@
   ],
   "GSW": [
    {
+    "name": "Anthony Davis",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Not Injury Related",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "De'Anthony Melton",
     "status": "Out",
     "gameTimeDecision": true,
@@ -221,13 +228,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Rest",
-    "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Anthony Davis",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Not Injury Related",
     "returnDate": "2026-12-30"
    },
    {
@@ -332,6 +332,13 @@
     "returnDate": "2027-01-05"
    },
    {
+    "name": "Kris Murray",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back (soreness)",
+    "returnDate": "2027-01-03"
+   },
+   {
     "name": "Quinten Post",
     "status": "Out",
     "gameTimeDecision": false,
@@ -351,13 +358,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Kris Murray",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back (soreness)",
-    "returnDate": "2026-12-29"
    },
    {
     "name": "Lawson Lovering",
@@ -690,24 +690,10 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "Jordan McLaughlin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-29"
-   },
-   {
     "name": "Maliq Brown",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
     "returnDate": "2026-12-29"
    }
   ],
@@ -764,18 +750,11 @@
     "returnDate": "2027-01-01"
    },
    {
-    "name": "Josh Okogie",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-30"
-   },
-   {
     "name": "Jusuf Nurkic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Foot",
-    "returnDate": "2026-12-30"
+    "returnDate": "2027-01-01"
    }
   ],
   "WAS": [
