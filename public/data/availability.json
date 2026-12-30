@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T21:24:02.105Z",
+ "updatedAt": "2026-12-30T22:23:44.353Z",
  "teams": {
   "ATL": [
    {
@@ -275,6 +275,13 @@
   ],
   "HOU": [
    {
+    "name": "Fred VanVleet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Kevin Durant",
     "status": "Out",
     "gameTimeDecision": false,
@@ -347,6 +354,20 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Baba Miller",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2026-12-31"
+   },
+   {
+    "name": "Keaton Wagler",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Shoulder",
+    "returnDate": "2026-12-31"
    }
   ],
   "LAL": [
@@ -418,6 +439,13 @@
     "returnDate": "2027-01-05"
    },
    {
+    "name": "Kyle Kuzma",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Abdomen (soreness)",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Myles Turner",
     "status": "Out",
     "gameTimeDecision": false,
@@ -425,18 +453,11 @@
     "returnDate": "2027-01-12"
    },
    {
-    "name": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Abdomen (soreness)",
-    "returnDate": "2026-12-31"
-   },
-   {
     "name": "Ryan Rollins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-01"
    }
   ],
   "MIN": [
@@ -485,18 +506,18 @@
   ],
   "NOP": [
    {
-    "name": "Saddiq Bey",
+    "name": "Michael Porter Jr.",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Illness",
     "returnDate": "2026-12-31"
    },
    {
-    "name": "Michael Porter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "name": "Saddiq Bey",
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Illness",
-    "returnDate": "2026-12-30"
+    "returnDate": "2026-12-31"
    }
   ],
   "NYK": [
@@ -572,7 +593,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Goga Bitadze",
