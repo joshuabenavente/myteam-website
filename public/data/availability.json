@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:23:49.351Z",
+ "updatedAt": "2026-12-30T03:23:55.708Z",
  "teams": {
   "ATL": [
    {
@@ -274,14 +274,14 @@
    {
     "name": "Bradley Beal",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (inflammation)",
     "returnDate": "2026-12-31"
    },
    {
     "name": "Darius Garland",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-31"
    },
@@ -300,13 +300,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (bruise)",
     "returnDate": "2026-12-31"
-   },
-   {
-    "name": "Luka Doncic",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Quadriceps (bruise)",
-    "returnDate": "2026-12-29"
    }
   ],
   "MEM": [
@@ -521,7 +514,7 @@
    {
     "name": "Franz Wagner",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (sprain)",
     "returnDate": "2026-12-31"
    },
@@ -575,20 +568,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring",
     "returnDate": "2026-12-30"
-   },
-   {
-    "name": "Joel Embiid",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-29"
-   },
-   {
-    "name": "LeBron James",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-29"
    }
   ],
   "PHX": [

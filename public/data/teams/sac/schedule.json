@@ -586,7 +586,11 @@
    "startUtc": "2026-12-30T03:00:00Z",
    "home": true,
    "opponent": "PHI",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "NBCSCA/PCK-SAC",
