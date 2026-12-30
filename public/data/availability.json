@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:23:41.421Z",
+ "updatedAt": "2026-12-30T17:23:43.809Z",
  "teams": {
   "ATL": [
    {
@@ -254,6 +254,13 @@
   ],
   "HOU": [
    {
+    "name": "Julian Phillips",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hamstring (strain)",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Tari Eason",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -444,6 +451,13 @@
   "NOP": [
    {
     "name": "Saddiq Bey",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2026-12-31"
+   },
+   {
+    "name": "Michael Porter Jr.",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
@@ -621,6 +635,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle",
     "returnDate": "2027-01-12"
+   },
+   {
+    "name": "Chris Youngblood",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle",
+    "returnDate": "2026-12-31"
    }
   ],
   "SAC": [
