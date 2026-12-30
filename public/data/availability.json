@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:23:52.193Z",
+ "updatedAt": "2026-12-30T20:23:47.156Z",
  "teams": {
   "ATL": [
    {
@@ -157,6 +157,13 @@
   ],
   "DEN": [
    {
+    "name": "Derrick Jones Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Rui Hachimura",
     "status": "Out",
     "gameTimeDecision": true,
@@ -176,13 +183,6 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Derrick Jones Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
-    "returnDate": "2026-12-31"
    }
   ],
   "DET": [
@@ -598,11 +598,18 @@
     "returnDate": "2027-10-01"
    },
    {
-    "name": "Jaylen Brown",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-30"
+    "name": "Joel Embiid",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle",
+    "returnDate": "2027-01-01"
+   },
+   {
+    "name": "LeBron James",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2027-01-01"
    }
   ],
   "PHX": [
