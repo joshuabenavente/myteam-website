@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "lastSeason": "2025-26",
- "updatedAt": "2026-12-31T04:21:20.423Z",
+ "updatedAt": "2026-12-31T11:21:20.811Z",
  "teamGamesPlayed": {
   "regular": 35,
   "playoffs": 0
@@ -24,21 +24,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png",
    "current": {
     "regular": {
-     "games": 34,
-     "started": 34,
-     "minutes": 1059.9,
-     "points": 515,
-     "rebounds": 153,
-     "assists": 179,
-     "steals": 41,
-     "blocks": 17,
-     "turnovers": 90,
-     "fgMade": 188,
-     "fgAttempted": 462,
+     "games": 35,
+     "started": 35,
+     "minutes": 1089.7,
+     "points": 523,
+     "rebounds": 156,
+     "assists": 182,
+     "steals": 42,
+     "blocks": 18,
+     "turnovers": 93,
+     "fgMade": 192,
+     "fgAttempted": 472,
      "threeMade": 35,
-     "threeAttempted": 129,
+     "threeAttempted": 131,
      "ftMade": 104,
-     "ftAttempted": 126
+     "ftAttempted": 127
     }
    },
    "lastFull": {
@@ -77,6 +77,79 @@
      "threeAttempted": 105,
      "ftMade": 87,
      "ftAttempted": 111
+    }
+   }
+  },
+  {
+   "id": "willizi01",
+   "name": "Zion Williamson",
+   "number": "1",
+   "position": "PF",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 6\"",
+    "weight": 284,
+    "birthDate": "2000-07-06",
+    "experience": 6,
+    "college": "Duke",
+    "birthPlace": "Salisbury, NC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
+   "current": {
+    "regular": {
+     "games": 31,
+     "started": 31,
+     "minutes": 1043.5,
+     "points": 687,
+     "rebounds": 167,
+     "assists": 89,
+     "steals": 47,
+     "blocks": 26,
+     "turnovers": 74,
+     "fgMade": 249,
+     "fgAttempted": 440,
+     "threeMade": 15,
+     "threeAttempted": 33,
+     "ftMade": 174,
+     "ftAttempted": 236
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 62,
+     "started": 55,
+     "minutes": 1841.3,
+     "points": 1302,
+     "rebounds": 353,
+     "assists": 199,
+     "steals": 60,
+     "blocks": 34,
+     "turnovers": 126,
+     "fgMade": 484,
+     "fgAttempted": 807,
+     "threeMade": 1,
+     "threeAttempted": 4,
+     "ftMade": 333,
+     "ftAttempted": 465
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 19,
+     "started": 12,
+     "minutes": 541.7,
+     "points": 432,
+     "rebounds": 110,
+     "assists": 64,
+     "steals": 22,
+     "blocks": 10,
+     "turnovers": 49,
+     "fgMade": 148,
+     "fgAttempted": 267,
+     "threeMade": 0,
+     "threeAttempted": 3,
+     "ftMade": 136,
+     "ftAttempted": 179
     }
    }
   },
@@ -150,79 +223,6 @@
      "threeAttempted": 272,
      "ftMade": 110,
      "ftAttempted": 132
-    }
-   }
-  },
-  {
-   "id": "willizi01",
-   "name": "Zion Williamson",
-   "number": "1",
-   "position": "PF",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 284,
-    "birthDate": "2000-07-06",
-    "experience": 6,
-    "college": "Duke",
-    "birthPlace": "Salisbury, NC"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-   "current": {
-    "regular": {
-     "games": 30,
-     "started": 30,
-     "minutes": 1011.2,
-     "points": 670,
-     "rebounds": 162,
-     "assists": 89,
-     "steals": 45,
-     "blocks": 26,
-     "turnovers": 69,
-     "fgMade": 244,
-     "fgAttempted": 425,
-     "threeMade": 15,
-     "threeAttempted": 33,
-     "ftMade": 167,
-     "ftAttempted": 223
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 62,
-     "started": 55,
-     "minutes": 1841.3,
-     "points": 1302,
-     "rebounds": 353,
-     "assists": 199,
-     "steals": 60,
-     "blocks": 34,
-     "turnovers": 126,
-     "fgMade": 484,
-     "fgAttempted": 807,
-     "threeMade": 1,
-     "threeAttempted": 4,
-     "ftMade": 333,
-     "ftAttempted": 465
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 19,
-     "started": 12,
-     "minutes": 541.7,
-     "points": 432,
-     "rebounds": 110,
-     "assists": 64,
-     "steals": 22,
-     "blocks": 10,
-     "turnovers": 49,
-     "fgMade": 148,
-     "fgAttempted": 267,
-     "threeMade": 0,
-     "threeAttempted": 3,
-     "ftMade": 136,
-     "ftAttempted": 179
     }
    }
   },
@@ -315,21 +315,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png",
    "current": {
     "regular": {
-     "games": 31,
-     "started": 29,
-     "minutes": 872,
-     "points": 433,
-     "rebounds": 105,
-     "assists": 93,
+     "games": 32,
+     "started": 30,
+     "minutes": 900.2,
+     "points": 452,
+     "rebounds": 107,
+     "assists": 94,
      "steals": 29,
      "blocks": 12,
      "turnovers": 63,
-     "fgMade": 158,
-     "fgAttempted": 384,
-     "threeMade": 43,
-     "threeAttempted": 141,
-     "ftMade": 74,
-     "ftAttempted": 99
+     "fgMade": 165,
+     "fgAttempted": 398,
+     "threeMade": 45,
+     "threeAttempted": 146,
+     "ftMade": 77,
+     "ftAttempted": 102
     }
    },
    "lastFull": {
@@ -405,21 +405,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277813.png",
    "current": {
     "regular": {
-     "games": 32,
+     "games": 33,
      "started": 17,
-     "minutes": 751.2,
-     "points": 176,
-     "rebounds": 84,
-     "assists": 44,
-     "steals": 41,
+     "minutes": 768.6,
+     "points": 177,
+     "rebounds": 85,
+     "assists": 46,
+     "steals": 42,
      "blocks": 13,
-     "turnovers": 40,
+     "turnovers": 41,
      "fgMade": 66,
-     "fgAttempted": 197,
+     "fgAttempted": 203,
      "threeMade": 28,
-     "threeAttempted": 95,
-     "ftMade": 16,
-     "ftAttempted": 24
+     "threeAttempted": 96,
+     "ftMade": 17,
+     "ftAttempted": 26
     }
    },
    "lastFull": {
@@ -478,21 +478,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869780.png",
    "current": {
     "regular": {
-     "games": 34,
+     "games": 35,
      "started": 1,
-     "minutes": 731.5,
-     "points": 371,
-     "rebounds": 237,
-     "assists": 74,
-     "steals": 32,
+     "minutes": 752.6,
+     "points": 386,
+     "rebounds": 247,
+     "assists": 80,
+     "steals": 35,
      "blocks": 35,
-     "turnovers": 75,
-     "fgMade": 133,
-     "fgAttempted": 273,
+     "turnovers": 79,
+     "fgMade": 138,
+     "fgAttempted": 280,
      "threeMade": 14,
      "threeAttempted": 40,
-     "ftMade": 91,
-     "ftAttempted": 123
+     "ftMade": 96,
+     "ftAttempted": 130
     }
    },
    "lastFull": {
@@ -551,17 +551,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png",
    "current": {
     "regular": {
-     "games": 22,
+     "games": 23,
      "started": 20,
-     "minutes": 432.8,
-     "points": 117,
-     "rebounds": 160,
-     "assists": 26,
+     "minutes": 439.5,
+     "points": 119,
+     "rebounds": 163,
+     "assists": 27,
      "steals": 9,
      "blocks": 25,
      "turnovers": 16,
-     "fgMade": 48,
-     "fgAttempted": 107,
+     "fgMade": 49,
+     "fgAttempted": 110,
      "threeMade": 0,
      "threeAttempted": 0,
      "ftMade": 21,
@@ -624,17 +624,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431675.png",
    "current": {
     "regular": {
-     "games": 20,
+     "games": 21,
      "started": 1,
-     "minutes": 340.8,
-     "points": 108,
-     "rebounds": 67,
-     "assists": 23,
-     "steals": 10,
+     "minutes": 361,
+     "points": 110,
+     "rebounds": 72,
+     "assists": 24,
+     "steals": 11,
      "blocks": 8,
-     "turnovers": 18,
-     "fgMade": 32,
-     "fgAttempted": 62,
+     "turnovers": 20,
+     "fgMade": 33,
+     "fgAttempted": 63,
      "threeMade": 10,
      "threeAttempted": 23,
      "ftMade": 34,
@@ -698,6 +698,79 @@
    }
   },
   {
+   "id": "mcgowbr01",
+   "name": "Bryce McGowens",
+   "number": "11",
+   "position": "SG",
+   "twoWay": false,
+   "bio": {
+    "height": "6' 6\"",
+    "weight": 190,
+    "birthDate": "2002-11-08",
+    "experience": 4,
+    "college": "Nebraska",
+    "birthPlace": "Pendleton, SC"
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png",
+   "current": {
+    "regular": {
+     "games": 21,
+     "started": 4,
+     "minutes": 329.8,
+     "points": 122,
+     "rebounds": 34,
+     "assists": 22,
+     "steals": 21,
+     "blocks": 5,
+     "turnovers": 20,
+     "fgMade": 40,
+     "fgAttempted": 84,
+     "threeMade": 14,
+     "threeAttempted": 35,
+     "ftMade": 28,
+     "ftAttempted": 34
+    }
+   },
+   "lastFull": {
+    "regular": {
+     "games": 42,
+     "started": 13,
+     "minutes": 880.1,
+     "points": 340,
+     "rebounds": 88,
+     "assists": 62,
+     "steals": 27,
+     "blocks": 8,
+     "turnovers": 17,
+     "fgMade": 114,
+     "fgAttempted": 237,
+     "threeMade": 38,
+     "threeAttempted": 93,
+     "ftMade": 74,
+     "ftAttempted": 95
+    }
+   },
+   "lastToDate": {
+    "regular": {
+     "games": 21,
+     "started": 8,
+     "minutes": 386.9,
+     "points": 157,
+     "rebounds": 44,
+     "assists": 30,
+     "steals": 12,
+     "blocks": 3,
+     "turnovers": 9,
+     "fgMade": 51,
+     "fgAttempted": 105,
+     "threeMade": 16,
+     "threeAttempted": 33,
+     "ftMade": 39,
+     "ftAttempted": 51
+    }
+   }
+  },
+  {
    "id": "matkoka01",
    "name": "Karlo Matković",
    "number": "17",
@@ -712,19 +785,19 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png",
    "current": {
     "regular": {
-     "games": 21,
+     "games": 22,
      "started": 8,
-     "minutes": 322.5,
-     "points": 114,
-     "rebounds": 70,
-     "assists": 15,
+     "minutes": 329.2,
+     "points": 116,
+     "rebounds": 71,
+     "assists": 16,
      "steals": 10,
-     "blocks": 9,
-     "turnovers": 20,
-     "fgMade": 43,
-     "fgAttempted": 89,
+     "blocks": 10,
+     "turnovers": 21,
+     "fgMade": 44,
+     "fgAttempted": 91,
      "threeMade": 19,
-     "threeAttempted": 55,
+     "threeAttempted": 56,
      "ftMade": 9,
      "ftAttempted": 15
     }
@@ -769,79 +842,6 @@
    }
   },
   {
-   "id": "mcgowbr01",
-   "name": "Bryce McGowens",
-   "number": "11",
-   "position": "SG",
-   "twoWay": false,
-   "bio": {
-    "height": "6' 6\"",
-    "weight": 190,
-    "birthDate": "2002-11-08",
-    "experience": 4,
-    "college": "Nebraska",
-    "birthPlace": "Pendleton, SC"
-   },
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png",
-   "current": {
-    "regular": {
-     "games": 20,
-     "started": 3,
-     "minutes": 302.9,
-     "points": 120,
-     "rebounds": 31,
-     "assists": 21,
-     "steals": 18,
-     "blocks": 5,
-     "turnovers": 18,
-     "fgMade": 39,
-     "fgAttempted": 79,
-     "threeMade": 14,
-     "threeAttempted": 34,
-     "ftMade": 28,
-     "ftAttempted": 33
-    }
-   },
-   "lastFull": {
-    "regular": {
-     "games": 42,
-     "started": 13,
-     "minutes": 880.1,
-     "points": 340,
-     "rebounds": 88,
-     "assists": 62,
-     "steals": 27,
-     "blocks": 8,
-     "turnovers": 17,
-     "fgMade": 114,
-     "fgAttempted": 237,
-     "threeMade": 38,
-     "threeAttempted": 93,
-     "ftMade": 74,
-     "ftAttempted": 95
-    }
-   },
-   "lastToDate": {
-    "regular": {
-     "games": 21,
-     "started": 8,
-     "minutes": 386.9,
-     "points": 157,
-     "rebounds": 44,
-     "assists": 30,
-     "steals": 12,
-     "blocks": 3,
-     "turnovers": 9,
-     "fgMade": 51,
-     "fgAttempted": 105,
-     "threeMade": 16,
-     "threeAttempted": 33,
-     "ftMade": 39,
-     "ftAttempted": 51
-    }
-   }
-  },
-  {
    "id": "mathube01",
    "name": "Bennedict Mathurin",
    "number": "24",
@@ -858,21 +858,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png",
    "current": {
     "regular": {
-     "games": 14,
+     "games": 15,
      "started": 0,
-     "minutes": 199.9,
-     "points": 72,
-     "rebounds": 22,
-     "assists": 15,
-     "steals": 4,
+     "minutes": 224.8,
+     "points": 92,
+     "rebounds": 25,
+     "assists": 16,
+     "steals": 5,
      "blocks": 1,
      "turnovers": 11,
-     "fgMade": 25,
-     "fgAttempted": 70,
-     "threeMade": 6,
-     "threeAttempted": 31,
-     "ftMade": 16,
-     "ftAttempted": 18
+     "fgMade": 29,
+     "fgAttempted": 79,
+     "threeMade": 8,
+     "threeAttempted": 36,
+     "ftMade": 26,
+     "ftAttempted": 31
     }
    },
    "lastFull": {
@@ -931,17 +931,17 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png",
    "current": {
     "regular": {
-     "games": 15,
+     "games": 16,
      "started": 0,
-     "minutes": 151.1,
-     "points": 22,
+     "minutes": 157.8,
+     "points": 24,
      "rebounds": 11,
      "assists": 11,
      "steals": 6,
      "blocks": 1,
      "turnovers": 2,
-     "fgMade": 9,
-     "fgAttempted": 23,
+     "fgMade": 10,
+     "fgAttempted": 25,
      "threeMade": 4,
      "threeAttempted": 14,
      "ftMade": 0,
@@ -1004,21 +1004,21 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png",
    "current": {
     "regular": {
-     "games": 11,
-     "started": 6,
-     "minutes": 137.2,
-     "points": 32,
-     "rebounds": 51,
-     "assists": 6,
+     "games": 12,
+     "started": 7,
+     "minutes": 156.5,
+     "points": 39,
+     "rebounds": 56,
+     "assists": 9,
      "steals": 5,
-     "blocks": 3,
-     "turnovers": 6,
-     "fgMade": 10,
-     "fgAttempted": 14,
+     "blocks": 4,
+     "turnovers": 7,
+     "fgMade": 13,
+     "fgAttempted": 17,
      "threeMade": 0,
      "threeAttempted": 0,
-     "ftMade": 12,
-     "ftAttempted": 19
+     "ftMade": 13,
+     "ftAttempted": 21
     }
    },
    "lastFull": {
