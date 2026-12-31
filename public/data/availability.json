@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T03:23:55.918Z",
+ "updatedAt": "2026-12-31T04:23:44.973Z",
  "teams": {
   "ATL": [
    {
@@ -41,8 +41,8 @@
   "BOS": [
    {
     "name": "Devin Carter",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Wrist (sprain)",
     "returnDate": "2027-01-01"
    }
@@ -465,15 +465,15 @@
   "NOP": [
    {
     "name": "Michael Porter Jr.",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-31"
    },
    {
     "name": "Saddiq Bey",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Illness",
     "returnDate": "2026-12-31"
    }
@@ -720,13 +720,6 @@
   ],
   "TOR": [
    {
-    "name": "Immanuel Quickley",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Finger",
-    "returnDate": "2027-01-01"
-   },
-   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -746,6 +739,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Immanuel Quickley",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Finger",
+    "returnDate": "2027-01-01"
    }
   ],
   "UTA": [
@@ -810,7 +810,7 @@
    {
     "name": "Kyshawn George",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Groin (soreness)",
     "returnDate": "2027-01-01"
    },
@@ -829,18 +829,18 @@
     "returnDate": "2027-01-05"
    },
    {
-    "name": "Will Riley",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Head",
-    "returnDate": "2027-01-01"
-   },
-   {
     "name": "Felix Okpara",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Foot",
     "returnDate": "2026-12-30"
+   },
+   {
+    "name": "Will Riley",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Head",
+    "returnDate": "2027-01-01"
    }
   ]
  }
