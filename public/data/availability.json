@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:23:43.240Z",
+ "updatedAt": "2026-12-31T19:23:40.315Z",
  "teams": {
   "ATL": [
    {
@@ -129,9 +129,9 @@
    {
     "name": "Kyrie Irving",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "P.J. Washington",
@@ -302,7 +302,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
-    "returnDate": "2027-03-02"
+    "returnDate": "2027-03-22"
    },
    {
     "name": "Tyrese Haliburton",
@@ -310,16 +310,16 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-09"
-   },
-   {
-    "name": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hamstring",
-    "returnDate": "2026-12-31"
    }
   ],
   "LAC": [
+   {
+    "name": "Baba Miller",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot",
+    "returnDate": "2027-01-01"
+   },
    {
     "name": "Bradley Beal",
     "status": "Out",
@@ -340,20 +340,6 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
-   },
-   {
-    "name": "Baba Miller",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-31"
-   },
-   {
-    "name": "Keaton Wagler",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Shoulder",
-    "returnDate": "2026-12-31"
    }
   ],
   "LAL": [
@@ -507,6 +493,13 @@
    }
   ],
   "NOP": [
+   {
+    "name": "Zion Williamson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Back",
+    "returnDate": "2027-01-02"
+   },
    {
     "name": "Michael Porter Jr.",
     "status": "Day-To-Day",
@@ -711,6 +704,13 @@
     "returnDate": "2027-10-01"
    },
    {
+    "name": "De'Andre Hunter",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Hip (soreness)",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Gabe Vincent",
     "status": "Out",
     "gameTimeDecision": false,
@@ -718,25 +718,11 @@
     "returnDate": "2027-01-15"
    },
    {
-    "name": "Keegan Murray",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2026-12-31"
-   },
-   {
     "name": "Leaky Black",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (soreness)",
     "returnDate": "2027-01-08"
-   },
-   {
-    "name": "De'Andre Hunter",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Hip (soreness)",
-    "returnDate": "2027-01-02"
    }
   ],
   "SAS": [
