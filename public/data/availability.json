@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:23:55.666Z",
+ "updatedAt": "2026-12-31T02:23:48.376Z",
  "teams": {
   "ATL": [
    {
@@ -236,13 +236,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (bruise)",
     "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Will Richard",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Back",
-    "returnDate": "2026-12-30"
    }
   ],
   "HOU": [
@@ -261,6 +254,13 @@
     "returnDate": "2027-01-01"
    },
    {
+    "name": "Tari Eason",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Thigh",
+    "returnDate": "2027-01-01"
+   },
+   {
     "name": "Alperen Sengun",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -273,13 +273,6 @@
     "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Tari Eason",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh",
-    "returnDate": "2026-12-30"
    }
   ],
   "IND": [
