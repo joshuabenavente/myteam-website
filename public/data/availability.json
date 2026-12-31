@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:24:01.303Z",
+ "updatedAt": "2026-12-31T22:23:47.531Z",
  "teams": {
   "ATL": [
    {
@@ -72,18 +72,18 @@
     "returnDate": "2027-01-07"
    },
    {
-    "name": "Grant Williams",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Personal",
-    "returnDate": "2027-01-02"
-   },
-   {
     "name": "Kon Knueppel",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-07"
+   },
+   {
+    "name": "Grant Williams",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Personal",
+    "returnDate": "2027-01-02"
    }
   ],
   "CHI": [
@@ -224,6 +224,13 @@
   ],
   "GSW": [
    {
+    "name": "Brandin Podziemski",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Oblique (strain)",
+    "returnDate": "2027-01-15"
+   },
+   {
     "name": "De'Anthony Melton",
     "status": "Out",
     "gameTimeDecision": true,
@@ -242,13 +249,6 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Not Injury Related",
-    "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Brandin Podziemski",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip",
     "returnDate": "2027-01-02"
    },
    {
@@ -811,6 +811,13 @@
     "gameTimeDecision": true,
     "reason": "Finger",
     "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ribs (bruise)",
+    "returnDate": "2027-01-01"
    }
   ],
   "UTA": [
@@ -889,9 +896,9 @@
    {
     "name": "Kyshawn George",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Groin (soreness)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Moses Moody",
@@ -906,6 +913,13 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Alex Sarr",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Thumb (sprain)",
+    "returnDate": "2027-01-01"
    },
    {
     "name": "Will Riley",
