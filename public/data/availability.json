@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:23:40.830Z",
+ "updatedAt": "2026-12-31T18:23:43.240Z",
  "teams": {
   "ATL": [
    {
@@ -423,6 +423,15 @@
     "returnDate": "2027-01-02"
    }
   ],
+  "MIA": [
+   {
+    "name": "Tim Hardaway Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-31"
+   }
+  ],
   "MIL": [
    {
     "name": "Jaime Jaquez Jr.",
@@ -725,9 +734,9 @@
    {
     "name": "De'Andre Hunter",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Hip (soreness)",
-    "returnDate": "2026-12-31"
+    "returnDate": "2027-01-02"
    }
   ],
   "SAS": [
@@ -883,13 +892,6 @@
     "gameTimeDecision": false,
     "reason": "Hip (pinched nerve)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Felix Okpara",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2026-12-30"
    },
    {
     "name": "Will Riley",
