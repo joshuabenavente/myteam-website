@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:23:40.315Z",
+ "updatedAt": "2026-12-31T20:24:01.303Z",
  "teams": {
   "ATL": [
    {
@@ -29,6 +29,13 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-07"
+   },
+   {
+    "name": "Jock Landale",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (inflammation)",
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Mouhamed Gueye",
@@ -115,9 +122,9 @@
    {
     "name": "Dereck Lively II",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Foot (surgery)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Jett Howard",
@@ -328,13 +335,6 @@
     "returnDate": "2027-01-05"
    },
    {
-    "name": "Darius Garland",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (sprain)",
-    "returnDate": "2026-12-31"
-   },
-   {
     "name": "Jordan Miller",
     "status": "Out",
     "gameTimeDecision": false,
@@ -344,18 +344,18 @@
   ],
   "LAL": [
    {
-    "name": "Cameron Carr",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Hip (bruise)",
-    "returnDate": "2026-12-31"
-   },
-   {
     "name": "Chris Manon",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2027-01-03"
+   },
+   {
+    "name": "Walker Kessler",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2026-12-31"
    }
   ],
   "MEM": [
@@ -501,6 +501,13 @@
     "returnDate": "2027-01-02"
    },
    {
+    "name": "Herbert Jones",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2026-12-31"
+   },
+   {
     "name": "Michael Porter Jr.",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -517,6 +524,13 @@
   ],
   "NYK": [
    {
+    "name": "Landry Shamet",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Calf",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Miles McBride",
     "status": "Out",
     "gameTimeDecision": false,
@@ -529,6 +543,20 @@
     "gameTimeDecision": false,
     "reason": "Calf (strain)",
     "returnDate": "2027-01-06"
+   },
+   {
+    "name": "OG Anunoby",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Toe",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Jalen Brunson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Neck",
+    "returnDate": "2026-12-31"
    },
    {
     "name": "Tyler Nickel",
