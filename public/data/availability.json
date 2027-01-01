@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:23:46.390Z",
+ "updatedAt": "2027-01-01T22:23:44.262Z",
  "teams": {
   "ATL": [
    {
@@ -40,9 +40,9 @@
    {
     "name": "Jock Landale",
     "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Knee (inflammation)",
-    "returnDate": "2027-01-02"
+    "returnDate": "2027-01-04"
    }
   ],
   "BOS": [
@@ -109,6 +109,13 @@
     "returnDate": "2027-01-04"
    },
    {
+    "name": "Josh Giddey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Back",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Tobe Awaka",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -122,7 +129,7 @@
     "status": "Out",
     "gameTimeDecision": true,
     "reason": "Ankle",
-    "returnDate": "2027-01-07"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Nae'Qwan Tomlin",
@@ -136,6 +143,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Personal",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Jarrett Allen",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
     "returnDate": "2027-01-02"
    }
   ],
@@ -399,7 +413,7 @@
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
-    "returnDate": "2027-01-05"
+    "returnDate": "2027-07-01"
    },
    {
     "name": "Quinten Post",
@@ -487,9 +501,9 @@
    {
     "name": "Bones Hyland",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
-    "returnDate": "2027-01-02"
+    "returnDate": "2027-01-05"
    },
    {
     "name": "Jaylen Clark",
@@ -515,9 +529,9 @@
    {
     "name": "Terrence Shannon Jr.",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Wrist (bruise)",
-    "returnDate": "2027-01-05"
+    "returnDate": "2027-01-02"
    }
   ],
   "NOP": [
