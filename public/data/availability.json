@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:23:44.262Z",
+ "updatedAt": "2027-01-01T23:23:38.038Z",
  "teams": {
   "ATL": [
    {
@@ -31,18 +31,18 @@
     "returnDate": "2027-01-07"
    },
    {
+    "name": "Jock Landale",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee (inflammation)",
+    "returnDate": "2027-01-04"
+   },
+   {
     "name": "Mouhamed Gueye",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Foot (fracture)",
     "returnDate": "2027-01-11"
-   },
-   {
-    "name": "Jock Landale",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Knee (inflammation)",
-    "returnDate": "2027-01-04"
    }
   ],
   "BOS": [
@@ -213,11 +213,18 @@
   ],
   "DEN": [
    {
+    "name": "Derrick Jones Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Groin (strain)",
+    "returnDate": "2027-01-03"
+   },
+   {
     "name": "Rui Hachimura",
     "status": "Out",
-    "gameTimeDecision": true,
+    "gameTimeDecision": false,
     "reason": "Illness",
-    "returnDate": "2027-01-02"
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Spencer Jones",
@@ -232,13 +239,6 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Derrick Jones Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Groin (strain)",
-    "returnDate": "2027-01-02"
    }
   ],
   "DET": [
@@ -386,18 +386,18 @@
   ],
   "LAL": [
    {
-    "name": "Walker Kessler",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2027-01-02"
-   },
-   {
     "name": "Chris Manon",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2027-01-03"
+   },
+   {
+    "name": "Walker Kessler",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2027-01-02"
    }
   ],
   "MEM": [
@@ -453,6 +453,13 @@
   ],
   "MIA": [
    {
+    "name": "Pelle Larsson",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Tim Hardaway Jr.",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -484,10 +491,10 @@
    },
    {
     "name": "Ryan Rollins",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-03"
    }
   ],
   "MIN": [
@@ -539,11 +546,18 @@
     "name": "Herbert Jones",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
+    "reason": "Ankle (sprain)",
     "returnDate": "2027-01-02"
    },
    {
     "name": "Michael Porter Jr.",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Saddiq Bey",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Illness",
@@ -834,6 +848,13 @@
   ],
   "TOR": [
    {
+    "name": "Jakob Poeltl",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ribs (bruise)",
+    "returnDate": "2027-01-03"
+   },
+   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -853,20 +874,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Immanuel Quickley",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Finger",
-    "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ribs (bruise)",
-    "returnDate": "2027-01-01"
    }
   ],
   "UTA": [
