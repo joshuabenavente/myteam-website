@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:24:01.600Z",
+ "updatedAt": "2027-01-01T01:23:40.203Z",
  "teams": {
   "ATL": [
    {
@@ -55,6 +55,13 @@
    },
    {
     "name": "Jayson Tatum",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
+    "returnDate": "2027-01-01"
+   },
+   {
+    "name": "Mitchell Robinson",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Rest",
@@ -501,32 +508,25 @@
   ],
   "NOP": [
    {
+    "name": "Herbert Jones",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (soreness)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Zion Williamson",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Back",
     "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Herbert Jones",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle (soreness)",
-    "returnDate": "2026-12-31"
-   },
-   {
-    "name": "Michael Porter Jr.",
-    "status": "Day-To-Day",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Saddiq Bey",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2026-12-31"
    }
   ],
   "NYK": [
@@ -672,6 +672,13 @@
   ],
   "PHX": [
    {
+    "name": "Dejounte Murray",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Dillon Brooks",
     "status": "Out",
     "gameTimeDecision": false,
@@ -744,6 +751,13 @@
     "gameTimeDecision": false,
     "reason": "Foot (soreness)",
     "returnDate": "2027-01-08"
+   },
+   {
+    "name": "Domantas Sabonis",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Face",
+    "returnDate": "2026-12-31"
    }
   ],
   "SAS": [
