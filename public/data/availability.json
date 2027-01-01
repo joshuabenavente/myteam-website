@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T19:23:37.787Z",
+ "updatedAt": "2027-01-01T20:23:45.743Z",
  "teams": {
   "ATL": [
    {
@@ -48,21 +48,21 @@
   "BOS": [
    {
     "name": "Devin Carter",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Wrist (sprain)",
     "returnDate": "2027-01-02"
    },
    {
     "name": "Jayson Tatum",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2027-01-02"
    },
    {
     "name": "Mitchell Robinson",
-    "status": "Day-To-Day",
+    "status": "Out",
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2027-01-02"
@@ -411,9 +411,9 @@
    {
     "name": "Richie Saunders",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (surgery)",
-    "returnDate": "2027-01-18"
+    "returnDate": "2027-01-02"
    },
    {
     "name": "Ty Jerome",
