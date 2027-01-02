@@ -648,7 +648,11 @@
    "startUtc": "2027-01-02T00:30:00Z",
    "home": false,
    "opponent": "DET",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "MagicTV 27/DAZN-ORL",

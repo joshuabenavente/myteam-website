@@ -668,7 +668,11 @@
    "startUtc": "2027-01-02T00:30:00Z",
    "home": false,
    "opponent": "TOR",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "ClipperVision",

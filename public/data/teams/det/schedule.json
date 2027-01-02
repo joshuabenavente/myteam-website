@@ -684,7 +684,11 @@
    "startUtc": "2027-01-02T00:30:00Z",
    "home": true,
    "opponent": "ORL",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TV20 Detroit/DAZN-DET",

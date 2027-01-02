@@ -653,7 +653,11 @@
    "startUtc": "2027-01-02T00:30:00Z",
    "home": true,
    "opponent": "LAC",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "TSN/TSN+",
