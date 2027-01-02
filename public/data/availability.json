@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:23:43.567Z",
+ "updatedAt": "2027-01-02T05:23:38.385Z",
  "teams": {
   "ATL": [
    {
@@ -66,6 +66,13 @@
     "gameTimeDecision": false,
     "reason": "Rest",
     "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Paul George",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Arm",
+    "returnDate": "2027-01-01"
    }
   ],
   "BKN": [
@@ -150,7 +157,7 @@
    {
     "name": "Caleb Martin",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (bruise)",
     "returnDate": "2027-01-02"
    },
@@ -492,7 +499,7 @@
    {
     "name": "Ryan Rollins",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2027-01-03"
    }
@@ -714,7 +721,7 @@
    {
     "name": "VJ Edgecombe",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2027-01-04"
    }
@@ -969,13 +976,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Tristan Vukcevic",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hip (pinched nerve)",
-    "returnDate": "2027-01-05"
    },
    {
     "name": "Will Riley",
