@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:23:44.355Z",
+ "updatedAt": "2027-01-02T02:23:49.012Z",
  "teams": {
   "ATL": [
    {
@@ -91,13 +91,6 @@
     "gameTimeDecision": false,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-07"
-   },
-   {
-    "name": "Grant Williams",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Personal",
-    "returnDate": "2027-01-02"
    }
   ],
   "CHI": [
@@ -232,6 +225,13 @@
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Kris Dunn",
+    "status": "Suspension",
+    "gameTimeDecision": false,
+    "reason": "Suspension",
+    "returnDate": "2027-01-03"
    }
   ],
   "DET": [
@@ -257,6 +257,13 @@
     "returnDate": "2027-01-05"
    },
    {
+    "name": "Paul Reed",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Head",
+    "returnDate": "2027-01-03"
+   },
+   {
     "name": "Ugonna Onyenso",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
@@ -275,9 +282,16 @@
    {
     "name": "De'Anthony Melton",
     "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Knee (soreness)",
-    "returnDate": "2027-01-02"
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2027-01-06"
+   },
+   {
+    "name": "Gary Payton II",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2027-01-06"
    },
    {
     "name": "Jimmy Butler III",
@@ -285,13 +299,6 @@
     "gameTimeDecision": false,
     "reason": "Knee (surgery)",
     "returnDate": "2027-01-15"
-   },
-   {
-    "name": "Gary Payton II",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2027-01-02"
    },
    {
     "name": "Stephen Curry",
@@ -749,6 +756,13 @@
     "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2027-01-06"
+   },
+   {
+    "name": "Ja Morant",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2027-01-02"
    }
   ],
   "SAC": [
