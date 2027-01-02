@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T23:23:38.038Z",
+ "updatedAt": "2027-01-02T00:23:52.387Z",
  "teams": {
   "ATL": [
    {
@@ -155,6 +155,27 @@
   ],
   "DAL": [
    {
+    "name": "Caleb Martin",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Ankle (bruise)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Cooper Flagg",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Arm (strain)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Daniel Gafford",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Knee",
+    "returnDate": "2027-01-02"
+   },
+   {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
@@ -188,27 +209,6 @@
     "gameTimeDecision": false,
     "reason": "Ankle (pinched nerve)",
     "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Caleb Martin",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Ankle",
-    "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Cooper Flagg",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Arm (strain)",
-    "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Daniel Gafford",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Knee",
-    "returnDate": "2027-01-01"
    }
   ],
   "DEN": [
@@ -228,13 +228,6 @@
    },
    {
     "name": "Spencer Jones",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Thumb (sprain)",
-    "returnDate": "2027-01-05"
-   },
-   {
-    "name": "Trevon Brazile",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Thumb (sprain)",
@@ -310,25 +303,18 @@
   ],
   "HOU": [
    {
+    "name": "Marcus Smart",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Illness",
+    "returnDate": "2027-01-03"
+   },
+   {
     "name": "Julian Phillips",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Marcus Smart",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Illness",
-    "returnDate": "2027-01-01"
-   },
-   {
-    "name": "Tari Eason",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Thigh",
-    "returnDate": "2027-01-01"
    }
   ],
   "IND": [
@@ -573,6 +559,13 @@
   ],
   "NYK": [
    {
+    "name": "Jordan Clarkson",
+    "status": "Out",
+    "gameTimeDecision": false,
+    "reason": "Foot",
+    "returnDate": "2027-01-04"
+   },
+   {
     "name": "Miles McBride",
     "status": "Out",
     "gameTimeDecision": false,
@@ -587,17 +580,10 @@
     "returnDate": "2027-01-06"
    },
    {
-    "name": "Jordan Clarkson",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
-    "reason": "Foot",
-    "returnDate": "2027-01-02"
-   },
-   {
     "name": "Landry Shamet",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
-    "reason": "Calf",
+    "reason": "Shoulder (soreness)",
     "returnDate": "2027-01-02"
    },
    {
@@ -706,17 +692,17 @@
    },
    {
     "name": "Kentavious Caldwell-Pope",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Toe (sprain)",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-04"
    },
    {
     "name": "VJ Edgecombe",
-    "status": "Day-To-Day",
-    "gameTimeDecision": true,
+    "status": "Out",
+    "gameTimeDecision": false,
     "reason": "Back",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-04"
    }
   ],
   "PHX": [
