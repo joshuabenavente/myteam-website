@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T05:23:38.385Z",
+ "updatedAt": "2027-01-02T06:23:42.497Z",
  "teams": {
   "ATL": [
    {
@@ -48,22 +48,22 @@
   "BOS": [
    {
     "name": "Devin Carter",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Wrist (sprain)",
     "returnDate": "2027-01-02"
    },
    {
     "name": "Jayson Tatum",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2027-01-02"
    },
    {
     "name": "Mitchell Robinson",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2027-01-02"
    },
@@ -72,7 +72,7 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Arm",
-    "returnDate": "2027-01-01"
+    "returnDate": "2027-01-02"
    }
   ],
   "BKN": [
@@ -155,27 +155,6 @@
   ],
   "DAL": [
    {
-    "name": "Caleb Martin",
-    "status": "Out",
-    "gameTimeDecision": true,
-    "reason": "Ankle (bruise)",
-    "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Cooper Flagg",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Arm (strain)",
-    "returnDate": "2027-01-02"
-   },
-   {
-    "name": "Daniel Gafford",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee",
-    "returnDate": "2027-01-02"
-   },
-   {
     "name": "Dereck Lively II",
     "status": "Out",
     "gameTimeDecision": false,
@@ -185,14 +164,14 @@
    {
     "name": "Jett Howard",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee (sprain)",
     "returnDate": "2027-01-04"
    },
    {
     "name": "Kyrie Irving",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Knee",
     "returnDate": "2027-01-02"
    },
@@ -206,8 +185,29 @@
    {
     "name": "Tobi Lawal",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle (pinched nerve)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Caleb Martin",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ankle (bruise)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Cooper Flagg",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Arm (strain)",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Daniel Gafford",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee",
     "returnDate": "2027-01-02"
    }
   ],
@@ -317,18 +317,18 @@
   ],
   "HOU": [
    {
-    "name": "Marcus Smart",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Illness",
-    "returnDate": "2027-01-03"
-   },
-   {
     "name": "Julian Phillips",
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Hamstring (strain)",
     "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Marcus Smart",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Illness",
+    "returnDate": "2027-01-03"
    }
   ],
   "IND": [
@@ -356,13 +356,6 @@
   ],
   "LAC": [
    {
-    "name": "Baba Miller",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Foot",
-    "returnDate": "2027-01-03"
-   },
-   {
     "name": "Bradley Beal",
     "status": "Out",
     "gameTimeDecision": false,
@@ -372,7 +365,7 @@
    {
     "name": "Darius Garland",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Ankle",
     "returnDate": "2027-01-03"
    },
@@ -382,6 +375,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Baba Miller",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Foot",
+    "returnDate": "2027-01-03"
    },
    {
     "name": "Jalen Pickett",
@@ -485,7 +485,7 @@
    {
     "name": "Kyle Kuzma",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Abdomen (soreness)",
     "returnDate": "2027-01-03"
    },
@@ -713,14 +713,14 @@
    },
    {
     "name": "Kentavious Caldwell-Pope",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Toe (sprain)",
     "returnDate": "2027-01-04"
    },
    {
     "name": "VJ Edgecombe",
-    "status": "Out",
+    "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Back",
     "returnDate": "2027-01-04"
@@ -855,13 +855,6 @@
   ],
   "TOR": [
    {
-    "name": "Jakob Poeltl",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Ribs (bruise)",
-    "returnDate": "2027-01-03"
-   },
-   {
     "name": "Kawhi Leonard",
     "status": "Out",
     "gameTimeDecision": false,
@@ -881,29 +874,22 @@
     "gameTimeDecision": false,
     "reason": "Ankle (sprain)",
     "returnDate": "2027-01-05"
+   },
+   {
+    "name": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Ribs (bruise)",
+    "returnDate": "2027-01-03"
    }
   ],
   "UTA": [
-   {
-    "name": "Ace Bailey",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Hip (soreness)",
-    "returnDate": "2027-01-02"
-   },
    {
     "name": "Darryn Peterson",
     "status": "Out",
     "gameTimeDecision": false,
     "reason": "Groin (strain)",
     "returnDate": "2027-01-04"
-   },
-   {
-    "name": "Jaxson Hayes",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Knee (tendinitis)",
-    "returnDate": "2027-01-02"
    },
    {
     "name": "Josh Green",
@@ -915,8 +901,15 @@
    {
     "name": "Jusuf Nurkic",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Foot",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Ace Bailey",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Hip (soreness)",
     "returnDate": "2027-01-02"
    },
    {
@@ -931,6 +924,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Undisclosed",
+    "returnDate": "2027-01-02"
+   },
+   {
+    "name": "Jaxson Hayes",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Knee (tendinitis)",
     "returnDate": "2027-01-02"
    }
   ],
