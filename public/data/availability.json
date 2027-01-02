@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:23:49.012Z",
+ "updatedAt": "2027-01-02T03:23:43.567Z",
  "teams": {
   "ATL": [
    {
@@ -375,6 +375,13 @@
     "gameTimeDecision": false,
     "reason": "Shoulder (surgery)",
     "returnDate": "2027-03-02"
+   },
+   {
+    "name": "Jalen Pickett",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Calf (bruise)",
+    "returnDate": "2027-01-03"
    }
   ],
   "LAL": [
@@ -811,13 +818,6 @@
     "returnDate": "2027-01-07"
    },
    {
-    "name": "Julian Champagnie",
-    "status": "Out",
-    "gameTimeDecision": false,
-    "reason": "Rest",
-    "returnDate": "2027-01-03"
-   },
-   {
     "name": "Keldon Johnson",
     "status": "Out",
     "gameTimeDecision": false,
@@ -825,9 +825,9 @@
     "returnDate": "2027-01-06"
    },
    {
-    "name": "Stephon Castle",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "name": "Julian Champagnie",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Rest",
     "returnDate": "2027-01-03"
    },
@@ -836,6 +836,13 @@
     "status": "Day-To-Day",
     "gameTimeDecision": true,
     "reason": "Lower Leg",
+    "returnDate": "2027-01-03"
+   },
+   {
+    "name": "Stephon Castle",
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
+    "reason": "Rest",
     "returnDate": "2027-01-03"
    }
   ],
@@ -952,7 +959,7 @@
    {
     "name": "Kyshawn George",
     "status": "Out",
-    "gameTimeDecision": false,
+    "gameTimeDecision": true,
     "reason": "Groin (soreness)",
     "returnDate": "2027-01-03"
    },
@@ -972,8 +979,8 @@
    },
    {
     "name": "Will Riley",
-    "status": "Out",
-    "gameTimeDecision": false,
+    "status": "Day-To-Day",
+    "gameTimeDecision": true,
     "reason": "Head",
     "returnDate": "2027-01-03"
    }

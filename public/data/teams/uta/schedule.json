@@ -832,7 +832,11 @@
    "startUtc": "2027-01-02T02:30:00Z",
    "home": true,
    "opponent": "BOS",
-   "status": "scheduled",
+   "status": "live",
+   "score": {
+    "team": 0,
+    "opponent": 0
+   },
    "broadcasts": [
     {
      "name": "KJZZ",
